@@ -1,4 +1,5 @@
 {
+  "accessMatrix.cellLabel": "{description} is the level description, or none.",
   "activityTable.whenLabels.months.jan": "Abbreviated month names, January to December (jan…dec).",
   "activityTable.whenLabels.weekdays.sun": "Abbreviated weekday names, Sunday to Saturday (sun…sat).",
   "answeredBanner.verb": "How a request was answered: {outcome} is allowed, denied, answered or expired.",
