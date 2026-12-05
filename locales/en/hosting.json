@@ -1,0 +1,18 @@
+{
+  "need.description": "Any Linux machine with Docker and KVM. 4 CPU cores and 8 GB of memory run two devices; add 4 GB for each more. Links go through popcan.app/r/ so the provider can thank the project; nothing about you is sent.",
+  "need.title": "What a server needs",
+  "off.action": "Open Settings",
+  "off.description": "The link is off, so prices, promos and referral links are not loaded. Turn it on in Settings, or pick any server yourself.",
+  "off.title": "Offers need the popcan.app link",
+  "page.status": "{providers, plural, one {# provider} other {# providers}} · {plans, plural, one {# plan} other {# plans}} · offers via popcan.app",
+  "page.statusOff": "popcan.app link off · offers hidden",
+  "page.subtitle": "Servers to run Popcan on, with offers from popcan.app",
+  "page.title": "Hosting",
+  "provider.disabledReason": "Offers are hidden while the popcan.app link is off.",
+  "provider.plans": "{name} plans",
+  "provider.via": "via popcan.app",
+  "provider.visit": "Visit",
+  "sort.label": "Sort providers",
+  "sort.popular": "Popular",
+  "sort.price": "Lowest price"
+}

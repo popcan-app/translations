@@ -33,7 +33,7 @@
   "extras.stash.open": "Open Stash",
   "extras.title": "Popcan extras",
   "extras.traffic.direct": "Direct",
-  "extras.traffic.directRule": "Direct (rule {number})",
+  "extras.traffic.exitLabel": "{name} traffic goes",
   "extras.traffic.label": "Traffic goes",
   "extras.traffic.routing": "Routing",
   "filter.installed": "Installed",

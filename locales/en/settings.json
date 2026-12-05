@@ -254,7 +254,6 @@
   "storage.artifacts": "Skill artifacts",
   "storage.backups": "Backups",
   "storage.cleanup.title": "Clean up",
-  "storage.free.button": "Clean up",
   "storage.free.description": "About {gb} GB can go",
   "storage.free.label": "Free space now",
   "storage.images": "Device images",

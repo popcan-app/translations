@@ -56,6 +56,5 @@
   "script.timeout": "Timeout",
   "script.timeoutValue": "{minutes} min",
   "script.title": "What runs",
-  "when.title": "When",
-  "when.trigger": "Trigger"
+  "when.title": "When"
 }

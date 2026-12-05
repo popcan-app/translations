@@ -5,9 +5,17 @@
   "list.asleep.title": "{name} is a device name; asleep means the device screen is off.",
   "menu.copyTo": "Opens a destination picker.",
   "menu.moveTo": "Opens a destination picker.",
+  "newFolder.invalid": "Characters listed literally; keep them as is.",
+  "newFolder.location": "{where} is a storage location path.",
   "page.status": "Screen-reader status line; {used} and {total} are numbers in GB.",
   "preview.pdfPage": "Always page 1 of the document; {pages} is the page count.",
   "preview.sensitiveNotice": "Shown for files that look like identity documents (passport, ID card).",
   "toolbar.view.label": "Accessible label of the list/grid switcher.",
+  "transfer.errorTitle": "Heading shown when copying or moving failed.",
+  "transfer.keepBoth": "Conflict choice: keep both files by renaming the new one.",
+  "transfer.moreItems": "Lists the first item names, then how many more; {names} is a comma-separated list.",
+  "transfer.title": "Dialog title for copying or moving the selected items.",
+  "transfer.to": "{where} is a storage location path, e.g. Phone / Documents.",
+  "upload.limits": "{size} is a preformatted file size, e.g. 100 MB.",
   "volume.shared.subtitle": "{server} is the server's host name."
 }

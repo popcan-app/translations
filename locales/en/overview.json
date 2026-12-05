@@ -4,7 +4,7 @@
   "needs.openInbox": "Open Inbox",
   "needs.title": "Needs you",
   "server.agents": "Agents",
-  "server.cleanUp": "Clean up",
+  "server.cleanUpTitle": "Clean up {name}",
   "server.cpu": "CPU",
   "server.cpuChart": "CPU load on {name}",
   "server.devices": "Devices",
