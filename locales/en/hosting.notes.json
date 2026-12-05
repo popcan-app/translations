@@ -1,0 +1,6 @@
+{
+  "need.description": "KVM is hardware virtualization on Linux; keep the popcan.app/r/ path as is.",
+  "provider.via": "Hint next to a link: the link goes through popcan.app.",
+  "provider.visit": "Link to a hosting provider's site.",
+  "sort.price": "Sort order: cheapest plan first."
+}

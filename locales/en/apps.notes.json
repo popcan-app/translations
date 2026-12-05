@@ -3,7 +3,7 @@
   "device.label": "Accessible label of the device switcher.",
   "extras.contacts.favourites": "Only contacts marked as favourites.",
   "extras.stash.label": "Stash is Popcan's vault of passwords and personas.",
-  "extras.traffic.directRule": "Number is the routing rule that matched.",
+  "extras.traffic.exitLabel": "Accessible label of the route picker; {name} is the app name.",
   "extras.traffic.label": "Where the app's network traffic is routed (direct, or through a VPN/route).",
   "filter.label": "Group label for the app kind filter.",
   "filter.running": "Filter for apps that are running now.",

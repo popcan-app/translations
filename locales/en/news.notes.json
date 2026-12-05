@@ -1,0 +1,6 @@
+{
+  "filter.images": "Filter for posts about new Android image versions.",
+  "link.relay.description": "{address} is the public address of the panel through the relay.",
+  "off.action": "Button that opens the settings of the popcan.app link.",
+  "status.on": "{ago} is a short formatted time such as '2 h ago'."
+}
