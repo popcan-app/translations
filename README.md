@@ -12,3 +12,7 @@ make check   # the gate
 make gen     # after editing locales/
 make fmt     # sort and format locale files
 ```
+
+## License
+
+[Apache License 2.0](LICENSE).
