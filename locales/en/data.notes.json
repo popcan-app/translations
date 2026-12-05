@@ -1,0 +1,8 @@
+{
+  "cell.title": "Heading of the inspector showing the selected table cell",
+  "file.copied": "When the working copy of the database file was taken",
+  "file.journal": "SQLite journal mode",
+  "file.userVersion": "SQLite PRAGMA user_version",
+  "group.asleepNote": "Shown for a device that is switched off; {time} is the daily backup time",
+  "view.sql": "Tab that opens a SQL query console"
+}

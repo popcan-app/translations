@@ -1,0 +1,16 @@
+{
+  "cache.biggest.label": "The parts of the prompt that are cached the most",
+  "cache.hitRate": "Caption under a ring showing the cache hit percentage",
+  "cache.keep.label": "How long the provider keeps the prompt cache",
+  "card.cache.caption": "Share of prompt tokens served from the provider's prompt cache",
+  "card.spent.title": "Stat card: money spent on models in the chosen period",
+  "limits.window5h": "Provider rate-limit window; {provider} is the provider name",
+  "models.column.cached": "Tokens read from the prompt cache",
+  "models.column.share": "Share of total spend",
+  "page.status": "Status bar; {cost} is a formatted amount",
+  "spend.day": "Tooltip label for a bar in the daily spend chart",
+  "spend.todayEnd": "Right end of the chart's time axis",
+  "where.column.cache": "Share of input tokens read from the prompt cache",
+  "where.notBilled": "Shown instead of a cost for MCP clients, which bill outside Popcan",
+  "where.ownModel": "Shown as the model of an MCP client, which uses its own"
+}

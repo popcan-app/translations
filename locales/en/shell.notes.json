@@ -1,0 +1,9 @@
+{
+  "activity.queue.next": "Position of a run in the queue: the one that runs next.",
+  "activity.queue.position": "Position of a run in the queue, after the next one.",
+  "count.tasks": "Number of tasks currently switched on.",
+  "section.sip": "Phone numbers (SMS and voice calls on your own lines), not a network address.",
+  "section.vault": "The password and secrets store.",
+  "sidebar.tagline": "Short slogan under the product name in the sidebar header.",
+  "update.portal.title": "Banner shown when a new version of the popcan.app portal is available."
+}

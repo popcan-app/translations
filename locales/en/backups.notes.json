@@ -1,0 +1,18 @@
+{
+  "empty.description": "{time} is a clock time. 'Back up now' refers to the button label.",
+  "kpi.last.hint": "Duration the last backup run took across all devices.",
+  "kpi.next.hint": "The next backup comes from the daily scheduled task.",
+  "kpi.restores.label": "Number of restores done.",
+  "kpi.stored.value": "{size} is a number of gigabytes with one decimal, formatted by the app.",
+  "legend.daily": "Legend for the 30-day history strip: a daily backup that succeeded.",
+  "legend.missed": "Legend: a backup that failed or did not run.",
+  "legend.weekly": "Legend: a weekly backup that succeeded.",
+  "settings.encryption.keySource": "{source} is where the key is read from.",
+  "settings.keep.pinned": "Pinned backups are never deleted automatically.",
+  "settings.keep.title": "How many backups of each kind are kept; values are counts.",
+  "settings.schedule.timeValue": "{time} is a clock time.",
+  "settings.where.copy": "An additional copy kept elsewhere (e.g. S3 storage).",
+  "settings.where.primary": "The main storage location of backups.",
+  "table.device": "Column header: the backup's name.",
+  "table.warning": "Warning next to the table of backups for one device."
+}

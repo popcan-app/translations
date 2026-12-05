@@ -1,0 +1,17 @@
+{
+  "action.update": "Button that updates the app.",
+  "device.label": "Accessible label of the device switcher.",
+  "extras.contacts.favourites": "Only contacts marked as favourites.",
+  "extras.stash.label": "Stash is Popcan's vault of passwords and personas.",
+  "extras.traffic.directRule": "Number is the routing rule that matched.",
+  "extras.traffic.label": "Where the app's network traffic is routed (direct, or through a VPN/route).",
+  "filter.label": "Group label for the app kind filter.",
+  "filter.running": "Filter for apps that are running now.",
+  "filter.system": "Filter for system apps.",
+  "level.use": "Permission granted only while the app is open on screen.",
+  "list.update": "Badge on an app that has an update available.",
+  "permission.phone": "Android permission to make and manage phone calls, not a device.",
+  "special.overlay": "Android special access: draw over other apps.",
+  "storage.databasesNote": "Apps data is a link to another page.",
+  "storage.total": "Size already formatted, e.g. 1.2 GB."
+}

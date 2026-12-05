@@ -1,0 +1,39 @@
+# Decisions
+
+Numbered and dated; a later decision supersedes an earlier one by number, never by silent edit (docs/RULES.md WORK-6).
+
+## 1. ICU MessageFormat in flat JSON, one file per namespace per locale (2026-12-05)
+
+Messages are ICU MessageFormat strings in `locales/<locale>/<namespace>.json`, flat objects with dotted keys. ICU is what formatjs (`intl-messageformat`) formats on the web and what translation tools (Weblate, Crowdin, Lokalise) understand, and it is the only common format that expresses plurals, selects and rich-text tags in one string. Flat JSON keeps diffs one line per message and makes duplicate and ordering checks simple. Namespaces per screen keep files reviewable and let the web load only what a page needs. Gettext PO was rejected (no typed keys, plurals split across entries); Android XML as the source was rejected (no select, no tags beyond b/i/u, poor web tooling); MessageFormat 2 was rejected for now (tooling not yet common; revisit when formatjs and translation tools support it).
+
+## 2. A restricted ICU subset (2026-12-05)
+
+`internal/icu` accepts arguments without type, `number` (styles `integer`, `percent`), `date`/`time` (`short`…`full`), `plural`, `selectordinal`, `select` and tags without attributes, and rejects skeletons (`::`), `offset:`, `choice`, unterminated quotes and unknown plural categories. Every accepted message formats the same in formatjs and can be checked statically; anything a consumer formats differently (skeletons) belongs in the app, passed in as an already formatted `{value}`.
+
+## 3. English is the source and every locale is compared with it (2026-12-05)
+
+`meta.json` names `en` as the source. Every other locale has only keys `en` has (no unused keys), the same argument names and classes, the same select keys, the same tags and the same whole-message plural shape, and each plural lists exactly the CLDR categories of its locale. A locale is `complete` (every key present, enforced) or `partial` (missing keys fall back to `en` at runtime); only complete locales are offered to users by default.
+
+## 4. Canonical files, checked byte for byte (2026-12-05)
+
+Locale files are written in one form: keys sorted bytewise, two-space indent, one key per line, `encoding/json` escaping without HTML escaping, trailing newline. `strings check` fails on any other form and `strings fmt` writes it. Translators and tools can then never introduce noisy diffs, and duplicates or ordering mistakes surface in review.
+
+## 5. Generated outputs committed in this repository, consumers vendor them (2026-12-05)
+
+`gen/ts` and `gen/android` are generated here and committed (GEN-1), and `strings check` fails when they are stale. Consumers copy one target at a pinned commit with `scripts/translations.sh` (reference copy `scripts/vendor.sh`, same shape as cannery's `label.sh`), record the commit and a tree hash in `TRANSLATIONS_VERSION`, and check it in their gate. Generating in each consumer would need this Go tool in every toolchain; vendoring keeps consumers free of it and pins exactly what they ship.
+
+## 6. TypeScript output carries raw ICU strings and types, no runtime (2026-12-05)
+
+The web gets `MessageKey`, `MessageArgs`, `MessageTags` and per-locale objects of ICU strings, not compiled functions or a bundled formatter. The formatter (formatjs or another) is the app's choice, made once in popcan; the kit stays dumb (UI-2). Locale objects are per file so apps load them lazily.
+
+## 7. Android output limited to namespaces listed in meta.json (2026-12-05)
+
+Android string resources cannot express select, dates, percent, exact plural cases or tags other than b/i/u. Only namespaces in `targets.android` (`common`, `device`) are rendered for Android, and the renderer fails on anything it cannot express, so those namespaces stay within the Android subset while the web namespaces use full ICU. Arguments are positional in the source order so translations may reorder them. The file is `translations.xml`, beside the app's own `strings.xml` that keeps untranslatable resources.
+
+## 8. Seed strings come from the designed screens (2026-12-05)
+
+The English seed was extracted from label's Storybook pages (`apps/storybook/src/pages`) and the shell, one namespace per screen (`overview`, `inbox` with mail, contacts, calendar and numbers, `devices`, `apps`, `files`, `internet`, `backups`, `wallet`, `stash`, `data`, `agent` with its data screen, `tasks`, `skills`, `usage`, `settings`, `achievements`, `support`, `shell`), plus `common` for generic actions shared by several screens and `device` from the device system app's `res/values/strings.xml`. Demo content in the stories (people, apps, amounts, sample texts) is not a string; values the app formats (money, sizes, relative times) arrive as `{arguments}`. Strings rendered inside `@popcan/ui` components are not seeded yet (docs/QUESTIONS.md 1). The probe test app's strings are not product strings and are left out.
+
+## 9. Fuzzing stays on (2026-12-05)
+
+Locale files come from translators' pull requests, so the ICU parser and the JSON decoder are decoders of untrusted input (SEC-2). `FuzzParse`, `FuzzDecode` and `FuzzLoad` run nightly.

@@ -1,0 +1,9 @@
+{
+  "agent.mayUse": "Apps the task is allowed to use",
+  "device.all": "Task runs on every device",
+  "filter.agents": "Tasks run by an AI agent, as opposed to scripts",
+  "new.kind": "Label for choosing between a script task and an AI agent task",
+  "page.status": "Status bar counts; {active} is the number of enabled tasks, {running} of tasks running now",
+  "run.watch": "Watch a running task live",
+  "runs.column.took": "Column: how long the run took"
+}

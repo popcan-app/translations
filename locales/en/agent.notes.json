@@ -1,0 +1,17 @@
+{
+  "backend.makeDefault": "Make this model the default for chats and AI tasks",
+  "backend.usageValue": "Spend this month versus the monthly cap, in US dollars; arguments are preformatted amounts",
+  "data.actions.reset": "Erase the database contents",
+  "data.actions.snapshot": "Save a point-in-time copy of the database",
+  "data.limits.cap": "Storage cap for the owner's databases",
+  "data.status": "Status bar text; owners are the tasks, skills and agent memory that keep databases",
+  "inspector.skill": "Button: save this chat as a skill",
+  "inspector.takeOver": "Lets the owner take manual control of the device from the agent",
+  "inspector.task": "Button: save this chat as a scheduled task",
+  "inspector.touched": "Heading for the apps and vault entries the agent used in this chat",
+  "page.status": "Status bar text; {backend} is the name of the default model backend",
+  "risky.ask": "How the agent asks the owner for approval of a risky step",
+  "risky.block": "Risky steps are refused without asking",
+  "risky.inbox": "Approval request appears in the Inbox",
+  "risky.push": "Approval request is sent as a push notification"
+}

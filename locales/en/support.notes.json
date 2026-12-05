@@ -1,0 +1,8 @@
+{
+  "amount.once": "Suffix after a one-time amount",
+  "amount.perMonth": "Suffix after a recurring amount, as in '$5 a month'",
+  "goal.title": "{month} is the name of the month the funding goal is for",
+  "help.star.label": "Star the project on GitHub-style hosting",
+  "hero.title": "Playful headline; the can is Popcan's logo",
+  "money.title": "Breakdown of what donations are spent on"
+}
