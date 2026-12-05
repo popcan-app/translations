@@ -1,0 +1,9 @@
+{
+  "bound.title": "Heading for the sites, apps and devices an entry is limited to",
+  "card.pay.limit": "Maximum amount an agent may spend in one purchase",
+  "detail.edited": "Followed by the name of whoever edited the entry; {time} is a short date",
+  "filter.otp": "One-time passcode (two-factor codes)",
+  "persona.group.recipient": "Group heading for delivery contact details",
+  "pickup.title": "Parcel lockers and pickup points near the persona's address",
+  "value.value": "Row label for a generic stored value"
+}

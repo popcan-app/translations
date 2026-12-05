@@ -1,0 +1,11 @@
+{
+  "server.cleanUp": "Button on the disk-almost-full warning that frees disk space.",
+  "server.diskFull": "Warning on a server card; {percent} is a whole number.",
+  "server.uptime": "{duration} is a short formatted duration such as '21 d'.",
+  "subtitle": "Current date and time under the page title.",
+  "summary.inbox.caption": "Follows a count: '3 need you'.",
+  "summary.tasks.caption": "Follows a number on the summary card: '14 tasks today, 1 failed'.",
+  "widget.label": "Accessible name of a widget card; {maker} is who made it (an agent or a skill).",
+  "widget.menu.look": "Visual style of a widget: plain, tinted or solid colour.",
+  "widgets.madeBy": "Shown beside the Widgets heading: widgets are created by AI agents or the user."
+}
