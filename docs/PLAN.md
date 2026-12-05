@@ -19,7 +19,8 @@ Goals, non-goals, phases with their status, follow-ups. Keep it current: a finis
 
 1. Format, validator, generators, vendoring script, English seed — done (2026-12-05)
 2. Consumers vendor it: popcan's web panel (`ts`), the device system app (`android`, replacing its `strings.xml` texts) — next
-3. Kit strings as a `ui` namespace (docs/QUESTIONS.md 1) — planned
+3. Keys for the kit's built-in defaults (docs/QUESTIONS.md 1) — planned
+6. Re-extract from label's next pages push (brand, secret achievement tier, file dialogs, vault views, calendar event dialog, VPN/routing/DNS cards, News and Hosting) — waiting for label's commit
 4. Second language (docs/QUESTIONS.md 3) and the first right-to-left language — planned
 5. A `go` target when the server needs strings (notifications, emails) — planned
 

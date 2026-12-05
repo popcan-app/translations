@@ -23,7 +23,7 @@ Nothing is published (LIC-3). A consumer vendors one generated target at a pinne
 5. `scripts/translations.sh drift ../translations` fails when `gen/<target>` changed in translations since the pinned commit. Run it in the nightly CI job with translations checked out at `HEAD` (`SIBLINGS=head`, REL-4) through the `TRANSLATIONS_DEPLOY_KEY` deploy key, so drift shows before the next bump.
 6. The registry entry of the consumer lists `translations` in `deps` (LIC-4); exclude the vendored directory from formatters and linters, as generated code (STYLE-7).
 
-## Web (popcan panel, label pages): `ts`
+## Web (popcan panel): `ts`
 
 - `messages.ts`: `locales`, `sourceLocale`, `localeInfo` (name, native name, `dir`, `complete`), `MessageKey`, `MessageArgs`, `MessageTags`, `ArgsOf<K>`, `TagsOf<K>`, `Messages`, `PartialMessages`.
 - `locales/<locale>.ts`: the default export is that locale's messages, raw ICU strings; the source locale is a full `Messages`, others are `PartialMessages` (fall back to `en`). Import them lazily per locale.

@@ -2,7 +2,7 @@
 
 Read [docs/RULES.md](docs/RULES.md) first: the rules of every popcan-app repository, synced from formula. Then [docs/PLAN.md](docs/PLAN.md) and [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). [docs/DECISIONS.md](docs/DECISIONS.md) records what was decided and why; [docs/QUESTIONS.md](docs/QUESTIONS.md) lists what the maintainer still has to decide, each with a recommended answer.
 
-translations holds every user-visible string of Popcan: the web panel (`popcan`), the screens designed in the kit (`label`) and the device image's system app (`device`). It validates every locale against English and generates typed outputs consumers vendor at a pinned commit: a TypeScript module for the web and Android `strings.xml` resources for the device. It never formats messages at runtime, never reads a consumer's code and never publishes anything.
+translations holds every user-visible string of Popcan: the web panel (`popcan`, whose screens are designed in label's Storybook pages) and the device image's system app (`device`). label never depends on it (docs/DECISIONS.md 10). It validates every locale against English and generates typed outputs consumers vendor at a pinned commit: a TypeScript module for the web and Android `strings.xml` resources for the device. It never formats messages at runtime, never reads a consumer's code and never publishes anything.
 
 Status: English only (`en`, 20 namespaces, about 1,760 messages seeded from label's pages and the device app). The `strings` tool (`check`, `gen`, `fmt`, `keys`), the generated `gen/ts` and `gen/android`, the vendoring script and its test exist. No second locale, no translation review tooling beyond pull requests, no consumer vendors it yet. Run `make check` before considering a change done.
 
