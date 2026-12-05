@@ -21,7 +21,7 @@ Goals, non-goals, phases with their status, follow-ups. Keep it current: a finis
 2. Consumers vendor it: popcan's web panel (`ts`), the device system app (`android`, replacing its `strings.xml` texts) — next
 3. `ui` namespace from label's exported `<component>Labels` (decision 11) — waiting for label's commit
 6. Re-extract from label's pages at 4ab2bc4 (file dialogs, vault views, calendar event dialog, VPN/routing/DNS cards, comms cards, News and Hosting) — done (2026-12-05); next: label's skills editor, camera input card and permissions-delta list
-4. Second language (docs/QUESTIONS.md 3) and the first right-to-left language — planned
+4. Second language (docs/QUESTIONS.md 2) and the first right-to-left language — planned
 5. A `go` target when the server needs strings (notifications, emails) — planned
 
 ## Adding a language
