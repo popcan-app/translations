@@ -5,7 +5,7 @@
   "count.achievements": "{earned, number} of {total, number} earned",
   "count.apps": "{count, plural, one {# update} other {# updates}}",
   "count.backups": "{count, plural, one {# backup} other {# backups}}",
-  "count.calendar": "{count, number} today",
+  "count.calendar": "{count, number} left today",
   "count.contacts": "{count, plural, one {# missed call} other {# missed calls}}",
   "count.devices": "{count, plural, one {# device} other {# devices}}",
   "count.inbox": "{count, plural, one {# needs you} other {# need you}}",

@@ -7,8 +7,6 @@
   "calendar.nowAndNext.title": "Heading of a list showing the current and upcoming events.",
   "calls.agents.signUp.label": "Phone number agents use when a site asks for a phone number during sign-up.",
   "calls.line.calls": "Label of how incoming calls on this line are routed.",
-  "calls.line.release": "Give the phone number back to the provider.",
-  "calls.line.routing": "Button that opens call and SMS routing settings of a phone line.",
   "calls.messages.line.label": "Accessible name of a filter by phone line (number).",
   "calls.services.sip.name": "A generic SIP (voice over IP) account.",
   "calls.sip.registered": "Which devices are registered at the SIP server.",

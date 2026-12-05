@@ -147,6 +147,15 @@ func TestLoadProblems(t *testing.T) {
 	}
 }
 
+func TestSeparatorKeepsSpaces(t *testing.T) {
+	f := base()
+	sep := &fstest.MapFile{Data: []byte("{\n  \"list.separator\": \" · \",\n  \"listSeparator\": \", \"\n}\n")}
+	f["en/sep.json"], f["de/sep.json"] = sep, sep
+	if _, problems := Load(f); len(problems) > 0 {
+		t.Fatalf("separator: %v", problems)
+	}
+}
+
 func TestPartialLocale(t *testing.T) {
 	f := base()
 	f["meta.json"] = &fstest.MapFile{Data: []byte(strings.Replace(metaEnDe, `"ordinal": ["other"], "status": "complete"`, `"ordinal": ["other"], "status": "partial"`, 1))}

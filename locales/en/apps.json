@@ -93,5 +93,6 @@
   "storage.databasesNote": "Its databases are in <link>Apps data</link>. Clearing data signs you out of the app.",
   "storage.noData": "No data",
   "storage.title": "Storage",
-  "storage.total": "{size} in all"
+  "storage.total": "{size} in all",
+  "update.permissions": "The update changes permissions"
 }

@@ -1,6 +1,5 @@
 {
   "category.secret": "Category of hidden achievements",
   "fresh": "Badge on an achievement unlocked a moment ago",
-  "level.ring.caption": "Under the ring: how many achievements exist in total",
-  "level.title": "{name} is the title of the level"
+  "level.text": "Description inside the level card; {earned} of {total} counts achievements, {points} is what is left to the next level."
 }
