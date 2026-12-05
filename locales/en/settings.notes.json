@@ -44,6 +44,7 @@
   "security.session.lastSeen": "{ago} is a relative time such as '2 h'",
   "security.signedIn.signOutOthers": "Ends every session except the current one",
   "security.thisBrowser.where": "{place} is an approximate location; 'now' means the session is active right now",
+  "storage.chartLabel": "{server} is the server's host name.",
   "storage.logcat.label": "Android system log; leave 'Logcat' untranslated",
   "storage.of": "{server} is the server's host name",
   "storage.part": "Accessible description of one segment of the storage bar",

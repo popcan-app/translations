@@ -19,8 +19,8 @@ Goals, non-goals, phases with their status, follow-ups. Keep it current: a finis
 
 1. Format, validator, generators, vendoring script, English seed — done (2026-12-05)
 2. Consumers vendor it: popcan's web panel (`ts`), the device system app (`android`, replacing its `strings.xml` texts) — next
-3. `ui` namespace from label's exported `<component>Labels` (decision 11) — done at label 5916b13 (2026-12-05)
-6. Re-extract from label's pages at 4ab2bc4 (file dialogs, vault views, calendar event dialog, VPN/routing/DNS cards, comms cards, News and Hosting) — done (2026-12-05); pages re-read at 5916b13 (skills editor and review, camera input card, permissions delta, line, account and level cards)
+3. `ui` namespace from label's exported `<component>Labels` (decision 11) — done at label 5916b13, refreshed at 8e4de9a (2026-12-05)
+6. Re-extract from label's pages at 4ab2bc4 (file dialogs, vault views, calendar event dialog, VPN/routing/DNS cards, comms cards, News and Hosting) — done (2026-12-05); pages re-read at 5916b13 (skills editor and review, camera input card, permissions delta, line, account and level cards) and at 8e4de9a (wallet on the kit, server card, access matrix, route test, file dialogs)
 4. Second language (docs/QUESTIONS.md 2) and the first right-to-left language — planned
 5. A `go` target when the server needs strings (notifications, emails) — planned
 

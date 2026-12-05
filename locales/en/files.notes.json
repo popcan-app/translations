@@ -3,8 +3,6 @@
   "access.readWrite": "What AI agents may do with files in this folder.",
   "access.skillsOnly": "Agents can reach these files only through skills (scripted automations), not directly.",
   "list.asleep.title": "{name} is a device name; asleep means the device screen is off.",
-  "menu.copyTo": "Opens a destination picker.",
-  "menu.moveTo": "Opens a destination picker.",
   "newFolder.invalid": "Characters listed literally; keep them as is.",
   "newFolder.location": "{where} is a storage location path.",
   "page.status": "Screen-reader status line; {used} and {total} are numbers in GB.",

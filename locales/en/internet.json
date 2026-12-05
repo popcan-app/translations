@@ -60,7 +60,6 @@
   "routing.test.matchedRule": "rule {number}",
   "routing.test.matches": "Matches",
   "routing.test.run": "Test",
-  "routing.test.title": "Test a request",
   "routing.when.app": "App",
   "routing.when.country": "Destination country",
   "routing.when.device": "Device",
