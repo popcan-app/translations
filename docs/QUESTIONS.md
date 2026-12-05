@@ -12,4 +12,4 @@ Recommended: Russian (the maintainer reviews it), then German, Spanish, Portugue
 
 ## 3. Should the consumer script move to formula's `shared/`?
 
-`scripts/translations.sh` is copied into each consumer, like cannery's `label.sh`. Recommended: once two consumers use it, move a generic vendoring script into formula's `shared/` (installed byte-identical by `formula sync`) for cannery's label copy and translations' consumers alike, so improvements land once.
+`scripts/translations.sh` is copied into each consumer, like portal's `label.sh`. Recommended: once two consumers use it, move a generic vendoring script into formula's `shared/` (installed byte-identical by `formula sync`) for portal's label copy and translations' consumers alike, so improvements land once.

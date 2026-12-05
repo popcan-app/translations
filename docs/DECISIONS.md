@@ -20,7 +20,7 @@ Locale files are written in one form: keys sorted bytewise, two-space indent, on
 
 ## 5. Generated outputs committed in this repository, consumers vendor them (2026-12-05)
 
-`gen/ts` and `gen/android` are generated here and committed (GEN-1), and `strings check` fails when they are stale. Consumers copy one target at a pinned commit with `scripts/translations.sh` (reference copy `scripts/vendor.sh`, same shape as cannery's `label.sh`), record the commit and a tree hash in `TRANSLATIONS_VERSION`, and check it in their gate. Generating in each consumer would need this Go tool in every toolchain; vendoring keeps consumers free of it and pins exactly what they ship.
+`gen/ts` and `gen/android` are generated here and committed (GEN-1), and `strings check` fails when they are stale. Consumers copy one target at a pinned commit with `scripts/translations.sh` (reference copy `scripts/vendor.sh`, same shape as portal's `label.sh`), record the commit and a tree hash in `TRANSLATIONS_VERSION`, and check it in their gate. Generating in each consumer would need this Go tool in every toolchain; vendoring keeps consumers free of it and pins exactly what they ship.
 
 ## 6. TypeScript output carries raw ICU strings and types, no runtime (2026-12-05)
 
@@ -50,4 +50,11 @@ Mapping, first applied at label 5916b13 (195 consts, 1,341 messages): nested lab
 
 ## 12. Public under Apache-2.0 (2026-12-05)
 
-The maintainer made every popcan-app repository except cannery public (formula DECISIONS.md 28). translations carries the official Apache-2.0 `LICENSE`. It has no `NOTICE`: nothing third-party is vendored, and CLDR plural category names are used as facts, not copied data.
+The maintainer made every popcan-app repository except portal public (formula DECISIONS.md 28). translations carries the official Apache-2.0 `LICENSE`. It has no `NOTICE`: nothing third-party is vendored, and CLDR plural category names are used as facts, not copied data.
+
+## 13. The portal localizes itself (2026-12-05)
+
+The maintainer decided that the private portal (`portal`) keeps its own strings in its own repository, English only for
+now. translations covers Popcan (the web panel and the device app) only; it has no portal namespace and the portal
+does not vendor it. The `news`, `achievements`, `support` and `hosting` namespaces are screens of the Popcan panel,
+not the portal.

@@ -1,6 +1,6 @@
 # Consuming translations
 
-Nothing is published (LIC-3). A consumer vendors one generated target at a pinned commit, the same way cannery vendors label.
+Nothing is published (LIC-3). A consumer vendors one generated target at a pinned commit, the same way portal vendors label.
 
 ## Vendoring
 
