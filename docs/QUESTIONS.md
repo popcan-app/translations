@@ -2,9 +2,9 @@
 
 What only the maintainer can decide, each with a recommended answer. An answered question moves to docs/DECISIONS.md.
 
-## 1. Do strings rendered inside `@popcan/ui` components come from here too?
+## 1. Do the kit's built-in default strings get keys here?
 
-Kit components render some text themselves (bulk-bar buttons, inspector modes, calendar weekdays, empty-state defaults). Recommended: yes, as a `ui` namespace; the kit takes every such string as a prop with an English default from the vendored module, so label stays dumb (UI-2) and still renders without an app. Until then those strings are English-only.
+Kit components take every user-visible string as a prop; only generic defaults (such as "Close") are built into label, and label never depends on translations (DECISIONS 10). Recommended: yes, as keys in `common` (or a `ui` namespace) that the panel always passes into those props, so no built-in English default reaches a translated panel.
 
 ## 2. Which translation platform, if any?
 
@@ -16,4 +16,4 @@ Recommended: Russian (the maintainer reviews it), then German, Spanish, Portugue
 
 ## 4. Should the consumer script move to formula's `shared/`?
 
-`scripts/translations.sh` is copied into each consumer, like cannery's `label.sh`. Recommended: once two consumers use it, move a generic vendoring script into formula's `shared/` (installed byte-identical by `formula sync`) for label and translations alike, so improvements land once.
+`scripts/translations.sh` is copied into each consumer, like cannery's `label.sh`. Recommended: once two consumers use it, move a generic vendoring script into formula's `shared/` (installed byte-identical by `formula sync`) for cannery's label copy and translations' consumers alike, so improvements land once.
