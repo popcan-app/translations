@@ -32,7 +32,7 @@ Android string resources cannot express select, dates, percent, exact plural cas
 
 ## 8. Seed strings come from the designed screens (2026-12-05)
 
-The English seed was extracted from label's Storybook pages (`apps/storybook/src/pages`) and the shell, one namespace per screen (`overview`, `inbox` with mail, contacts, calendar and numbers, `devices`, `apps`, `files`, `internet`, `backups`, `wallet`, `stash`, `data`, `agent` with its data screen, `tasks`, `skills`, `usage`, `settings`, `achievements`, `support`, `shell`), plus `common` for generic actions shared by several screens and `device` from the device system app's `res/values/strings.xml`. Demo content in the stories (people, apps, amounts, sample texts) is not a string; values the app formats (money, sizes, relative times) arrive as `{arguments}`. The kit's built-in generic defaults are not seeded yet (docs/QUESTIONS.md 1). The probe test app's strings are not product strings and are left out.
+The English seed was extracted from label's Storybook pages (`apps/storybook/src/pages`) and the shell, one namespace per screen (`overview`, `inbox` with mail, contacts, calendar and numbers, `devices`, `apps`, `files`, `internet`, `backups`, `wallet`, `stash`, `data`, `agent` with its data screen, `tasks`, `skills`, `usage`, `settings`, `achievements`, `support`, `shell`), plus `common` for generic actions shared by several screens and `device` from the device system app's `res/values/strings.xml`. Demo content in the stories (people, apps, amounts, sample texts) is not a string; values the app formats (money, sizes, relative times) arrive as `{arguments}`. The kit's built-in defaults are not seeded yet (decision 11). The probe test app's strings are not product strings and are left out.
 
 ## 9. Fuzzing stays on (2026-12-05)
 
@@ -41,3 +41,7 @@ Locale files come from translators' pull requests, so the ICU parser and the JSO
 ## 10. label stays sample-only and never depends on translations (2026-12-05)
 
 Agreed with label: its Pages stories keep literal English sample strings and label imports nothing from here. translations seeds and re-extracts its English from those stories, so a dependency the other way would be a cycle (LIC-4). The popcan panel resolves typed keys and passes the strings into kit props (UI-2). When label pushes new or changed pages, the matching namespaces here are re-extracted from that commit.
+
+## 11. Kit label defaults become the `ui` namespace (2026-12-05)
+
+Agreed with label: every kit component with built-in English defaults exports them as `export const <component>Labels: <Component>Labels = {...}` beside the component, through the barrels, keeping the prop names; function labels name their arguments. translations extracts them read-only into `ui.<component>.<labelProp>` (functions become ICU messages with those argument names), and the panel builds each component's `labels` from `ui.<component>.*`, so no English default reaches a translated panel. label still imports nothing from here (decision 10).
