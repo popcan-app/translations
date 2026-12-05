@@ -1039,7 +1039,7 @@
   "recoverSteps.label": "Recovery progress",
   "recoveryPhraseGrid.copiedLabel": "Copied",
   "recoveryPhraseGrid.copyLabel": "Copy",
-  "recoveryPhraseGrid.invalidLabel": "A recovery phrase has 12 or 24 words",
+  "recoveryPhraseGrid.invalidLabel": "A recovery phrase has 12 words",
   "recoveryPhraseGrid.label": "Recovery phrase",
   "recoveryPhraseGrid.printLabel": "Print",
   "recoveryPhraseGrid.savedLabel": "I saved these words somewhere safe",
