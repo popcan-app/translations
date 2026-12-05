@@ -1275,7 +1275,7 @@
   "uploadDialog.done": "Done",
   "uploadDialog.dropActiveTitle": "Release to upload",
   "uploadDialog.dropTitle": "Drop files here",
-  "uploadDialog.limits": "{maxSize, select, none {{maxFiles, plural, one {One file} other {Up to # files}}} other {{maxFiles, plural, =0 {{maxSize} each} one {One file, {maxSize} each} other {Up to # files, {maxSize} each}}}}",
+  "uploadDialog.limits": "{maxSize, select, none {{maxFiles, plural, one {One file} other {Up to # files}}} other {{maxFiles, plural, =0 {Up to {maxSize} each} one {One file, {maxSize} each} other {Up to # files, {maxSize} each}}}}",
   "uploadDialog.summary": "{done} of {total} uploaded",
   "uploadDialog.title": "Upload files",
   "usageMeter.noBudget": "{spent} spent · no limit",
