@@ -27,7 +27,7 @@ Values are ICU MessageFormat strings, the subset formatjs and Android can both e
 
 Every locale's message must use exactly the same argument names with the same types, and the same tags, as `en`. Plural and selectordinal messages list every category of the locale (from `meta.json`), and no other category.
 
-No leading or trailing whitespace, no control characters other than `\n`, no bidi control characters, no empty messages.
+No leading or trailing whitespace (except in keys whose last segment is `separator` or ends in `Separator`, such as `" · "`), no control characters other than `\n`, no bidi control characters, no empty messages.
 
 ## What is a string
 

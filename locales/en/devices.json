@@ -1,12 +1,12 @@
 {
   "actions.power": "Power",
   "actions.snapshot": "Take snapshot",
+  "camera.asleepReason": "Wake the device to change its camera.",
   "details.image": "Image",
   "details.imageValue": "Device image {version}",
   "details.label": "Device details",
   "details.server": "Server",
   "details.status": "Status",
-  "inputs.camera": "Camera",
   "inputs.forwardNotifications": "Forward notifications",
   "inputs.location": "Location",
   "inputs.title": "Phone inputs",

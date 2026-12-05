@@ -1,0 +1,21 @@
+{
+  "activityTable.whenLabels.months.jan": "Abbreviated month names, January to December (jan…dec).",
+  "activityTable.whenLabels.weekdays.sun": "Abbreviated weekday names, Sunday to Saturday (sun…sat).",
+  "answeredBanner.verb": "How a request was answered: {outcome} is allowed, denied, answered or expired.",
+  "cardView.card": "{last} is the last digits of the card number, or none when hidden.",
+  "cardView.numberEnding": "{last} is the last digits, or none when the number is hidden.",
+  "copyMoveDialog.title": "{mode} is copy or move.",
+  "launcherEditor.moved": "{section} is the section name, or none when there is no section.",
+  "launcherEditor.visibilityChanged": "{hidden} is true or false.",
+  "levelCard.heading": "{title} is the level title, or none when the level has no title.",
+  "liveRunCard.stepCountLabel": "{total} is the number of steps, or none when it is not known yet.",
+  "mailComposer.invalidRecipientsText": "{invalid} is the rejected addresses, already joined into a list.",
+  "permissionsDelta.riskySummary": "{first} is the name of the only risky permission when there is one.",
+  "personaView.add": "{list} is emails, phones, addresses or another list.",
+  "scheduleEditor.weekdayLabels.sun": "Abbreviated weekday names, Sunday to Saturday (sun…sat).",
+  "stageBadge.agent": "{agent} is the agent name, or none; {activity} is what it is doing.",
+  "uploadDialog.limits": "{maxFiles} is the file limit (0 when only the size is limited); {maxSize} is a formatted size, or none.",
+  "variablesForm.removeLabel": "{name} is the variable name, or none for an unnamed row; {position} is its row number.",
+  "walletFace.numberLabel": "{last} is the last digits, or none when the number is hidden.",
+  "widgetCard.makerLabel": "{updated} is a relative time, or none when never updated."
+}

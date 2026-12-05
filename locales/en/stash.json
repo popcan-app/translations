@@ -26,6 +26,7 @@
   "filter.cards": "Cards",
   "filter.keys": "Keys",
   "filter.label": "Filter by type",
+  "filter.notes": "Notes",
   "filter.otp": "OTP",
   "filter.passkeys": "Passkeys",
   "filter.passwords": "Passwords",

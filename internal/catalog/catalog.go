@@ -268,7 +268,7 @@ func (l *loader) namespace(loc Locale, p, name string) *Namespace {
 			l.add(p, e.Key, "bad key: dotted segments of [a-z][a-zA-Z0-9]*")
 			continue
 		}
-		if msg := lintText(e.Value); msg != "" {
+		if msg := lintText(e.Key, e.Value); msg != "" {
 			l.add(p, e.Key, "%s", msg)
 			continue
 		}
@@ -344,11 +344,11 @@ func (l *loader) notes(p string, n *Namespace) map[string]string {
 	return out
 }
 
-func lintText(s string) string {
+func lintText(key, s string) string {
 	switch {
 	case s == "":
 		return "empty message"
-	case strings.TrimSpace(s) != s:
+	case strings.TrimSpace(s) != s && !isSeparator(key):
 		return "leading or trailing whitespace"
 	case strings.Contains(s, "  "):
 		return "double space"
@@ -367,6 +367,11 @@ func lintText(s string) string {
 		}
 	}
 	return ""
+}
+
+func isSeparator(key string) bool {
+	last := key[strings.LastIndexByte(key, '.')+1:]
+	return last == "separator" || strings.HasSuffix(last, "Separator")
 }
 
 func (l *loader) compare(c *Catalog) {

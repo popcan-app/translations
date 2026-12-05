@@ -49,6 +49,7 @@
   "data.import.destination": "Agents and skills you allow can read it.",
   "data.import.dialogTitle": "Add a database",
   "data.import.dropDescription": "Agents and skills you allow can read it.",
+  "data.import.dropRejected": "{name} is not a SQLite database. Drop a .db, .sqlite, .sqlite3 or .db3 file.",
   "data.import.dropTitle": "Drop a SQLite file to add it",
   "data.limits.cap": "cap {size} MB",
   "data.limits.meter": "Storage used",

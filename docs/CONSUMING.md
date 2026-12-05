@@ -35,6 +35,7 @@ Nothing is published (LIC-3). A consumer vendors one generated target at a pinne
 
 - Set `dir` on the root from `localeInfo[locale].dir`.
 - Kit components stay dumb (UI-2): the app formats, the component receives strings as props.
+- Kit defaults: `ui.<component>.*` mirrors label's `<component>Labels` (docs/DECISIONS.md 11). Build each component's `labels` (or `text`, or `*Label` props) from those keys: a string label is `t(key)`, a function label is `(count) => t(key, { count })` with the same argument names. A select with a `none` key takes `"none"` where the kit function received a missing value.
 
 ## Device system app: `android`
 
