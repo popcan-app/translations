@@ -28,6 +28,7 @@ Go module `github.com/popcan-app/translations`.
 
 ## Rules for this repository
 
+- Source available under the PolyForm Shield License 1.0.0, never "open source" (LIC-2, docs/DECISIONS.md 14). Text or data from elsewhere keeps its licence and is listed in `NOTICE` (LIC-5).
 - `locales/` is the only source; `gen/` changes only through `make gen` (GEN-1, GEN-2).
 - A change to `en` that renames or removes a key updates every consumer's vendored copy and its uses in the same piece of work (MOD-9). Reword freely; rename keys only when the meaning changed.
 - Translations are reviewed like code: a message must keep the arguments, tags and plural shape of `en`; `strings check` enforces it, the reviewer checks the meaning (docs/PLAN.md, "Review flow").

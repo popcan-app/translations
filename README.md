@@ -15,4 +15,6 @@ make fmt     # sort and format locale files
 
 ## License
 
-[Apache License 2.0](LICENSE).
+translations is source available under the [PolyForm Shield License 1.0.0](LICENSE). You may use it for free, at home and at work, change it and share it. You may not use it to provide a product that competes with Popcan, even a free one. The licence text governs; [NOTICE](NOTICE) names the rights holder. Versions published under Apache-2.0 before 2026-12-09 stay available under it.
+
+[CONTRIBUTING.md](CONTRIBUTING.md) explains how to contribute and how to accept the [contributor agreement](CLA.md).

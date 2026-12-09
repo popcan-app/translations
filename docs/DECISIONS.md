@@ -58,3 +58,9 @@ The maintainer decided that the private portal (`portal`) keeps its own strings 
 now. translations covers Popcan (the web panel and the device app) only; it has no portal namespace and the portal
 does not vendor it. The `news`, `achievements`, `support` and `hosting` namespaces are screens of the Popcan panel,
 not the portal.
+
+## 14. PolyForm Shield License 1.0.0 (2026-12-09)
+
+Supersedes 12. The maintainer, sole author and rights holder, relicensed translations under the PolyForm Shield License 1.0.0 (formula DECISIONS.md 29). The strings, the `strings` tool and the generated outputs are source available: free to use, at home and at work, to change and to share, but not for providing a product that competes with Popcan. Versions published under Apache-2.0 before this commit stay available under it.
+
+`NOTICE` now exists for the `Required Notice:` and `Licensor Line of Business:` lines. The only third-party text is `CLA.md`, adapted from the Apache agreement; `LICENSES/Apache-2.0.txt` is there for it. popcan and device vendor `gen/` and are under the same licence from the same rights holder, so vendored copies carry no separate notice. Outside contributors accept `CLA.md` (formula DECISIONS.md 30); translators are contributors like everyone else.
