@@ -1,0 +1,20 @@
+{
+  "error": "That did not work. Try again.",
+  "external.mail.description": "Mail needs a mail provider connected to Popcan (IMAP and SMTP or a hosted mailbox). That integration is not built yet; nothing here sends or receives mail.",
+  "external.mail.subtitle": "Mailboxes for you and your agents",
+  "external.numbers.description": "Numbers need a SIP or telephony provider connected to Popcan. That integration is not built yet; no number is rented and no call is placed.",
+  "external.numbers.subtitle": "Phone numbers, calls and texts",
+  "external.title": "Needs an external integration",
+  "external.vote": "Tell us you want it",
+  "loadMore": "Load more",
+  "loading": "Loading",
+  "notFound": "This page does not exist.",
+  "planned": "This part of Popcan is being built.",
+  "reauth.confirm": "Confirm",
+  "reauth.description": "Values stay hidden until you have signed in within the last few minutes.",
+  "reauth.failed": "That did not work. Check the password and try again.",
+  "reauth.passkey": "Use a passkey",
+  "reauth.title": "Confirm it is you",
+  "todoExternal": "This needs an external service that Popcan does not connect to yet.",
+  "unavailable": "Not connected yet"
+}
