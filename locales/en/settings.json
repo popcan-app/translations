@@ -302,6 +302,7 @@
   "panel.scope.settings.write": "Change settings",
   "panel.scope.shell.read": "Read the panel status",
   "panel.scope.shell.write": "Change the panel status",
+  "panel.scope.skills.draft": "Write skill drafts; changes that ask for no more apply on their own",
   "panel.scope.skills.read": "Read skills",
   "panel.scope.skills.run": "Run approved skill functions",
   "panel.scope.skills.write": "Edit skills",
