@@ -48,6 +48,7 @@
   "detail.empty": "Pick an item.",
   "empty.description": "Agents add items they find in apps, mail and texts. You can add one too.",
   "empty.title": "Nothing here yet",
+  "failing": "Last run failed: {names}",
   "gifts.check": "Check balance",
   "gifts.description": "{left} of {total} · until {date}",
   "gifts.pin": "PIN",

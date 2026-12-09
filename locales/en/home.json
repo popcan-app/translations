@@ -44,6 +44,7 @@
   "today.none": "Nothing planned today.",
   "widget.earlier": "Move {title} earlier",
   "widget.empty": "Nothing here",
+  "widget.failing": "Last run failed: {names}",
   "widget.later": "Move {title} later",
   "widget.more": "+{count} more",
   "widget.noData": "No data",
