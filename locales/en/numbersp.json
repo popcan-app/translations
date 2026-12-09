@@ -40,7 +40,7 @@
   "blocked.unblock": "Unblock number",
   "calls.empty.description": "Calls from services that list them show up here within a few minutes.",
   "calls.empty.title": "No calls yet",
-  "calls.history.description": "Call history from your services. Calling back, voicemail and recording through Popcan are not available yet.",
+  "calls.history.description": "Calls from your services and SIP accounts, newest first.",
   "composer.paused": "Sending is paused: this month's limit is reached",
   "error": "Something went wrong. Try again.",
   "line.none": "—",
@@ -70,7 +70,6 @@
   "send.error": "The service did not accept the message",
   "service.plivo": "SMS and voice · call history",
   "service.zadarma": "Virtual numbers · SMS",
-  "sip.unavailable": "Not available yet",
   "spam.description": "Likely phishing from numbers you never wrote to and that are not in Contacts is kept but not counted as unread",
   "spending.balance": "Balance · {name}",
   "spending.limit.invalid": "Enter an amount like 20.00",
@@ -95,6 +94,5 @@
   "usage.cost": "Recorded cost",
   "usage.monthSpend": "Service spend this month",
   "usage.sent": "SMS sent this month",
-  "usage.title": "{label} usage",
-  "voice.reason": "Calls through Popcan are not available yet"
+  "usage.title": "{label} usage"
 }

@@ -27,8 +27,6 @@
   "audit.title": "Audit log",
   "audit.token": "Token {id}",
   "audit.visibility": "set {pkg} on {device} to {mode}",
-  "calls.unavailable": "Calls need a telephony provider connected to Popcan. That integration is not built yet.",
-  "card.callsUnavailable": "Calling and texting need a telephony provider connected to Popcan. That integration is not built yet.",
   "count": "{count, plural, one {# contact} other {# contacts}}",
   "dup.failed": "The contacts could not be merged.",
   "dup.merged": "Merged into {name}.",
