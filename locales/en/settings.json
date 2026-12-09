@@ -358,6 +358,8 @@
   "panel.webhooks.urlBad": "Use an http or https address without a login or fragment.",
   "panel.webhooks.urlHint": "An http or https address. It is kept encrypted in Stash and never shown again.",
   "panel.webhooks.urlKeep": "Leave empty to keep the current address on {host}",
+  "privacy.agentData.description": "Real values from proxied traffic and apps' databases. Passwords, tokens, cookies and one-time codes stay masked.",
+  "privacy.agentData.label": "Agents see traffic and app data",
   "privacy.audit.description": "{count, plural, one {# entry} other {# entries}} · kept {period}",
   "privacy.audit.label": "Every action by you, agents, MCP clients and tasks",
   "privacy.audit.open": "Open log",

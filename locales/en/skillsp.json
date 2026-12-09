@@ -33,6 +33,7 @@
   "name": "Name",
   "need.anyApp": "Open and stop any app",
   "need.app": "Open and stop {app}",
+  "need.appData": "Read the databases of {app}",
   "need.artifacts": "Save artifacts",
   "need.camera": "Feed the device camera",
   "need.db": "Keep its own database",
