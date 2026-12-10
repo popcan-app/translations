@@ -58,6 +58,7 @@
   "models.column.requests": "Requests",
   "models.column.share": "Share",
   "models.free": "Free",
+  "models.plan": "In your plan",
   "models.shareLabel": "{name} share of spend",
   "models.title": "Models",
   "models.unpriced": "No price",
@@ -118,6 +119,7 @@
   "where.notBilled": "Not billed here",
   "where.other": "Everything else",
   "where.ownModel": "Its own model",
+  "where.plan": "In your plan",
   "where.seconds": "{count, plural, one {# second} other {# seconds}}",
   "where.title": "Where it went"
 }
