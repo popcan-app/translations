@@ -91,6 +91,7 @@
   "risky.expire": "Approvals expire after",
   "risky.expireValue": "{minutes} min",
   "risky.inbox": "In Inbox",
+  "risky.never": "Don't ask",
   "risky.push": "Push",
   "risky.title": "Risky steps",
   "rules.popcan.subtitle": "Always first. Set by Popcan, can't be changed.",

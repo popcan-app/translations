@@ -85,7 +85,7 @@
   "problem.key": "Connect a model or an external agent before the agent can run.",
   "problem.other": "The agent cannot reach its model provider.",
   "provider.anthropic": "Anthropic",
-  "risky.hint": "Fetching web pages from the server, running code in the sandbox and device commands that change settings. Tapping, typing and opening apps need no approval once the agent may control devices. Push works like Inbox until push channels exist. Block refuses these steps.",
+  "risky.hint": "Fetching web pages from the server, running code in the sandbox, device commands that change settings and prompts the agent schedules for itself. Don't ask runs them at once: you still see every step in the chat and get an Inbox notice for each schedule. Push works like Inbox until push channels exist. Block refuses these steps.",
   "screen.hint": "Live view, read only. Open the device to control it.",
   "screen.open": "Open {name}",
   "screen.title": "Screen",
