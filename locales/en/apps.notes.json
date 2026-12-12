@@ -1,6 +1,7 @@
 {
   "action.update": "Button that updates the app.",
   "device.label": "Accessible label of the device switcher.",
+  "extras.capture.defaultOffChoice": "Option in the capture picker: follow the default, which is off (Settings › Network).",
   "extras.capture.label": "Whether the app's HTTPS traffic is decrypted on the device so agents and skills can read it.",
   "extras.capture.pinned": "{hosts} is a comma-separated list of host names.",
   "extras.capture.restart": "The device trusts Popcan's certificate only after it restarts once.",
