@@ -41,8 +41,11 @@
   "mail.reader.to": "Before the recipient address: 'to <address>'.",
   "mail.reply.subject": "Subject prefix of a reply.",
   "mail.sync.check.push": "Mail arrives instantly via IMAP IDLE (server push).",
+  "open.app": "Button: starts the device if needed and opens the app that posted a notification that is gone.",
   "openChat": "Button that opens the agent chat in which this request was made.",
   "openSkill": "Button that opens the skill this change card is about.",
   "openTask": "Button that opens the scheduled task this notice is about.",
+  "stale.note": "Shown on a notification the app or the owner removed from the device.",
+  "starting": "Status while a stopped device boots so a reply or action can be sent.",
   "thread.sentBy": "Sender label of a reply the user sent through the panel."
 }

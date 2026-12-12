@@ -126,5 +126,18 @@
   "storage.usage": "{used} of {total} GB",
   "storage.used": "{size} used",
   "tabs.label": "Device",
-  "tabs.remote": "{name} · {server}"
+  "tabs.remote": "{name} · {server}",
+  "wake.active": "Checking for notifications now",
+  "wake.alwaysOn": "Always-on devices get notifications as they come.",
+  "wake.description": "Starts the device now and then so its apps get what arrived while it slept.",
+  "wake.interval.every15": "Every 15 min",
+  "wake.interval.every30": "Every 30 min",
+  "wake.interval.every60": "Every hour",
+  "wake.interval.label": "Wake to check",
+  "wake.interval.off": "Never",
+  "wake.last": "Last check at {time}: {count, plural, one {# notification} other {# notifications}}",
+  "wake.minutes.label": "Stay awake",
+  "wake.minutes.value": "{minutes} min",
+  "wake.next": "Next check at {time}",
+  "wake.title": "Notifications while asleep"
 }
