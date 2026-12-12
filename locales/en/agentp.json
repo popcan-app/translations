@@ -86,6 +86,9 @@
   "problem.other": "The agent cannot reach its model provider.",
   "provider.anthropic": "Anthropic",
   "risky.hint": "Fetching web pages from the server, running code in the sandbox and device commands that change settings. Tapping, typing and opening apps need no approval once the agent may control devices. Push works like Inbox until push channels exist. Block refuses these steps.",
+  "screen.hint": "Live view, read only. Open the device to control it.",
+  "screen.open": "Open {name}",
+  "screen.title": "Screen",
   "secretSet": "Saved. Type to replace it.",
   "setting.agent.consent": "Allow sending data to the provider",
   "setting.agent.dailyTokenBudget": "Tokens per day",
@@ -111,5 +114,7 @@
   "subtitle": "Chats and AI tasks on this server",
   "title": "Agent",
   "tokensToday": "Tokens today",
+  "tool.cut": "Output cut at 8 KB.",
+  "tool.images": "{count, plural, one {# image not shown} other {# images not shown}}",
   "view": "Agent view"
 }
