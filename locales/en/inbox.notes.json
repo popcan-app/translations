@@ -41,5 +41,7 @@
   "mail.reader.to": "Before the recipient address: 'to <address>'.",
   "mail.reply.subject": "Subject prefix of a reply.",
   "mail.sync.check.push": "Mail arrives instantly via IMAP IDLE (server push).",
+  "openChat": "Button that opens the agent chat in which this request was made.",
+  "openSkill": "Button that opens the skill this change card is about.",
   "thread.sentBy": "Sender label of a reply the user sent through the panel."
 }

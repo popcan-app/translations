@@ -11,6 +11,7 @@
   "chat.tokens": "Tokens",
   "chat.tokensValue": "{input} in · {output} out",
   "chat.toolCalls": "Tool calls",
+  "chat.waiting": "Waiting for you",
   "conn.addNote": "Add another API key or model.",
   "conn.bad.baseUrl": "Use an http or https address without a login, query or fragment.",
   "conn.bad.key": "Paste the key without spaces.",
