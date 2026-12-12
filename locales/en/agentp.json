@@ -84,7 +84,7 @@
   "problem.key": "Connect a model or an external agent before the agent can run.",
   "problem.other": "The agent cannot reach its model provider.",
   "provider.anthropic": "Anthropic",
-  "risky.hint": "Controlling devices, fetching web pages and running code. Push works like Inbox until push channels exist. Block refuses these steps.",
+  "risky.hint": "Fetching web pages from the server, running code in the sandbox and device commands that change settings. Tapping, typing and opening apps need no approval once the agent may control devices. Push works like Inbox until push channels exist. Block refuses these steps.",
   "secretSet": "Saved. Type to replace it.",
   "setting.agent.consent": "Allow sending data to the provider",
   "setting.agent.dailyTokenBudget": "Tokens per day",
