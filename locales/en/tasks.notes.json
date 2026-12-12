@@ -1,7 +1,10 @@
 {
   "agent.mayUse": "Apps the task is allowed to use",
+  "detail.madeBy": "Tag on a task an agent scheduled through its tools. {name} is the agent's name, such as Claude Code.",
   "device.all": "Task runs on every device",
   "filter.agents": "Tasks run by an AI agent, as opposed to scripts",
+  "list.scheduleBy": "A task's schedule in the list, followed by the agent that scheduled it. {schedule} is the schedule text, {name} the agent's name.",
+  "madeBy.agent": "Stands in for the agent's name when it is unknown.",
   "new.kind": "Label for choosing between a script task and an AI agent task",
   "page.status": "Status bar counts; {active} is the number of enabled tasks, {running} of tasks running now",
   "run.watch": "Watch a running task live",
