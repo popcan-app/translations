@@ -93,6 +93,7 @@
   "setting.agent.httpAllow": "Allowed hosts",
   "setting.agent.httpDeny": "Blocked hosts",
   "setting.agent.httpFetch": "Fetch web pages",
+  "setting.agent.reviewDrafts": "Review the agent's skill changes before they apply",
   "setting.mcp.enabled": "MCP endpoint",
   "setting.sandbox.enabled": "Run code in a sandbox",
   "settingHint.agent.consent": "Needed before anything leaves this server",
