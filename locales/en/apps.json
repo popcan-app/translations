@@ -94,6 +94,7 @@
   "permissions.origin.app": "Changed on the device",
   "permissions.origin.owner": "Changed by you",
   "permissions.origin.popcan": "Granted by Popcan",
+  "permissions.refused": "Android refused it",
   "permissions.reset": "Back to Popcan's default",
   "permissions.resetLabel": "Return {permission} to Popcan's default",
   "permissions.rowLabel": "{permission}: {level}",

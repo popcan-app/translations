@@ -14,6 +14,7 @@
   "permissions.origin.app": "Tag next to a permission changed on the device itself, for example in Android's settings.",
   "permissions.origin.owner": "Tag next to a permission the owner changed in the panel.",
   "permissions.origin.popcan": "Tag next to a permission that Popcan's permission policy granted.",
+  "permissions.refused": "Tag next to a permission Android wouldn't grant as Popcan's policy or the owner asked, for this version of the app.",
   "permissions.reset": "Button that drops the owner's choice so Popcan's policy decides again.",
   "special.hibernation": "Android takes permissions away from apps unused for months and pauses them.",
   "special.overlay": "Android special access: draw over other apps.",
