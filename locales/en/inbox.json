@@ -1,5 +1,6 @@
 {
   "action.sent": "“{action}” sent to {device}.",
+  "action.unavailable": "The app on {device} no longer offers this on the notification.",
   "answered.verb": "chose",
   "answered.who": "You",
   "approval.allowAlways": "Allow always",
