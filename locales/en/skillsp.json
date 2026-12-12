@@ -55,6 +55,7 @@
   "need.stashOtp": "Generate codes from the Stash entry {entry}",
   "need.subdomains": "Connect to any subdomain of {host}",
   "need.traffic": "Read the network traffic of its runs",
+  "need.wallet": "Add and update Wallet cards and offers",
   "need.web": "Read pages in device browsers",
   "need.widgets": "Show widgets on the Overview",
   "new.message": "Create the skill",
