@@ -1,4 +1,5 @@
 {
+  "cards.balance.value": "Under a loyalty card's points balance; {value} is the money it is worth as the app shows it, e.g. €3.35.",
   "cards.face.stamps": "Accessible label of a loyalty-card stamp strip.",
   "cards.readBy.device": "Starts with a middle dot separator; {device} is a device name.",
   "cards.showAtTill": "Show the card's barcode to the cashier.",
