@@ -7,6 +7,7 @@
   "cards.add": "Add a card",
   "cards.balance.label": "Balance",
   "cards.balance.trend": "Balance over the last weeks",
+  "cards.balance.value": "Worth {value}",
   "cards.face.barcode": "Card barcode",
   "cards.face.stamps": "{have} of {total} stamps",
   "cards.kind.cashback": "Cashback",
