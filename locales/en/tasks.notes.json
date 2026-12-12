@@ -2,6 +2,7 @@
   "agent.mayUse": "Apps the task is allowed to use",
   "detail.madeBy": "Tag on a task an agent scheduled through its tools. {name} is the agent's name, such as Claude Code.",
   "device.all": "Task runs on every device",
+  "edit.agentNote": "Note in the editor of a task an agent scheduled. {name} is the agent's name, such as Claude Code. Saving a change to the instructions, function or parameters makes the task the user's own.",
   "filter.agents": "Tasks run by an AI agent, as opposed to scripts",
   "list.scheduleBy": "A task's schedule in the list, followed by the agent that scheduled it. {schedule} is the schedule text, {name} the agent's name.",
   "madeBy.agent": "Stands in for the agent's name when it is unknown.",
