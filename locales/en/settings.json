@@ -143,6 +143,7 @@
   "network.certificate.valid": "Valid · {count, plural, one {# day} other {# days}}",
   "network.egress.allow.edit": "Edit list",
   "network.egress.allow.label": "Allow other hosts",
+  "network.egress.reach.anyDescription": "Hosts on the blocked list and private addresses stay blocked",
   "network.egress.reach.description": "Everything else is blocked",
   "network.egress.reach.label": "Agents reach",
   "network.egress.reach.value": "{count, plural, one {# model provider} other {# model providers}}",

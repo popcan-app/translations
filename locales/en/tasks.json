@@ -5,7 +5,6 @@
   "agent.mayUse": "May use",
   "agent.mayUseValue": "{count, plural, one {# app} other {# apps}}",
   "agent.risky": "Risky steps",
-  "agent.riskyValue": "Ask me in Inbox",
   "agent.title": "What the agent should do",
   "budget.task": "This task today",
   "budget.taskValue": "{cost} · {tokens} tokens",
