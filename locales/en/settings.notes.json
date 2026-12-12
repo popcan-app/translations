@@ -32,6 +32,7 @@
   "nav.security.keywords": "Search keywords, space-separated; add words people would type in your language",
   "nav.storage.keywords": "Search keywords, space-separated; add words people would type in your language",
   "nav.updates.keywords": "Search keywords, space-separated; add words people would type in your language",
+  "network.capture.label": "Switch for decrypting the traffic of every app that has no choice of its own (setting network.mitm).",
   "network.egress.reach.label": "Which outside hosts agent containers may contact",
   "network.routing.description": "{dns} is the name of the DNS mode",
   "nodes.drain": "Move all devices off this node to other nodes",

@@ -138,6 +138,8 @@
   "nav.updates.keywords": "version update channel image",
   "nav.updates.label": "Updates",
   "network.address.title": "Address",
+  "network.capture.description": "Decrypt every app's HTTPS on all devices so agents and skills read the data apps receive. Pick Never on an app's page to keep it private",
+  "network.capture.label": "Capture app traffic",
   "network.certificate.description": "Renews automatically",
   "network.certificate.label": "Certificate",
   "network.certificate.valid": "Valid · {count, plural, one {# day} other {# days}}",
