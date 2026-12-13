@@ -198,6 +198,8 @@
   "passes.field.started": "Started",
   "passes.tag.live": "Live",
   "passes.used": "{name} used",
+  "paused.description": "Their app is not installed on any device, so their actions are off. They come back when it is installed again.",
+  "paused.title": "Paused",
   "receipts.downloadPdf": "Download PDF",
   "receipts.return.daysLeft": "{count, plural, one {# day left} other {# days left}}",
   "receipts.return.of": "{count, plural, one {of # day} other {of # days}}",
