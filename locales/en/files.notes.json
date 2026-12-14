@@ -2,7 +2,7 @@
   "access.askFirst": "What AI agents may do with the selected file: they must ask the user first.",
   "access.readWrite": "What AI agents may do with files in this folder.",
   "access.skillsOnly": "Agents can reach these files only through skills (scripted automations), not directly.",
-  "list.asleep.title": "{name} is a device name; asleep means the device screen is off.",
+  "list.asleep.title": "Shown when the phone container is stopped or offline.",
   "newFolder.invalid": "Characters listed literally; keep them as is.",
   "newFolder.location": "{where} is a storage location path.",
   "page.status": "Screen-reader status line; {used} and {total} are numbers in GB.",
@@ -14,6 +14,5 @@
   "transfer.moreItems": "Lists the first item names, then how many more; {names} is a comma-separated list.",
   "transfer.title": "Dialog title for copying or moving the selected items.",
   "transfer.to": "{where} is a storage location path, e.g. Phone / Documents.",
-  "upload.limits": "{size} is a preformatted file size, e.g. 100 MB.",
-  "volume.shared.subtitle": "{server} is the server's host name."
+  "upload.limits": "{size} is a preformatted file size, e.g. 100 MB."
 }

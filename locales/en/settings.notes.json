@@ -28,7 +28,6 @@
   "nav.general.keywords": "Search keywords, space-separated; add words people would type in your language",
   "nav.integrations.keywords": "Search keywords, space-separated; add words people would type in your language",
   "nav.network.keywords": "Search keywords, space-separated; add words people would type in your language",
-  "nav.nodes.keywords": "Search keywords, space-separated; add words people would type in your language",
   "nav.notify.keywords": "Search keywords, space-separated; add words people would type in your language",
   "nav.privacy.keywords": "Search keywords, space-separated; add words people would type in your language",
   "nav.security.keywords": "Search keywords, space-separated; add words people would type in your language",
@@ -39,10 +38,6 @@
   "network.capture.unsupported": "{name} is a device name; its Android image is older than the one that can trust Popcan's certificate.",
   "network.egress.reach.label": "Which outside hosts agent containers may contact",
   "network.routing.description": "{dns} is the name of the DNS mode",
-  "nodes.drain": "Move all devices off this node to other nodes",
-  "nodes.nodeDescription": "Followed by a disk usage tag",
-  "nodes.pair": "Add another server to this Popcan",
-  "nodes.uptime": "Uptime in days",
   "notify.messenger.label": "A chat messenger bot that delivers notifications",
   "option.runs": "Retention choice: keep the artifacts of the last N runs",
   "privacy.audit.description": "{period} is a retention period such as '1 year'",
@@ -56,5 +51,5 @@
   "storage.threshold.label": "Disk fullness above which automatic cleanup starts",
   "storage.trafficLogs": "Captured network traffic and logs",
   "updates.images.current": "The installed image is the latest",
-  "updates.images.deviceDescription": "{hash} is a short image digest"
+  "updates.images.deviceDescription": "Shown for the phone's Android image; {hash} is a short image digest"
 }

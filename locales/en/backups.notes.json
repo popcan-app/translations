@@ -1,6 +1,6 @@
 {
   "empty.description": "{time} is a clock time. 'Back up now' refers to the button label.",
-  "kpi.last.hint": "Duration the last backup run took across all devices.",
+  "kpi.last.hint": "Duration the last backup run took.",
   "kpi.next.hint": "The next backup comes from the daily scheduled task.",
   "kpi.restores.label": "Number of restores done.",
   "kpi.stored.value": "{size} is a number of gigabytes with one decimal, formatted by the app.",
@@ -14,5 +14,5 @@
   "settings.where.copy": "An additional copy kept elsewhere (e.g. S3 storage).",
   "settings.where.primary": "The main storage location of backups.",
   "table.device": "Column header: the backup's name.",
-  "table.warning": "Warning next to the table of backups for one device."
+  "table.warning": "Warning next to the table of phone backups."
 }

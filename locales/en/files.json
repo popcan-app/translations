@@ -8,9 +8,9 @@
   "error.rejected": "The device doesn't allow this folder.",
   "error.storage": "The device is out of space.",
   "error.tooLarge": "This file is too large to upload.",
-  "list.asleep.description": "Wake it to browse its files. The last listing is shown below.",
-  "list.asleep.noListing": "Wake it to browse its files.",
-  "list.asleep.title": "{name} is asleep",
+  "list.asleep.description": "Start the phone to browse its files.",
+  "list.asleep.noListing": "Start the phone to browse its files.",
+  "list.asleep.title": "Phone is offline",
   "list.empty.description": "Drop files here to upload them.",
   "list.empty.title": "This folder is empty",
   "list.label": "Files",
@@ -64,9 +64,6 @@
   "upload.limits": "Up to {files, plural, one {# file} other {# files}}, {size} each",
   "upload.summary": "{done, number} of {total, number} uploaded",
   "upload.title": "Upload files",
-  "volume.internal": "Internal storage",
-  "volume.internalAsleep": "Internal storage · asleep",
-  "volume.shared.label": "Shared folder",
-  "volume.shared.server": "On this server, for every device",
-  "volume.shared.subtitle": "On {server} · synced to all devices"
+  "volume.internal": "Phone storage",
+  "volume.internalAsleep": "Phone storage · offline"
 }
