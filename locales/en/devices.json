@@ -170,7 +170,7 @@
   "stage.createDisplay": "Use a Popcan display",
   "stage.failed": "The device failed to start.",
   "stage.label": "{name} screen",
-  "stage.missing": "Its container is gone. Delete the device or create it again.",
+  "stage.missing": "Its container is gone. Start the phone to create it again.",
   "stage.sleepingDescription": "The screen and encoder are off.",
   "stage.stopped": "The device is stopped.",
   "stage.takeOver": "Take over",
