@@ -1,0 +1,15 @@
+{
+  "cancelled": "The agent stopped before this card was ready.",
+  "unreadable": "This card can't be shown here. The agent has the same answer as text.",
+  "waiting": "Waiting for the agent",
+  "widget.actionsNote": "Buttons start working once the widget is saved.",
+  "widget.draft": "Widget draft",
+  "widget.imagesNote": "Some pictures are not shown in this preview.",
+  "widget.noSave": "Nothing is saved yet, and this card can't save it. Ask the agent to.",
+  "widget.replace": "Replace on Overview",
+  "widget.replaces": "Saving replaces your widget {id}; its place, size and look stay as they are.",
+  "widget.save": "Save to Overview",
+  "widget.saveFailed": "Not saved: {reason}",
+  "widget.saved": "Saved to Overview",
+  "widget.theme": "Theme"
+}

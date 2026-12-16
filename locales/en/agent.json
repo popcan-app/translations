@@ -18,7 +18,7 @@
   "budget.whenReached": "When reached",
   "chats.cost": "{cost} so far",
   "chats.new": "New chat",
-  "chats.placeholder": "Ask the agent to do something on a device",
+  "chats.placeholder": "Ask the agent to do something on the phone",
   "chats.running": "Running",
   "chats.title": "Chats",
   "connections.intro": "The built-in agent runs in its own container on your server. Connect the models it may use; the default handles chats and AI tasks.",

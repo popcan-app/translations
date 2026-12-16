@@ -193,7 +193,7 @@
   "tabs.label": "Device",
   "tabs.remote": "{name} · {server}",
   "wake.active": "Checking for notifications now",
-  "wake.alwaysOn": "Always-on devices get notifications as they come.",
+  "wake.alwaysOn": "An always-on phone gets notifications as they come.",
   "wake.description": "Starts the device now and then so its apps get what arrived while it slept.",
   "wake.interval.every15": "Every 15 min",
   "wake.interval.every30": "Every 30 min",

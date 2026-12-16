@@ -1,0 +1,6 @@
+{
+  "cancelled": "Shown on a chat card whose agent was stopped",
+  "widget.imagesNote": "Under a widget preview that left out pictures that are too big",
+  "widget.replaces": "{id} is the id of the owner's saved widget",
+  "widget.saveFailed": "{reason} is the server's explanation"
+}
