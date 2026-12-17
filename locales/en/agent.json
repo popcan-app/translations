@@ -31,7 +31,6 @@
   "container.title": "Container",
   "data.access.mcp": "MCP clients",
   "data.access.mcpValue": "Read-only",
-  "data.access.otherAgents": "Other agents read",
   "data.access.ownerSchema": "Owner changes the schema",
   "data.access.ownerWrites": "Owner writes",
   "data.access.title": "Who may use it",

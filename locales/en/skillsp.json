@@ -204,6 +204,7 @@
   "view.drawnAt": "Drawn {time}",
   "view.error": "Could not be drawn, so the last good one stays: {reason}",
   "view.never": "Not drawn yet",
+  "view.page": "Page",
   "view.wallet": "Wallet items",
   "view.widget": "Widget"
 }
