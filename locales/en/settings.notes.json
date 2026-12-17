@@ -13,8 +13,6 @@
   "appearance.stiffness": "Slider: stiffness of the spring animation",
   "appearance.tilt": "Slider: how far pressed controls tilt, in degrees",
   "appearance.unit.px": "Slider value in pixels",
-  "apps.exclude.title": "Group of switches; each one keeps Popcan from granting one kind of permission.",
-  "apps.special.battery": "Apps that ask to skip battery optimisation and may post notifications get unrestricted battery use.",
   "danger.export.description": "The English still says 'vault'; the screen is called Stash elsewhere",
   "danger.reset.button": "Opens a confirmation; the ellipsis means more input follows",
   "danger.zone.title": "Heading for destructive actions",

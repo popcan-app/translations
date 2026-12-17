@@ -1,4 +1,7 @@
 {
+  "apps.one": "Its own internet choice is on its Permissions page",
+  "apps.text": "Where a single app goes online from, and what it sends, is on its Permissions page",
+  "apps.title": "One app",
   "dns.blocking.ads.label": "Ads and trackers",
   "dns.blocking.adult.description": "Not used",
   "dns.blocking.adult.label": "Adult content",

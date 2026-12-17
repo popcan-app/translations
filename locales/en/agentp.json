@@ -136,7 +136,7 @@
   "role.using": "{model}, {connection}",
   "role.vision.label": "Look at pictures",
   "role.vision.sends": "Reads screenshots and photos for skills. Gets the picture without its metadata.",
-  "screen.hint": "Live view, read only. Open the device to control it.",
+  "screen.hint": "Live view, read only. Open it to use the app yourself.",
   "screen.open": "Open {name}",
   "screen.title": "Screen",
   "secretSet": "Saved. Type to replace it.",
