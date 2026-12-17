@@ -83,5 +83,9 @@
   "script.timeout": "Timeout",
   "script.timeoutValue": "{minutes} min",
   "script.title": "What runs",
+  "send.description": "Only for what this task sends, on top of the limits in the agent's settings; the stricter one wins. Empty means no limit of its own, 0 always asks.",
+  "send.openRequest": "Open the request",
+  "send.title": "SMS and mail limits",
+  "send.waiting": "{count, plural, one {# message waits} other {# messages wait}} for you",
   "when.title": "When"
 }
