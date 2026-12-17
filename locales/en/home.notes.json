@@ -1,0 +1,4 @@
+{
+  "tap.confirm": "{name} is the label of a button in a widget, also in the other tap.* messages",
+  "widget.offline": "{time} is when the shown data was read"
+}
