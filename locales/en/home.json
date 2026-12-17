@@ -20,8 +20,6 @@
   "run.started": "{name} started",
   "saveFailed": "The layout could not be saved. Try again.",
   "server.uptimeHours": "{hours, number} h",
-  "servers.role.main": "Main",
-  "servers.role.member": "Joined",
   "shot.loading": "Loading the run…",
   "shot.noRun": "This picture has no run attached.",
   "shot.run": "Run",
@@ -34,7 +32,6 @@
   "status.warn": "Due",
   "summary.agents.caption": "working now",
   "summary.agents.title": "Agents",
-  "summary.devices.caption": "of {total} running",
   "summary.devices.title": "Phone",
   "summary.disk.caption": "free on the server",
   "summary.disk.title": "Storage",
@@ -64,5 +61,7 @@
   "widget.more": "+{count} more",
   "widget.noData": "No data",
   "widget.offline": "Offline, data from {time}",
-  "widget.open": "Open"
+  "widget.open": "Open",
+  "widget.openTable": "Open the table",
+  "widget.stale": "Not up to date: {reason}"
 }

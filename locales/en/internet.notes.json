@@ -5,7 +5,6 @@
   "dns.encryption.protocol.https": "DNS over HTTPS; keep the acronym.",
   "dns.encryption.protocol.label": "Which protocol is used to ask the DNS resolver; options are plain, DNS over HTTPS, DNS over TLS.",
   "dns.encryption.protocol.tls": "DNS over TLS; keep the acronym.",
-  "dns.perDevice.sameAsAbove": "Option meaning this device uses the resolver chosen above.",
   "dns.recent.title": "List of recently blocked DNS requests.",
   "page.status": "Screen-reader status line. {resolver} is the DNS resolver name.",
   "routing.exit.block": "Exit that drops the traffic.",

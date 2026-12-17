@@ -1,0 +1,21 @@
+{
+  "table.addFilter": "Add filter",
+  "table.back": "Back to the table",
+  "table.column": "Column",
+  "table.condition": "Condition",
+  "table.empty": "No rows yet",
+  "table.failed": "The table can't be read now",
+  "table.filters": "Filters",
+  "table.no": "No",
+  "table.noMatch": "No rows match",
+  "table.op.contains": "contains",
+  "table.op.empty": "is empty",
+  "table.op.from": "from",
+  "table.op.is": "is",
+  "table.op.to": "up to",
+  "table.openRow": "Open the selected row",
+  "table.removeFilter": "Remove the filter {filter}",
+  "table.search": "Search the table",
+  "table.value": "Value",
+  "table.yes": "Yes"
+}

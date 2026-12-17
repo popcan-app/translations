@@ -118,7 +118,6 @@
   "general.weekStart.monday": "Monday",
   "general.weekStart.sunday": "Sunday",
   "integrations.calendar.copy": "Copy feed address",
-  "integrations.calendar.description": "Read-only feed of all device calendars",
   "integrations.calendar.label": "Subscribe from another app",
   "integrations.calendar.title": "Calendar",
   "integrations.deployKey.description": "Read and write, this server only",

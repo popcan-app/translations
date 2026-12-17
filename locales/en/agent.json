@@ -65,7 +65,6 @@
   "data.subtitle": "Databases that tasks, skills and agents keep",
   "inspector.chat.agent": "Agent",
   "inspector.chat.cost": "Cost",
-  "inspector.chat.device": "Device",
   "inspector.chat.label": "This chat",
   "inspector.chat.title": "This chat",
   "inspector.chat.toolCalls": "Tool calls",

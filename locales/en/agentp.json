@@ -1,8 +1,6 @@
 {
   "builtIn": "Built-in agent",
-  "chat.anyDevice": "Any device",
   "chat.clientOnly": "{name} opened this chat with its token. Only it can write here.",
-  "chat.device": "Device",
   "chat.empty": "Start a chat",
   "chat.emptyHint": "Ask the agent to check something on the phone, run a skill or fill a widget.",
   "chat.fromTask": "A task",

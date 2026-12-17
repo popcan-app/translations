@@ -7,7 +7,6 @@
   "count.backups": "{count, plural, one {# backup} other {# backups}}",
   "count.calendar": "{count, number} left today",
   "count.contacts": "{count, plural, one {# missed call} other {# missed calls}}",
-  "count.devices": "{count, plural, one {# phone} other {# phones}}",
   "count.inbox": "{count, plural, one {# needs you} other {# need you}}",
   "count.mail": "{count, number} unread",
   "count.news": "{count, number} new",

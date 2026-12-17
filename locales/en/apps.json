@@ -28,7 +28,6 @@
   "detail.tag.stopped": "Stopped",
   "detail.tag.system": "System app",
   "detail.tag.version": "v{version}",
-  "device.all": "All phones",
   "device.label": "Phone",
   "empty.noDevices": "Start the phone to see its apps.",
   "extras.agents.description": "Open it, tap and read its screen",

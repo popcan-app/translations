@@ -18,7 +18,6 @@
   "capability.tap": "Tap and type",
   "description.title": "Description",
   "editor.label": "Open files",
-  "editor.run": "Run on {device}",
   "editor.source": "Source of {file}",
   "files.label": "Skill files",
   "files.newFolder": "New folder",
@@ -33,8 +32,6 @@
   "page.status": "TypeScript {version} · {count, plural, one {# skill} other {# skills}} · {branch}",
   "page.subtitle": "TypeScript, versioned in git",
   "page.title": "Skills",
-  "runsFor.anyDevice": "Any device",
-  "runsFor.title": "Runs for",
   "usedBy.title": "Used by",
   "vault.title": "Reads from the vault"
 }

@@ -51,7 +51,6 @@
   "kind.browser": "Browser skill",
   "kind.label": "Kind",
   "kind.workflow": "Workflow",
-  "missingOn": "Not installed on",
   "name": "Name",
   "need.ai": "Ask the AI models you set up",
   "need.anyApp": "Open and stop any app",
@@ -62,6 +61,7 @@
   "need.camera": "Feed the device camera",
   "need.codes": "Wait for sign-in codes and links",
   "need.db": "Keep its own database",
+  "need.dbRead": "Read the database of {skill}",
   "need.devices": "See the phone and its screens",
   "need.devicesControl": "Tap, type and launch apps",
   "need.devicesShell": "Run device commands",
@@ -200,5 +200,10 @@
   "trace.tape": "Recorded as a tape",
   "trace.title": "Run trace",
   "tree": "Version hash",
-  "version": "Version"
+  "version": "Version",
+  "view.drawnAt": "Drawn {time}",
+  "view.error": "Could not be drawn, so the last good one stays: {reason}",
+  "view.never": "Not drawn yet",
+  "view.wallet": "Wallet items",
+  "view.widget": "Widget"
 }

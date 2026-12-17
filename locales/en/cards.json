@@ -109,5 +109,7 @@
   "widget.save": "Save to Overview",
   "widget.saveFailed": "Not saved: {reason}",
   "widget.saved": "Saved to Overview",
+  "widget.stale": "Not up to date: {reason}",
+  "widget.stored": "Widget as it is now",
   "widget.theme": "Theme"
 }
