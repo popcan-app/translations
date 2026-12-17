@@ -1,0 +1,10 @@
+{
+  "below": "Answer it under the chat.",
+  "gone.description": "It was answered long ago or never existed.",
+  "gone.title": "No such request",
+  "http": "This page is open without https, so others on this network could read what you type. Sign in here only on a network you trust.",
+  "note": "Saved in Stash. One-time codes are used once and not saved. The agent sees neither.",
+  "saved.title": "Use a saved sign-in",
+  "subtitle": "An agent needs a login. It never sees what you type.",
+  "title": "Sign in"
+}

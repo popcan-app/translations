@@ -1,5 +1,9 @@
 {
   "cancelled": "Shown on a chat card whose agent was stopped",
+  "signin.asks": "Before a quote of the agent's own words; {who} is the agent's name",
+  "signin.failed": "{reason} is the server's explanation",
+  "signin.someone": "Stands for {who} when the agent has no name",
+  "signin.title": "{name} is an app or a website",
   "widget.imagesNote": "Under a widget preview that left out pictures that are too big",
   "widget.replaces": "{id} is the id of the owner's saved widget",
   "widget.saveFailed": "{reason} is the server's explanation"

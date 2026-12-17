@@ -734,12 +734,35 @@ export type MessageKey =
   | "callsp.users.title"
   | "callsp.voicemail.description"
   | "cards.cancelled"
+  | "cards.signin.answered"
+  | "cards.signin.asks"
+  | "cards.signin.changed"
+  | "cards.signin.denied"
+  | "cards.signin.deny"
+  | "cards.signin.expired"
+  | "cards.signin.failed"
+  | "cards.signin.field.code"
+  | "cards.signin.field.login"
+  | "cards.signin.field.password"
+  | "cards.signin.hide"
+  | "cards.signin.linkOnly"
+  | "cards.signin.missing"
+  | "cards.signin.note"
+  | "cards.signin.open"
+  | "cards.signin.show"
+  | "cards.signin.someone"
+  | "cards.signin.submit"
+  | "cards.signin.title"
   | "cards.unreadable"
   | "cards.waiting"
   | "cards.widget.actionsNote"
   | "cards.widget.draft"
   | "cards.widget.imagesNote"
   | "cards.widget.noSave"
+  | "cards.widget.platform"
+  | "cards.widget.platforms.android"
+  | "cards.widget.platforms.iphone"
+  | "cards.widget.platforms.web"
   | "cards.widget.replace"
   | "cards.widget.replaces"
   | "cards.widget.save"
@@ -1548,6 +1571,7 @@ export type MessageKey =
   | "inbox.level.approval"
   | "inbox.level.prompt"
   | "inbox.level.reply"
+  | "inbox.level.signin"
   | "inbox.list.empty.description"
   | "inbox.list.empty.title"
   | "inbox.list.label"
@@ -2343,6 +2367,9 @@ export type MessageKey =
   | "settings.about.support.button"
   | "settings.about.support.label"
   | "settings.about.tagline"
+  | "settings.access.autonomous.description"
+  | "settings.access.autonomous.switchLabel"
+  | "settings.access.autonomous.title"
   | "settings.access.capability.backupsRead"
   | "settings.access.capability.devicesUse"
   | "settings.access.capability.skillsRun"
@@ -2826,6 +2853,14 @@ export type MessageKey =
   | "shell.status.devices"
   | "shell.status.free"
   | "shell.update.portal.title"
+  | "signin.below"
+  | "signin.gone.description"
+  | "signin.gone.title"
+  | "signin.http"
+  | "signin.note"
+  | "signin.saved.title"
+  | "signin.subtitle"
+  | "signin.title"
   | "skills.about.entry"
   | "skills.about.lastRun"
   | "skills.about.name"
@@ -3310,6 +3345,7 @@ export type MessageKey =
   | "tasks.page.title"
   | "tasks.profile.item"
   | "tasks.profile.main"
+  | "tasks.run.continued"
   | "tasks.run.failed.title"
   | "tasks.run.runAgain"
   | "tasks.run.title"
@@ -4840,6 +4876,25 @@ export type MessageKey =
   | "ui.widgetChart.categoryHeader"
   | "ui.widgetChart.empty"
   | "ui.widgetChart.totalHeader"
+  | "ui.widgetFace.add"
+  | "ui.widgetFace.days"
+  | "ui.widgetFace.empty"
+  | "ui.widgetFace.goesTo"
+  | "ui.widgetFace.goesVia"
+  | "ui.widgetFace.hide"
+  | "ui.widgetFace.mapCredit"
+  | "ui.widgetFace.more"
+  | "ui.widgetFace.next"
+  | "ui.widgetFace.noTime"
+  | "ui.widgetFace.opening"
+  | "ui.widgetFace.page"
+  | "ui.widgetFace.previous"
+  | "ui.widgetFace.revealFailed"
+  | "ui.widgetFace.sent"
+  | "ui.widgetFace.settled"
+  | "ui.widgetFace.step"
+  | "ui.widgetFace.timeUp"
+  | "ui.widgetFace.undo"
   | "ui.widgetGallery.failedLabel"
   | "ui.widgetList.empty"
   | "ui.widgetList.moreLabel"
@@ -5345,6 +5400,11 @@ export interface MessageArgs {
   "callsp.users.created": { name: string | number }
   "callsp.users.online": { count: number }
   "callsp.users.removeConfirm": { name: string | number }
+  "cards.signin.asks": { who: string | number }
+  "cards.signin.failed": { reason: string | number }
+  "cards.signin.hide": { field: string | number }
+  "cards.signin.show": { field: string | number }
+  "cards.signin.title": { name: string | number }
   "cards.widget.replaces": { id: string | number }
   "cards.widget.saveFailed": { reason: string | number }
   "contacts.access.apps.chosen": { contacts: number; device: string | number; labels: number }
@@ -5583,6 +5643,7 @@ export interface MessageArgs {
   "overview.summary.tasks.caption": { count: number }
   "overview.widget.label": { maker: string | number; title: string | number }
   "overview.widget.remove": { title: string | number }
+  "settings.access.autonomous.switchLabel": { name: string | number }
   "settings.appearance.sidebarWidth.value": { width: string | number }
   "settings.appearance.unit.degrees": { value: string | number }
   "settings.appearance.unit.percent": { value: string | number }
@@ -5993,6 +6054,16 @@ export interface MessageArgs {
   "ui.walletFace.numberLabel": { last: "none" | (string & {}) }
   "ui.weekGrid.moreLabel": { count: string | number }
   "ui.widgetCard.makerLabel": { maker: string | number; updated: "none" | (string & {}) }
+  "ui.widgetFace.add": { step: string | number; what: string | number }
+  "ui.widgetFace.days": { days: string | number; hours: string | number }
+  "ui.widgetFace.goesTo": { who: string | number }
+  "ui.widgetFace.goesVia": { skill: string | number; who: string | number }
+  "ui.widgetFace.more": { count: string | number }
+  "ui.widgetFace.next": { at: string | number; total: string | number }
+  "ui.widgetFace.page": { at: string | number; total: string | number }
+  "ui.widgetFace.previous": { at: string | number; total: string | number }
+  "ui.widgetFace.settled": { done: string | number; total: string | number }
+  "ui.widgetFace.step": { at: string | number; total: string | number }
   "ui.widgetList.moreLabel": { hidden: string | number }
   "ui.widgetLookMenu.menuLabel": { title: string | number }
   "ui.widgetUpdated.days": { count: string | number }

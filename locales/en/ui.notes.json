@@ -21,5 +21,10 @@
   "uploadDialog.limits": "{maxFiles} is the file limit (0 when only the size is limited); {maxSize} is a formatted size, or none.",
   "variablesForm.removeLabel": "{name} is the variable name, or none for an unnamed row; {position} is its row number.",
   "walletFace.numberLabel": "{last} is the last digits, or none when the number is hidden.",
-  "widgetCard.makerLabel": "{updated} is a relative time, or none when never updated."
+  "widgetCard.makerLabel": "{updated} is a relative time, or none when never updated.",
+  "widgetFace.add": "Spoken label of a counter button; {step} is the amount, {what} what is counted",
+  "widgetFace.days": "Countdown: days and hours, as short as possible",
+  "widgetFace.goesVia": "{who} receives the typed text, {skill} is the skill that passes it on",
+  "widgetFace.mapCredit": "Required credit, do not translate",
+  "widgetFace.settled": "People who paid their share of a bill"
 }

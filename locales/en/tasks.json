@@ -49,6 +49,7 @@
   "page.title": "Tasks",
   "profile.item": "Profile {id}",
   "profile.main": "Main (0)",
+  "run.continued": "This run waited for your sign-in and went on as a new run.",
   "run.failed.title": "Stopped at step {step}",
   "run.runAgain": "Run again",
   "run.title": "Run {id}",

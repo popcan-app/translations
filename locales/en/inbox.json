@@ -206,6 +206,7 @@
   "level.approval": "Needs approval",
   "level.prompt": "Asks you",
   "level.reply": "Reply",
+  "level.signin": "Sign in",
   "list.empty.description": "Notifications from apps and agents land here.",
   "list.empty.title": "All caught up",
   "list.label": "Notifications",
