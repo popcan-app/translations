@@ -1906,6 +1906,7 @@ export type MessageKey =
   | "inbox.openChat"
   | "inbox.openSkill"
   | "inbox.openTask"
+  | "inbox.option.accept"
   | "inbox.option.discard"
   | "inbox.option.keep"
   | "inbox.option.leave"
@@ -3134,6 +3135,11 @@ export type MessageKey =
   | "skillsp.discard.confirm"
   | "skillsp.discard.label"
   | "skillsp.discard.question"
+  | "skillsp.editing.by"
+  | "skillsp.editing.end"
+  | "skillsp.editing.repair"
+  | "skillsp.editing.take"
+  | "skillsp.editing.you"
   | "skillsp.empty.description"
   | "skillsp.empty.title"
   | "skillsp.files"
@@ -3148,6 +3154,10 @@ export type MessageKey =
   | "skillsp.history"
   | "skillsp.hosts"
   | "skillsp.inspector"
+  | "skillsp.kind.app"
+  | "skillsp.kind.browser"
+  | "skillsp.kind.label"
+  | "skillsp.kind.workflow"
   | "skillsp.missingOn"
   | "skillsp.name"
   | "skillsp.need.ai"
@@ -3520,6 +3530,7 @@ export type MessageKey =
   | "tasks.detail.enabled"
   | "tasks.detail.madeBy"
   | "tasks.detail.runNow"
+  | "tasks.detail.skippedEditing"
   | "tasks.device.all"
   | "tasks.edit.agentNote"
   | "tasks.edit.badParams"
@@ -5982,6 +5993,8 @@ export interface MessageArgs {
   "skillsp.delete.title": { slug: string | number }
   "skillsp.delete.walletItems": { count: number }
   "skillsp.delete.widgets": { count: number }
+  "skillsp.editing.by": { name: string | number }
+  "skillsp.editing.repair": { name: string | number }
   "skillsp.folder.description": { skill: string | number }
   "skillsp.need.app": { app: string | number }
   "skillsp.need.appData": { app: string | number }
