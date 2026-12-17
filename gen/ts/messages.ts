@@ -606,6 +606,17 @@ export type MessageKey =
   | "auth.signIn.noOwner"
   | "auth.signIn.title"
   | "backups.beforeUpdates.hint"
+  | "backups.contents.declared"
+  | "backups.contents.kind.app"
+  | "backups.contents.kind.browser"
+  | "backups.contents.kind.database"
+  | "backups.contents.kind.storage"
+  | "backups.contents.missing.appMissing"
+  | "backups.contents.missing.failed"
+  | "backups.contents.missing.newerImage"
+  | "backups.contents.missing.notFound"
+  | "backups.contents.missing.phoneOff"
+  | "backups.contents.missing.tooLarge"
   | "backups.contents.noDevices"
   | "backups.contents.title"
   | "backups.contents.withDevices"
@@ -647,10 +658,14 @@ export type MessageKey =
   | "backups.page.statusBytes"
   | "backups.page.subtitle"
   | "backups.page.subtitleServer"
+  | "backups.part.agentData"
+  | "backups.part.appFiles"
   | "backups.part.database"
   | "backups.part.devices"
   | "backups.part.skills"
   | "backups.part.stashKey"
+  | "backups.part.storage"
+  | "backups.restore.appsWaiting"
   | "backups.restore.cancel"
   | "backups.restore.confirm"
   | "backups.restore.deviceDone"
@@ -2138,6 +2153,12 @@ export type MessageKey =
   | "internetp.vpn.config.description"
   | "internetp.vpn.edit.config"
   | "internetp.vpn.edit.configHint"
+  | "internetp.vpn.edit.country"
+  | "internetp.vpn.edit.countryHint"
+  | "internetp.vpn.edit.countryWrong"
+  | "internetp.vpn.edit.tags"
+  | "internetp.vpn.edit.tagsHint"
+  | "internetp.vpn.edit.tagsWrong"
   | "internetp.vpn.edit.title"
   | "internetp.vpn.empty.description"
   | "internetp.vpn.empty.title"
@@ -3193,6 +3214,7 @@ export type MessageKey =
   | "skillsp.delete.kept"
   | "skillsp.delete.loading"
   | "skillsp.delete.sealedCodes"
+  | "skillsp.delete.storage"
   | "skillsp.delete.tasks"
   | "skillsp.delete.title"
   | "skillsp.delete.walletItems"
@@ -3244,11 +3266,13 @@ export type MessageKey =
   | "skillsp.need.mail"
   | "skillsp.need.mailSend"
   | "skillsp.need.net"
+  | "skillsp.need.notifications"
   | "skillsp.need.notify"
   | "skillsp.need.sandbox"
   | "skillsp.need.sms"
   | "skillsp.need.smsSend"
   | "skillsp.need.stashOtp"
+  | "skillsp.need.storage"
   | "skillsp.need.subdomains"
   | "skillsp.need.traffic"
   | "skillsp.need.wallet"
@@ -3324,6 +3348,7 @@ export type MessageKey =
   | "skillsp.review.gate.title"
   | "skillsp.review.hidden"
   | "skillsp.review.latest"
+  | "skillsp.review.missed"
   | "skillsp.review.mixed"
   | "skillsp.review.noReject"
   | "skillsp.review.notSeen"
@@ -3535,6 +3560,19 @@ export type MessageKey =
   | "stash.secret.hidden"
   | "stash.secret.hide"
   | "stash.secret.reveal"
+  | "stash.slots.actionEmpty"
+  | "stash.slots.description"
+  | "stash.slots.empty"
+  | "stash.slots.entry"
+  | "stash.slots.kind.account"
+  | "stash.slots.kind.card"
+  | "stash.slots.kind.secret"
+  | "stash.slots.none.description"
+  | "stash.slots.none.title"
+  | "stash.slots.profile"
+  | "stash.slots.title"
+  | "stash.slots.unused"
+  | "stash.slots.usedBy"
   | "stash.value.code"
   | "stash.value.passkey"
   | "stash.value.password"
@@ -3589,6 +3627,9 @@ export type MessageKey =
   | "tasks.agent.instructions"
   | "tasks.agent.mayUse"
   | "tasks.agent.mayUseValue"
+  | "tasks.agent.model"
+  | "tasks.agent.modelAgent"
+  | "tasks.agent.modelFast"
   | "tasks.agent.risky"
   | "tasks.agent.title"
   | "tasks.budget.task"
@@ -3596,22 +3637,50 @@ export type MessageKey =
   | "tasks.budget.today"
   | "tasks.budget.tokens"
   | "tasks.budget.value"
+  | "tasks.detail.badFile"
   | "tasks.detail.empty.description"
   | "tasks.detail.empty.title"
   | "tasks.detail.enabled"
+  | "tasks.detail.fromSkill"
   | "tasks.detail.madeBy"
+  | "tasks.detail.noAccess"
+  | "tasks.detail.notAllowed"
+  | "tasks.detail.queueFull"
+  | "tasks.detail.resting"
   | "tasks.detail.runNow"
   | "tasks.detail.skippedEditing"
   | "tasks.edit.agentNote"
   | "tasks.edit.badParams"
+  | "tasks.edit.fileNote"
   | "tasks.edit.profile"
   | "tasks.edit.profileHint"
+  | "tasks.edit.skillNote"
   | "tasks.event.apkInstalled"
   | "tasks.event.deviceStarted"
   | "tasks.event.serverStarted"
   | "tasks.filter.agents"
   | "tasks.filter.label"
   | "tasks.filter.scripts"
+  | "tasks.hook.app.hint"
+  | "tasks.hook.app.label"
+  | "tasks.hook.from.hint"
+  | "tasks.hook.from.label"
+  | "tasks.hook.from.mailHint"
+  | "tasks.hook.kind.appUpdated"
+  | "tasks.hook.kind.call"
+  | "tasks.hook.kind.label"
+  | "tasks.hook.kind.mail"
+  | "tasks.hook.kind.notification"
+  | "tasks.hook.kind.sms"
+  | "tasks.hook.mailNote"
+  | "tasks.hook.narrow"
+  | "tasks.hook.note"
+  | "tasks.hook.text.appUpdated"
+  | "tasks.hook.text.from"
+  | "tasks.hook.text.notification"
+  | "tasks.hook.text.words"
+  | "tasks.hook.words.hint"
+  | "tasks.hook.words.label"
   | "tasks.list.empty.description"
   | "tasks.list.empty.title"
   | "tasks.list.label"
@@ -3635,6 +3704,7 @@ export type MessageKey =
   | "tasks.run.continued"
   | "tasks.run.failed.title"
   | "tasks.run.runAgain"
+  | "tasks.run.startedBy"
   | "tasks.run.title"
   | "tasks.run.tokens.input"
   | "tasks.run.tokens.output"
@@ -3652,6 +3722,7 @@ export type MessageKey =
   | "tasks.runs.open"
   | "tasks.runs.title"
   | "tasks.schedule.daily"
+  | "tasks.schedule.hand"
   | "tasks.schedule.hours"
   | "tasks.schedule.minutes"
   | "tasks.schedule.weekly"
@@ -3669,6 +3740,11 @@ export type MessageKey =
   | "tasks.send.openRequest"
   | "tasks.send.title"
   | "tasks.send.waiting"
+  | "tasks.when.hand"
+  | "tasks.when.handNote"
+  | "tasks.when.hook"
+  | "tasks.when.mode"
+  | "tasks.when.schedule"
   | "tasks.when.title"
   | "ui.accessMatrix.cellLabel"
   | "ui.accessMatrix.empty"
@@ -5713,6 +5789,7 @@ export interface MessageArgs {
   "apps.storage.chartLabel": { app: string | number; cache: string | number; data: string | number }
   "apps.storage.total": { size: string | number }
   "appsdata.skipped": { count: number }
+  "backups.contents.declared": { time: string | number }
   "backups.devices.count": { count: number }
   "backups.empty.description": { time: string | number }
   "backups.kpi.last.hint": { minutes: number }
@@ -5724,6 +5801,7 @@ export interface MessageArgs {
   "backups.label.app": { app: string | number }
   "backups.page.status": { size: string | number }
   "backups.page.statusBytes": { size: string | number }
+  "backups.restore.appsWaiting": { count: number }
   "backups.restore.deviceDone": { device: string | number }
   "backups.restore.pending": { id: string | number }
   "backups.settings.encryption.keySource": { source: string | number }
@@ -6108,6 +6186,7 @@ export interface MessageArgs {
   "skillsp.delete.drafts": { count: number }
   "skillsp.delete.functions": { count: number }
   "skillsp.delete.sealedCodes": { count: number }
+  "skillsp.delete.storage": { count: number }
   "skillsp.delete.tasks": { count: number }
   "skillsp.delete.title": { slug: string | number }
   "skillsp.delete.walletItems": { count: number }
@@ -6161,6 +6240,10 @@ export interface MessageArgs {
   "stash.page.status": { entries: number; passwords: number }
   "stash.persona.add": { list: "addresses" | "emails" | "phones" | (string & {}) }
   "stash.persona.remove": { field: string | number }
+  "stash.slots.actionEmpty": { count: number }
+  "stash.slots.entry": { title: string | number }
+  "stash.slots.profile": { profile: number }
+  "stash.slots.usedBy": { skills: string | number }
   "support.cta.support": { amount: string | number; frequency: "month" | (string & {}) }
   "support.goal.meta": { days: number; supporters: number }
   "support.goal.title": { month: string | number }
@@ -6168,8 +6251,16 @@ export interface MessageArgs {
   "tasks.budget.taskValue": { cost: string | number; tokens: string | number }
   "tasks.budget.tokens": { max: string | number; used: string | number }
   "tasks.budget.value": { max: string | number; used: string | number }
+  "tasks.detail.fromSkill": { slug: string | number }
   "tasks.detail.madeBy": { name: string | number }
+  "tasks.detail.resting": { time: string | number }
   "tasks.edit.agentNote": { name: string | number }
+  "tasks.edit.fileNote": { path: string | number }
+  "tasks.edit.skillNote": { slug: string | number }
+  "tasks.hook.text.appUpdated": { app: string | number }
+  "tasks.hook.text.from": { from: string | number; what: string | number }
+  "tasks.hook.text.notification": { app: string | number }
+  "tasks.hook.text.words": { what: string | number; words: string | number }
   "tasks.list.scheduleBy": { name: string | number; schedule: string | number }
   "tasks.page.status": { active: string | number; running: string | number }
   "tasks.profile.item": { id: string | number }
