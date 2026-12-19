@@ -766,6 +766,8 @@
   "gitStatusMark.statusLabels.renamed": "Renamed",
   "gitStatusMark.statusLabels.untracked": "Untracked",
   "goalMeter.valueText": "{current} of {goal}",
+  "gridOverlay.back": "Larger squares",
+  "gridOverlay.backHint": "Backspace shows larger squares",
   "gridOverlay.cell": "Square {number}",
   "gridOverlay.label": "Grid",
   "gridOverlay.tapHint": "Enter taps",

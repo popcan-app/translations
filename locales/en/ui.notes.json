@@ -11,7 +11,7 @@
   "deviceA11yMirror.menu": "{name} is the name of the element on the phone's screen, or none.",
   "deviceA11yMirror.paused": "{app} is the name of the app the owner excluded from accessibility, or none.",
   "deviceA11yMirror.window": "{app} is the app, {title} the window title; when one is missing or both are the same, the panel shows only one.",
-  "gridOverlay.cell": "{number} is the square's number, 1 to 9, as shown on screen.",
+  "gridOverlay.cell": "{number} is the square's number as shown on screen, from 1 up to the number of squares (9 by default, more on a larger grid).",
   "launcherEditor.moved": "{section} is the section name, or none when there is no section.",
   "launcherEditor.visibilityChanged": "{hidden} is true or false.",
   "levelCard.heading": "{title} is the level title, or none when the level has no title.",
