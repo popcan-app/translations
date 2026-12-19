@@ -4443,6 +4443,7 @@ const messages: Messages = {
   "ui.appWindow.inspectorLabel": "Inspector",
   "ui.appWindow.resizeLabel": "Resize {pane}",
   "ui.appWindow.sidebarLabel": "Sidebar",
+  "ui.appWindow.skipLabel": "Skip to content",
   "ui.appearancePanel.currentLabel": "now",
   "ui.appearancePanel.followSystemLabel": "Match system",
   "ui.appearancePanel.glassLabel": "Frosted glass",

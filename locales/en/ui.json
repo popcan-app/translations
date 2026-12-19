@@ -231,6 +231,7 @@
   "appWindow.inspectorLabel": "Inspector",
   "appWindow.resizeLabel": "Resize {pane}",
   "appWindow.sidebarLabel": "Sidebar",
+  "appWindow.skipLabel": "Skip to content",
   "appearancePanel.currentLabel": "now",
   "appearancePanel.followSystemLabel": "Match system",
   "appearancePanel.glassLabel": "Frosted glass",
