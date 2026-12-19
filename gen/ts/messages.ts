@@ -4525,6 +4525,7 @@ export type MessageKey =
   | "ui.appWindow.inspectorLabel"
   | "ui.appWindow.resizeLabel"
   | "ui.appWindow.sidebarLabel"
+  | "ui.appWindow.skipLabel"
   | "ui.appearancePanel.currentLabel"
   | "ui.appearancePanel.followSystemLabel"
   | "ui.appearancePanel.glassLabel"
