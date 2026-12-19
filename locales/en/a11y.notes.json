@@ -3,6 +3,12 @@
   "driver.agent": "Spoken to screen reader users when an AI agent takes over the phone",
   "gestures.where": "Where the gesture buttons touch the phone's screen",
   "key.ctrlBracket": "Keyboard shortcut; keep the key names as on the keyboard",
+  "mirror.excluded": "{app} is the name of an app on the phone, or none when it is not known. A banking app, for example, may refuse to run while a screen reader is on",
+  "mirror.password": "Read for a password field of the phone; the password itself is never shown",
+  "mirror.readOnly": "{agent} is the name of an AI agent, or none when it has no name",
+  "mirror.window": "Spoken when the phone shows another app or window: the app's name, then the window's title",
+  "notifications.meta": "Under a phone notification: the app that sent it, then when",
   "screen.hint.idle": "Shown under the live phone screen while it has keyboard focus. {key} is a shortcut such as Ctrl+]",
+  "shortcut.view": "Keyboard shortcut action: show the phone's screen as video or as text for a screen reader",
   "time.more": "Button: let an approval or question wait longer for your answer"
 }
