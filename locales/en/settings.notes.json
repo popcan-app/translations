@@ -1,7 +1,11 @@
 {
   "access.capability.vaultBound": "Capability granted to a client: read only the vault entries bound to it",
   "accessibility.contrast.system": "Follow the contrast setting of the computer",
+  "accessibility.fixes.app": "{app} is the name of an app on the phone",
+  "accessibility.fixes.gesture": "{gesture} is one of settings.accessibility.fixes.gestureOf.*",
+  "accessibility.fixes.role": "{role} is the name of a role, like Button, in lower case where the language needs it",
   "accessibility.keys.description": "Keep the key names as on the keyboard",
+  "accessibility.models.leaves": "{host} is the address of the server that gets the screen contents",
   "accessibility.profile.applied": "{profile} is the name of a tile, such as Screen reader",
   "accessibility.profile.title": "A question with tiles to pick from: how the owner uses a computer (screen reader, switch, voice, larger text)",
   "accessibility.releaseKey.label": "Setting: the key that hands the keyboard back from the phone's screen to the panel",
