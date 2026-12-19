@@ -9,7 +9,6 @@
   "accessibility.profile.applied": "{profile} is the name of a tile, such as Screen reader",
   "accessibility.profile.title": "A question with tiles to pick from: how the owner uses a computer (screen reader, switch, voice, larger text)",
   "accessibility.releaseKey.label": "Setting: the key that hands the keyboard back from the phone's screen to the panel",
-  "accessibility.toastTimeout.label": "Setting: how long short pop-up messages stay before hiding by themselves",
   "appearance.blur": "Slider: strength of the background blur on frosted surfaces",
   "appearance.controlCorners": "Slider: corner rounding of buttons and fields",
   "appearance.damping": "Slider: damping of the spring animation",
