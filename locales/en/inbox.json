@@ -80,6 +80,8 @@
   "calls.services.vonage": "SMS and voice",
   "calls.settings.answer.description": "It asks who is calling and leaves you a summary",
   "calls.settings.answer.label": "Agent answers unknown numbers",
+  "calls.settings.captions.description": "What the other side says is written down while you talk, by the stt model, with the consent of Calls to text. Nothing is kept.",
+  "calls.settings.captions.label": "Live captions during calls",
   "calls.settings.record.description": "Only where the law of both sides allows it",
   "calls.settings.record.label": "Record calls",
   "calls.settings.spam": "Block likely spam",
