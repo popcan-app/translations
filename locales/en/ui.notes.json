@@ -11,6 +11,8 @@
   "deviceA11yMirror.menu": "{name} is the name of the element on the phone's screen, or none.",
   "deviceA11yMirror.paused": "{app} is the name of the app the owner excluded from accessibility, or none.",
   "deviceA11yMirror.window": "{app} is the app, {title} the window title; when one is missing or both are the same, the panel shows only one.",
+  "diffView.modeLabel": "Accessible name of the switch between the unified and the side-by-side layout of a code diff.",
+  "diffView.unifiedLabel": "Diff layout with removed and added lines in one column.",
   "gridOverlay.cell": "{number} is the square's number as shown on screen, from 1 up to the number of squares (9 by default, more on a larger grid).",
   "launcherEditor.moved": "{section} is the section name, or none when there is no section.",
   "launcherEditor.visibilityChanged": "{hidden} is true or false.",
