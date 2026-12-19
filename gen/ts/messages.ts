@@ -551,6 +551,40 @@ export type MessageKey =
   | "agentp.mcp.scopesHintLite"
   | "agentp.mcp.tokenName"
   | "agentp.mcp.tokenOnce"
+  | "agentp.mcpServers.add"
+  | "agentp.mcpServers.auth.bearer"
+  | "agentp.mcpServers.auth.none"
+  | "agentp.mcpServers.check"
+  | "agentp.mcpServers.checked"
+  | "agentp.mcpServers.delete"
+  | "agentp.mcpServers.empty"
+  | "agentp.mcpServers.enabled"
+  | "agentp.mcpServers.error"
+  | "agentp.mcpServers.intro"
+  | "agentp.mcpServers.name"
+  | "agentp.mcpServers.nameHint"
+  | "agentp.mcpServers.neverChecked"
+  | "agentp.mcpServers.noTools"
+  | "agentp.mcpServers.private"
+  | "agentp.mcpServers.privateHint"
+  | "agentp.mcpServers.reach.both"
+  | "agentp.mcpServers.reach.chat"
+  | "agentp.mcpServers.reach.runtime"
+  | "agentp.mcpServers.signIn"
+  | "agentp.mcpServers.title"
+  | "agentp.mcpServers.token"
+  | "agentp.mcpServers.tokenHint"
+  | "agentp.mcpServers.tool.allow"
+  | "agentp.mcpServers.tool.ask"
+  | "agentp.mcpServers.tool.enabled"
+  | "agentp.mcpServers.tool.mutates"
+  | "agentp.mcpServers.tool.state.changed"
+  | "agentp.mcpServers.tool.state.new"
+  | "agentp.mcpServers.tool.stateHint"
+  | "agentp.mcpServers.tools"
+  | "agentp.mcpServers.url"
+  | "agentp.mcpServers.urlHint"
+  | "agentp.mcpServers.who"
   | "agentp.problem.budget"
   | "agentp.problem.consent"
   | "agentp.problem.disabled"
@@ -6999,6 +7033,9 @@ export interface MessageArgs {
   "agentp.ext.terms": { vendor: string | number }
   "agentp.ext.version": { version: string | number }
   "agentp.ext.via": { vendor: string | number }
+  "agentp.mcpServers.checked": { time: string | number }
+  "agentp.mcpServers.error": { error: string | number }
+  "agentp.mcpServers.tools": { count: number }
   "agentp.problem.external": { name: string | number }
   "agentp.role.changeTitle": { role: string | number }
   "agentp.role.goesTo": { address: string | number }
