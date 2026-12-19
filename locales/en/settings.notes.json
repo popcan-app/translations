@@ -1,5 +1,8 @@
 {
   "access.capability.vaultBound": "Capability granted to a client: read only the vault entries bound to it",
+  "accessibility.contrast.system": "Follow the contrast setting of the computer",
+  "accessibility.releaseKey.label": "Setting: the key that hands the keyboard back from the phone's screen to the panel",
+  "accessibility.toastTimeout.label": "Setting: how long short pop-up messages stay before hiding by themselves",
   "appearance.blur": "Slider: strength of the background blur on frosted surfaces",
   "appearance.controlCorners": "Slider: corner rounding of buttons and fields",
   "appearance.damping": "Slider: damping of the spring animation",
@@ -54,5 +57,6 @@
   "upkeep.job.dexopt": "Android compiling apps ahead of time so they start faster (dexopt).",
   "upkeep.next.value": "{start} and {end} are formatted dates and times of the window's start and end.",
   "upkeep.status.late": "Status tag of a job in the log of service time: it did not start because the window had too little time left.",
-  "upkeep.status.nothing": "Status tag of a job in the log of service time: it ran and found nothing to do."
+  "upkeep.status.nothing": "Status tag of a job in the log of service time: it ran and found nothing to do.",
+  "voice.endOfSpeech.value": "Milliseconds of silence"
 }
