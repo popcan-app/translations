@@ -5187,6 +5187,9 @@ export type MessageKey =
   | "ui.chatThread.agentLabel"
   | "ui.chatThread.clippedLabel"
   | "ui.chatThread.codeLabel"
+  | "ui.chatThread.codeMoreLines"
+  | "ui.chatThread.copiedCodeLabel"
+  | "ui.chatThread.copyCodeLabel"
   | "ui.chatThread.label"
   | "ui.chatThread.loadEarlierLabel"
   | "ui.chatThread.typingLabel"
@@ -5676,6 +5679,9 @@ export type MessageKey =
   | "ui.mailFolderList.countLabel"
   | "ui.mailFolderList.unreadLabel"
   | "ui.markdownView.codeLabel"
+  | "ui.markdownView.copiedLabel"
+  | "ui.markdownView.copyLabel"
+  | "ui.markdownView.moreLines"
   | "ui.mcpEndpoint.snippetsLabel"
   | "ui.mcpEndpoint.urlLabel"
   | "ui.messageList.attachmentsLabel"
@@ -7722,6 +7728,7 @@ export interface MessageArgs {
   "ui.cardView.copy": { field: string | number }
   "ui.cardView.numberEnding": { last: "none" | (string & {}) }
   "ui.changeHistory.showMoreLabel": { count: string | number }
+  "ui.chatThread.codeMoreLines": { count: number }
   "ui.codeBlock.moreLines": { count: number }
   "ui.codeCard.expiresLabel": { countdown: string | number }
   "ui.codeEditor.tooLongText": { maxLength: string | number }
@@ -7825,6 +7832,7 @@ export interface MessageArgs {
   "ui.mailComposer.removeAttachmentLabel": { name: string | number }
   "ui.mailFolderList.countLabel": { count: number }
   "ui.mailFolderList.unreadLabel": { count: string | number }
+  "ui.markdownView.moreLines": { count: number }
   "ui.messageList.attachmentsLabel": { count: number }
   "ui.messageView.moreLabel": { count: string | number }
   "ui.messageView.openAttachmentLabel": { name: string | number }
