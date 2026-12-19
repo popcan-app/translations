@@ -25,6 +25,8 @@
   "danger.export.description": "The English still says 'vault'; the screen is called Stash elsewhere",
   "danger.reset.button": "Opens a confirmation; the ellipsis means more input follows",
   "danger.zone.title": "Heading for destructive actions",
+  "general.parallel.backoff": "Shown when the server runs one job fewer because its memory or processors are busy",
+  "general.parallel.label": "Setting: how many background jobs the server runs at the same time",
   "integrations.deployKey.label": "SSH key that gives this server access to the skills repository",
   "links.label": "Heading for links to settings that live on other screens",
   "links.vault": "Name of the stash screen (passwords, cards, personas, variables)",

@@ -3499,6 +3499,12 @@ export type MessageKey =
   | "settings.general.owner.aria"
   | "settings.general.owner.description"
   | "settings.general.owner.label"
+  | "settings.general.parallel.auto"
+  | "settings.general.parallel.backoff"
+  | "settings.general.parallel.description"
+  | "settings.general.parallel.label"
+  | "settings.general.parallel.now"
+  | "settings.general.parallel.title"
   | "settings.general.region.title"
   | "settings.general.server.title"
   | "settings.general.shortcuts.description"
@@ -7414,6 +7420,8 @@ export interface MessageArgs {
   "settings.appearance.unit.degrees": { value: string | number }
   "settings.appearance.unit.percent": { value: string | number }
   "settings.appearance.unit.px": { value: string | number }
+  "settings.general.parallel.auto": { count: number }
+  "settings.general.parallel.now": { count: number }
   "settings.git.key.lastUsed": { when: string | number }
   "settings.git.key.question": { name: string | number }
   "settings.integrations.webhooks.events": { failures: number }
