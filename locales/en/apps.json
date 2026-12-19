@@ -401,7 +401,7 @@
   "phone.space.part.phones": "Other phones",
   "phone.space.part.phonesText": "{count, plural, one {# more phone on this server} other {# more phones on this server}}",
   "phone.space.part.popcan": "Popcan's data",
-  "phone.space.part.popcanText": "Settings, backups, recordings and logs",
+  "phone.space.part.popcanText": "Settings, backups, recordings, logs and agents' files",
   "phone.space.part.snapshots": "Copies of the phone",
   "phone.space.part.system": "System and other",
   "phone.space.part.systemText": "The server's own system and everything else on this disk",
