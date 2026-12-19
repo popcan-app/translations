@@ -5,6 +5,7 @@
   "activityTable.whenLabels.weekdays.sun": "Abbreviated weekday names, Sunday to Saturday (sun…sat).",
   "answeredBanner.verb": "How a request was answered: {outcome} is allowed, denied, answered or expired.",
   "appWindow.resizeLabel": "{pane} is the pane name as it should read mid-sentence (the kit lower-cases it; the app passes it already cased).",
+  "capture.again.photo": "Button shown after a photo was sent; asks for one more photo.",
   "cardView.card": "{last} is the last digits of the card number, or none when hidden.",
   "cardView.numberEnding": "{last} is the last digits, or none when the number is hidden.",
   "chatThread.copiedCodeLabel": "Shown on the copy button of a code block in an agent message right after its code was copied.",
