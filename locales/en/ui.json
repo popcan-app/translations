@@ -222,7 +222,7 @@
   "appUpdateAction.waiting": "After the task",
   "appUpdateCard.current": "You have {version}",
   "appUpdateCard.title": "Version {version} is out",
-  "appUpdatePolicy.hints.auto": "At night, when nobody uses the app",
+  "appUpdatePolicy.hints.auto": "In service time, when nobody uses the app",
   "appUpdatePolicy.hints.tell": "You press Update yourself",
   "appUpdatePolicy.label": "New versions",
   "appUpdatePolicy.options.auto": "Install by themselves",

@@ -159,7 +159,7 @@
   "job.failed.gone": "The store no longer has it",
   "job.failed.incompatible": "It does not fit this phone",
   "job.failed.mainOnly": "This app brings extra files, so it can only go to the main phone",
-  "job.failed.night": "The night was over. It tries again tonight",
+  "job.failed.night": "Service time was over. It tries again in the next one",
   "job.failed.noProfile": "That profile is no longer on the phone",
   "job.failed.noSource": "The store it came from is no longer on your list",
   "job.failed.notOwned": "This app costs money, and Popcan can't buy it",
