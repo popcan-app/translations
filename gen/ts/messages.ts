@@ -4583,6 +4583,25 @@ export type MessageKey =
   | "tasks.event.apkInstalled"
   | "tasks.event.deviceStarted"
   | "tasks.event.serverStarted"
+  | "tasks.every.anchor.around"
+  | "tasks.every.anchor.spread"
+  | "tasks.every.anchor.window"
+  | "tasks.every.anchorLabel"
+  | "tasks.every.day"
+  | "tasks.every.note"
+  | "tasks.every.period.daily"
+  | "tasks.every.period.h2"
+  | "tasks.every.period.h6"
+  | "tasks.every.period.hourly"
+  | "tasks.every.period.m10"
+  | "tasks.every.period.m15"
+  | "tasks.every.period.m30"
+  | "tasks.every.period.weekly"
+  | "tasks.every.periodLabel"
+  | "tasks.every.summary.around"
+  | "tasks.every.summary.aroundDay"
+  | "tasks.every.summary.window"
+  | "tasks.every.time"
   | "tasks.filter.agents"
   | "tasks.filter.label"
   | "tasks.filter.scripts"
@@ -4665,6 +4684,7 @@ export type MessageKey =
   | "tasks.send.openRequest"
   | "tasks.send.title"
   | "tasks.send.waiting"
+  | "tasks.when.every"
   | "tasks.when.hand"
   | "tasks.when.handNote"
   | "tasks.when.hook"
@@ -7553,6 +7573,9 @@ export interface MessageArgs {
   "tasks.edit.agentNote": { name: string | number }
   "tasks.edit.fileNote": { path: string | number }
   "tasks.edit.skillNote": { slug: string | number }
+  "tasks.every.summary.around": { period: string | number; time: string | number }
+  "tasks.every.summary.aroundDay": { day: string | number; period: string | number; time: string | number }
+  "tasks.every.summary.window": { period: string | number }
   "tasks.hook.text.appUpdated": { app: string | number }
   "tasks.hook.text.from": { from: string | number; what: string | number }
   "tasks.hook.text.notification": { app: string | number }
