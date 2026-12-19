@@ -261,7 +261,7 @@
   "nav.danger.label": "Export and reset",
   "nav.empty": "No settings match",
   "nav.emptyBody": "Nothing matches “{query}”. Try another word.",
-  "nav.general.keywords": "name language time zone date week",
+  "nav.general.keywords": "name language time zone date week jobs parallel load",
   "nav.general.label": "General",
   "nav.integrations.keywords": "git github webhook calendar ics export",
   "nav.integrations.label": "Integrations",

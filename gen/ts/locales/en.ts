@@ -3558,7 +3558,7 @@ const messages: Messages = {
   "settings.nav.danger.label": "Export and reset",
   "settings.nav.empty": "No settings match",
   "settings.nav.emptyBody": "Nothing matches “{query}”. Try another word.",
-  "settings.nav.general.keywords": "name language time zone date week",
+  "settings.nav.general.keywords": "name language time zone date week jobs parallel load",
   "settings.nav.general.label": "General",
   "settings.nav.integrations.keywords": "git github webhook calendar ics export",
   "settings.nav.integrations.label": "Integrations",
