@@ -13,6 +13,7 @@
   "permissions.refused": "Tag next to a permission Android wouldn't grant as Popcan's policy or the owner asked, for this version of the app.",
   "phone.live.agentText": "Agents act on screenshots, which are taken when they ask, so this limit never slows them.",
   "phone.live.fps": "Option of the two live screen pickers: the most frames a second the picture shows.",
+  "phone.live.viewerText": "A lower rate saves encoding and sending the picture, not the phone's own drawing; don't promise more.",
   "phone.space.disk": "Heading of the breakdown of the server's disk on the phone's Space page, like a disk utility.",
   "phone.space.image.device": "One piece of the images line, joined with the others; {size} is a formatted size such as 2.8 GB.",
   "phone.space.part.images": "The container images Popcan runs from: the phone's system, the server and the agents.",
