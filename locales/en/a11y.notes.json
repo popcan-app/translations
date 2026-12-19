@@ -1,0 +1,8 @@
+{
+  "documentTitle": "Browser tab title: the page, then the name of the Popcan server",
+  "driver.agent": "Spoken to screen reader users when an AI agent takes over the phone",
+  "gestures.where": "Where the gesture buttons touch the phone's screen",
+  "key.ctrlBracket": "Keyboard shortcut; keep the key names as on the keyboard",
+  "screen.hint.idle": "Shown under the live phone screen while it has keyboard focus. {key} is a shortcut such as Ctrl+]",
+  "time.more": "Button: let an approval or question wait longer for your answer"
+}

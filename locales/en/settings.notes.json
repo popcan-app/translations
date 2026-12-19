@@ -1,5 +1,8 @@
 {
   "access.capability.vaultBound": "Capability granted to a client: read only the vault entries bound to it",
+  "accessibility.contrast.system": "Follow the contrast setting of the computer",
+  "accessibility.releaseKey.label": "Setting: the key that hands the keyboard back from the phone's screen to the panel",
+  "accessibility.toastTimeout.label": "Setting: how long short pop-up messages stay before hiding by themselves",
   "appearance.blur": "Slider: strength of the background blur on frosted surfaces",
   "appearance.controlCorners": "Slider: corner rounding of buttons and fields",
   "appearance.damping": "Slider: damping of the spring animation",
@@ -49,5 +52,6 @@
   "storage.threshold.label": "Disk fullness above which automatic cleanup starts",
   "storage.trafficLogs": "Captured network traffic and logs",
   "updates.images.current": "The installed image is the latest",
-  "updates.images.deviceDescription": "Shown for the phone's Android image; {hash} is a short image digest"
+  "updates.images.deviceDescription": "Shown for the phone's Android image; {hash} is a short image digest",
+  "voice.endOfSpeech.value": "Milliseconds of silence"
 }
