@@ -56,5 +56,7 @@
   "storage.trafficLogs": "Captured network traffic and logs",
   "updates.images.current": "The installed image is the latest",
   "updates.images.deviceDescription": "Shown for the phone's Android image; {hash} is a short image digest",
-  "voice.endOfSpeech.value": "Milliseconds of silence"
+  "voice.endOfSpeech.value": "Milliseconds of silence",
+  "voice.leaves.audio": "{host} is a host name or address, for example api.example.com",
+  "voice.side.uses": "{model} is a model name, {connection} the name of a model connection"
 }

@@ -10,5 +10,11 @@
   "notifications.meta": "Under a phone notification: the app that sent it, then when",
   "screen.hint.idle": "Shown under the live phone screen while it has keyboard focus. {key} is a shortcut such as Ctrl+]",
   "shortcut.view": "Keyboard shortcut action: show the phone's screen as video or as text for a screen reader",
-  "time.more": "Button: let an approval or question wait longer for your answer"
+  "time.more": "Button: let an approval or question wait longer for your answer",
+  "voice.asleep": "Wake up is a voice command; keep it as the command in voice.command.wake",
+  "voice.command.stop": "Voice command words, not shown as sentences. Alternatives are separated by |; each is matched against what the speech model heard, so add common ways to say it in your language",
+  "voice.needsMirror": "Show grid is a voice command; keep it as the command in voice.command.showGrid",
+  "voice.numbers": "Spoken words for 0 to 19, in order, separated by commas; alternatives for one number, such as words the speech model may hear instead, are separated by |",
+  "voice.prefix.tap": "Words said before a number or a name to tap it, for example tap 5 or tap Settings. Alternatives are separated by |",
+  "voice.tens": "Spoken words for 20, 30 … 90, in order, separated by commas; the first two places stay empty"
 }
