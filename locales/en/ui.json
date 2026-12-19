@@ -1441,6 +1441,8 @@
   "statusBar.label": "Status",
   "stepTrack.doneLabel": "done",
   "stepTrack.label": "Progress",
+  "storageBar.emptyText": "Nothing stored",
+  "storageBar.freeLabel": "Free",
   "storageCleanup.cancel": "Cancel",
   "storageCleanup.cleanUp": "Clean up",
   "storageCleanup.confirm": "{count, plural, one {Delete # item, {size}? This cannot be undone.} other {Delete # items, {size}? This cannot be undone.}}",
