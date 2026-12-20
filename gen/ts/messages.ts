@@ -542,6 +542,7 @@ export type MessageKey =
   | "agentp.ext.via"
   | "agentp.group.may"
   | "agentp.group.model"
+  | "agentp.group.packages"
   | "agentp.mcp.create"
   | "agentp.mcp.endpoint"
   | "agentp.mcp.endpointHint"
@@ -651,6 +652,8 @@ export type MessageKey =
   | "agentp.setting.agent.httpDeny"
   | "agentp.setting.agent.httpFetch"
   | "agentp.setting.mcp.enabled"
+  | "agentp.setting.npm.enabled"
+  | "agentp.setting.npm.registry"
   | "agentp.setting.sandbox.enabled"
   | "agentp.settingHint.agent.consent"
   | "agentp.settingHint.agent.dailyTokenBudget"
@@ -660,6 +663,8 @@ export type MessageKey =
   | "agentp.settingHint.agent.httpDeny"
   | "agentp.settingHint.agent.httpFetch"
   | "agentp.settingHint.mcp.enabled"
+  | "agentp.settingHint.npm.enabled"
+  | "agentp.settingHint.npm.registry"
   | "agentp.settingHint.sandbox.enabled"
   | "agentp.settings"
   | "agentp.status"
@@ -4290,6 +4295,7 @@ export type MessageKey =
   | "skillsp.need.net"
   | "skillsp.need.notifications"
   | "skillsp.need.notify"
+  | "skillsp.need.npm"
   | "skillsp.need.sandbox"
   | "skillsp.need.sms"
   | "skillsp.need.smsSend"
@@ -7663,6 +7669,7 @@ export interface MessageArgs {
   "skillsp.need.dbRead": { skill: string | number }
   "skillsp.need.host": { host: string | number }
   "skillsp.need.mcp": { server: string | number }
+  "skillsp.need.npm": { package: string | number }
   "skillsp.need.stashOtp": { entry: string | number }
   "skillsp.need.subdomains": { host: string | number }
   "skillsp.newSinceApproval": { hosts: string | number; needs: string | number }
