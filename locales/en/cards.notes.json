@@ -21,6 +21,11 @@
   "signin.failed": "{reason} is the server's explanation",
   "signin.someone": "Stands for {who} when the agent has no name",
   "signin.title": "{name} is an app or a website",
+  "variants.broken": "{reason} is the server's explanation, in English",
+  "variants.chooseFailed": "{reason} is the server's explanation",
+  "variants.elsewhere": "Shown in an outside chat app, where only Popcan's own panel may choose",
+  "variants.label": "{module} is the name of a widget module, such as weather-now",
+  "variants.sizes": "Label of a row that shows one variant of a widget in small, medium and large",
   "widget.imagesNote": "Under a widget preview that left out pictures that are too big",
   "widget.replaces": "{id} is the id of the owner's saved widget",
   "widget.saveFailed": "{reason} is the server's explanation"

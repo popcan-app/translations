@@ -206,6 +206,8 @@
   "trace.tape": "Recorded as a tape",
   "trace.title": "Run trace",
   "tree": "Version hash",
+  "variants": "Variants to choose from",
+  "variantsBy": "Proposed by {actor}",
   "version": "Version",
   "view.advice": "Advice: a tap runs {function}, which needs {needs}. A tap cannot give that, so give the button fields or link the tap to a page that asks for it.",
   "view.drawnAt": "Drawn {time}",
