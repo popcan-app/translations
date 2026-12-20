@@ -73,6 +73,7 @@
   "need.kv": "Keep small values between runs",
   "need.mail": "Read mail",
   "need.mailSend": "Send mail",
+  "need.mcp": "Call the tools of your MCP server {server}",
   "need.net": "Make web requests",
   "need.notifications": "Read the notifications of its apps",
   "need.notify": "Send notifications",
