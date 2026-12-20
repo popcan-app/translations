@@ -1,3 +1,4 @@
 {
+  "variantChosen": "{n} is the number of the variant; {actor} is the technical name of an agent or a token, such as mcp-tok-1",
   "variantsBy": "{actor} is the technical name of an agent or a token, such as mcp-tok-1"
 }
