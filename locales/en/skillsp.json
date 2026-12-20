@@ -205,11 +205,11 @@
   "trace.title": "Run trace",
   "tree": "Version hash",
   "version": "Version",
+  "view.advice": "Advice: a tap runs {function}, which needs {needs}. A tap cannot give that, so give the button fields or link the tap to a page that asks for it.",
   "view.drawnAt": "Drawn {time}",
   "view.error": "Could not be drawn, so the last good one stays: {reason}",
   "view.never": "Not drawn yet",
   "view.page": "Page",
   "view.wallet": "Wallet items",
-  "view.warning": "Advice: {text}",
   "view.widget": "Widget"
 }
