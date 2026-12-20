@@ -7599,7 +7599,7 @@ export interface MessageArgs {
   "skillsp.newSinceApproval": { hosts: string | number; needs: string | number }
   "skillsp.remote.pushed": { time: string | number }
   "skillsp.repair.lastFailed": { fn: string | number }
-  "skillsp.repair.status": { status: "asked" | "declined" | "fixed" | "running" | "unfixed" | (string & {}) }
+  "skillsp.repair.status": { status: "asked" | "declined" | "fixed" | "flaky" | "running" | "unfixed" | (string & {}) }
   "skillsp.review.by": { author: string | number; time: string | number }
   "skillsp.review.first": { count: number }
   "skillsp.review.for": { functions: string | number }

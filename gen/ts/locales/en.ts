@@ -4287,7 +4287,7 @@ const messages: Messages = {
   "skillsp.repair.healthy": "The last runs passed.",
   "skillsp.repair.lastFailed": "The last run of {fn} failed",
   "skillsp.repair.start": "Repair",
-  "skillsp.repair.status": "{status, select, asked {Repair waits for your answer in Inbox} running {The agent is repairing it} fixed {Repaired by the agent} unfixed {The agent could not repair it} declined {You left it as it was} other {Repair}}",
+  "skillsp.repair.status": "{status, select, asked {Repair waits for your answer in Inbox} running {The agent is repairing it} fixed {Repaired by the agent} unfixed {The agent could not repair it} declined {You left it as it was} flaky {It passed when tried again, so no agent was asked} other {Repair}}",
   "skillsp.repair.title": "Health",
   "skillsp.resume": "Resume",
   "skillsp.revert": "Restore this version",
