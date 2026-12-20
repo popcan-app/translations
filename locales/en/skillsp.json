@@ -210,5 +210,6 @@
   "view.never": "Not drawn yet",
   "view.page": "Page",
   "view.wallet": "Wallet items",
+  "view.warning": "Advice: {text}",
   "view.widget": "Widget"
 }

@@ -8,12 +8,15 @@
   "ask.send": "Open the chat",
   "ask.withRows": "This opens a chat with your agent. {count, plural, one {The picked row goes} other {The # picked rows go}} along.",
   "back": "All pages",
+  "capture.noCode": "No code was found in the picture. Hold the camera closer to the code and try again.",
+  "capture.picture": "That file can't be used. Send a photo, or a PNG, JPEG, GIF or WebP picture of up to 8 MB.",
   "card.drawn": "{skill} · drawn {time}",
   "card.failing": "{skill} · could not be drawn the last time",
   "card.never": "{skill} · not drawn yet",
   "empty.description": "Ask an agent to make one from data it keeps, like a list of finds with a button to order them.",
   "empty.title": "No pages yet",
   "gone": "This page can't be opened now",
+  "params.bad": "This link asks the page for something it does not offer.",
   "paused.description": "The app of this skill is not installed. The page shows what was drawn last, and its buttons do nothing.",
   "paused.tag": "Paused",
   "pick.clear": "Clear",
@@ -37,5 +40,6 @@
   "unknown": "This part of the page needs a newer panel. Reload it.",
   "waiting.description": "It is drawn within about a minute. You can stay here.",
   "waiting.failed": "It could not be drawn. Once its skill is fixed, it shows up here.",
+  "waiting.params": "It is drawn for this link within about a minute. You can stay here.",
   "waiting.title": "Not drawn yet"
 }
