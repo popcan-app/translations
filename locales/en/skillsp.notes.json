@@ -1,4 +1,8 @@
 {
+  "sources.last": "{time} is a time today, or a date",
+  "sources.runNow": "Accessible name of the Run now button; {source} is the function's name in code, such as forecast",
+  "sources.state.stale": "The widget shows older data than it should",
+  "sources.title": "A source is a function of a widget module that fetches its data on a schedule",
   "variantChosen": "{n} is the number of the variant; {actor} is the technical name of an agent or a token, such as mcp-tok-1",
   "variantsBy": "{actor} is the technical name of an agent or a token, such as mcp-tok-1"
 }
