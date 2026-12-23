@@ -603,7 +603,7 @@
   "upkeep.result.blocklists": "{count, plural, one {# list refreshed} other {# lists refreshed}}",
   "upkeep.result.busy": "The phone was in use, so it was not restarted",
   "upkeep.result.cleanup": "Freed {size}",
-  "upkeep.result.dexopt": "Started",
+  "upkeep.result.dexopt": "Apps compiled",
   "upkeep.result.error": "Failed",
   "upkeep.result.late": "No time left in the window",
   "upkeep.result.nothing": "Nothing to do",

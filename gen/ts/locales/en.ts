@@ -3992,7 +3992,7 @@ const messages: Messages = {
   "settings.upkeep.result.blocklists": "{count, plural, one {# list refreshed} other {# lists refreshed}}",
   "settings.upkeep.result.busy": "The phone was in use, so it was not restarted",
   "settings.upkeep.result.cleanup": "Freed {size}",
-  "settings.upkeep.result.dexopt": "Started",
+  "settings.upkeep.result.dexopt": "Apps compiled",
   "settings.upkeep.result.error": "Failed",
   "settings.upkeep.result.late": "No time left in the window",
   "settings.upkeep.result.nothing": "Nothing to do",
