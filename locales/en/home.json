@@ -16,6 +16,8 @@
   "empty.action": "Show hidden widgets",
   "hidden.title": "Hidden widgets",
   "needs.none": "Nothing needs you right now.",
+  "phone.off": "The phone is off",
+  "phone.offText": "Notifications, codes from apps and calls inside apps do not arrive.",
   "picture.address": "Address",
   "picture.failed": "That did not work. Try again.",
   "picture.hint": "For home-screen apps on a phone that show a picture from an address, such as KWGT or Scriptable. The address opens only this widget, and nobody can press anything through it. Anyone who has it sees what the widget shows.",

@@ -70,16 +70,5 @@
   "status.missing": "Container missing",
   "status.running": "Running",
   "status.starting": "Starting",
-  "status.stopped": "Stopped",
-  "wake.active": "Checking for notifications now",
-  "wake.description": "Starts the phone now and then, so apps get what arrived while it slept.",
-  "wake.interval.every15": "Every 15 min",
-  "wake.interval.every30": "Every 30 min",
-  "wake.interval.every60": "Every hour",
-  "wake.interval.label": "Wake to check",
-  "wake.interval.off": "Never",
-  "wake.last": "Last check at {time}: {count, plural, one {# notification} other {# notifications}}",
-  "wake.minutes.label": "Stay awake",
-  "wake.minutes.value": "{minutes} min",
-  "wake.next": "Next check at {time}"
+  "status.stopped": "Stopped"
 }

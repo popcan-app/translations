@@ -1075,18 +1075,19 @@ export type MessageKey =
   | "apps.phone.access.title"
   | "apps.phone.access.working"
   | "apps.phone.all"
-  | "apps.phone.asleep"
-  | "apps.phone.asleepText"
   | "apps.phone.cannot"
   | "apps.phone.cannotText"
   | "apps.phone.change"
   | "apps.phone.copies.busy"
+  | "apps.phone.copies.busyText"
   | "apps.phone.copies.deleteText"
   | "apps.phone.copies.deleteTitle"
   | "apps.phone.copies.empty"
   | "apps.phone.copies.emptyText"
+  | "apps.phone.copies.failed"
   | "apps.phone.copies.last"
   | "apps.phone.copies.restore"
+  | "apps.phone.copies.restoreFailed"
   | "apps.phone.copies.restoreText"
   | "apps.phone.copies.restoreTitle"
   | "apps.phone.copies.save"
@@ -1097,6 +1098,8 @@ export type MessageKey =
   | "apps.phone.details"
   | "apps.phone.failed"
   | "apps.phone.failedText"
+  | "apps.phone.gaveUp"
+  | "apps.phone.gaveUpText"
   | "apps.phone.google.add"
   | "apps.phone.google.added"
   | "apps.phone.google.closed"
@@ -1148,6 +1151,7 @@ export type MessageKey =
   | "apps.phone.notes.line"
   | "apps.phone.notes.needsPhone"
   | "apps.phone.notes.title"
+  | "apps.phone.off.text"
   | "apps.phone.on"
   | "apps.phone.onUsed"
   | "apps.phone.place.bad"
@@ -1201,17 +1205,6 @@ export type MessageKey =
   | "apps.phone.services.toUpdate"
   | "apps.phone.silent"
   | "apps.phone.silentText"
-  | "apps.phone.sleep.after"
-  | "apps.phone.sleep.afterText"
-  | "apps.phone.sleep.choice.alwaysOn.label"
-  | "apps.phone.sleep.choice.alwaysOn.text"
-  | "apps.phone.sleep.choice.eco.label"
-  | "apps.phone.sleep.choice.eco.text"
-  | "apps.phone.sleep.choice.onDemand.label"
-  | "apps.phone.sleep.choice.onDemand.text"
-  | "apps.phone.sleep.mode"
-  | "apps.phone.sleep.never"
-  | "apps.phone.sleep.title"
   | "apps.phone.space.apps"
   | "apps.phone.space.appsText"
   | "apps.phone.space.disk"
@@ -1511,6 +1504,8 @@ export type MessageKey =
   | "backups.contents.missing.phoneOff"
   | "backups.contents.missing.tooLarge"
   | "backups.contents.noDevices"
+  | "backups.contents.phoneLast"
+  | "backups.contents.phoneNone"
   | "backups.contents.title"
   | "backups.contents.withDevices"
   | "backups.devices.count"
@@ -1542,7 +1537,9 @@ export type MessageKey =
   | "backups.label.app"
   | "backups.label.full"
   | "backups.label.image"
+  | "backups.label.phone"
   | "backups.label.server"
+  | "backups.label.weekly"
   | "backups.legend.daily"
   | "backups.legend.missed"
   | "backups.legend.weekly"
@@ -1558,10 +1555,6 @@ export type MessageKey =
   | "backups.part.skills"
   | "backups.part.stashKey"
   | "backups.part.storage"
-  | "backups.phoneSkipped.newest.failed"
-  | "backups.phoneSkipped.newest.running"
-  | "backups.phoneSkipped.row.failed"
-  | "backups.phoneSkipped.row.running"
   | "backups.restore.appsWaiting"
   | "backups.restore.cancel"
   | "backups.restore.confirm"
@@ -2264,17 +2257,6 @@ export type MessageKey =
   | "devices.status.running"
   | "devices.status.starting"
   | "devices.status.stopped"
-  | "devices.wake.active"
-  | "devices.wake.description"
-  | "devices.wake.interval.every15"
-  | "devices.wake.interval.every30"
-  | "devices.wake.interval.every60"
-  | "devices.wake.interval.label"
-  | "devices.wake.interval.off"
-  | "devices.wake.last"
-  | "devices.wake.minutes.label"
-  | "devices.wake.minutes.value"
-  | "devices.wake.next"
   | "files.access.askFirst"
   | "files.access.readWrite"
   | "files.access.skillsOnly"
@@ -2363,6 +2345,8 @@ export type MessageKey =
   | "home.empty.action"
   | "home.hidden.title"
   | "home.needs.none"
+  | "home.phone.off"
+  | "home.phone.offText"
   | "home.picture.address"
   | "home.picture.failed"
   | "home.picture.hint"
@@ -2832,13 +2816,12 @@ export type MessageKey =
   | "inbox.prefs.revoke"
   | "inbox.prefs.since"
   | "inbox.prefs.unmute"
-  | "inbox.reply.asleepNote"
   | "inbox.reply.label"
   | "inbox.reply.note"
+  | "inbox.reply.offNote"
   | "inbox.reply.placeholder"
   | "inbox.settings"
   | "inbox.stale.note"
-  | "inbox.starting"
   | "inbox.status"
   | "inbox.subtitle"
   | "inbox.thread.label"
@@ -4135,6 +4118,7 @@ export type MessageKey =
   | "settings.upkeep.job.blocklists"
   | "settings.upkeep.job.cleanup"
   | "settings.upkeep.job.dexopt"
+  | "settings.upkeep.job.phoneCopy"
   | "settings.upkeep.job.phoneImage"
   | "settings.upkeep.last.byOwner"
   | "settings.upkeep.last.empty"
@@ -4151,11 +4135,14 @@ export type MessageKey =
   | "settings.upkeep.result.dexopt"
   | "settings.upkeep.result.error"
   | "settings.upkeep.result.late"
+  | "settings.upkeep.result.noSpace"
   | "settings.upkeep.result.nothing"
   | "settings.upkeep.result.off"
+  | "settings.upkeep.result.phoneCopy"
   | "settings.upkeep.result.phoneImage"
   | "settings.upkeep.result.phoneOff"
   | "settings.upkeep.result.rolledBack"
+  | "settings.upkeep.result.slowStart"
   | "settings.upkeep.result.timeout"
   | "settings.upkeep.result.unsupported"
   | "settings.upkeep.run.busy"
@@ -7420,6 +7407,7 @@ export interface MessageArgs {
   "appsdata.skipped": { count: number }
   "auth.session.ending": { time: string | number }
   "backups.contents.declared": { time: string | number }
+  "backups.contents.phoneLast": { time: string | number }
   "backups.devices.count": { count: number }
   "backups.empty.description": { time: string | number }
   "backups.kpi.last.hint": { minutes: number }
@@ -7431,8 +7419,6 @@ export interface MessageArgs {
   "backups.label.app": { app: string | number }
   "backups.page.status": { size: string | number }
   "backups.page.statusBytes": { size: string | number }
-  "backups.phoneSkipped.newest.failed": { time: string | number }
-  "backups.phoneSkipped.newest.running": { time: string | number }
   "backups.restore.appsWaiting": { count: number }
   "backups.restore.deviceDone": { device: string | number }
   "backups.restore.pending": { id: string | number }
@@ -7536,9 +7522,6 @@ export interface MessageArgs {
   "devices.logs.label": { name: string | number }
   "devices.logs.truncated": { count: number }
   "devices.profiles.user": { id: string | number }
-  "devices.wake.last": { count: number; time: string | number }
-  "devices.wake.minutes.value": { minutes: string | number }
-  "devices.wake.next": { time: string | number }
   "files.newFolder.location": { where: string | number }
   "files.page.status": { count: number; total: string | number; used: string | number }
   "files.preview.folderItems": { count: number }
@@ -7632,11 +7615,10 @@ export interface MessageArgs {
   "inbox.mail.sync.check.every": { minutes: number }
   "inbox.mail.sync.keep.days": { days: number }
   "inbox.prefs.since": { date: string | number }
-  "inbox.reply.asleepNote": { device: string | number }
   "inbox.reply.note": { device: string | number }
+  "inbox.reply.offNote": { device: string | number }
   "inbox.reply.placeholder": { app: string | number }
   "inbox.stale.note": { device: string | number }
-  "inbox.starting": { device: string | number }
   "inbox.status": { needs: number; unread: number }
   "inbox.thread.label": { app: string | number }
   "internet.dns.blocking.allow.count": { count: number }

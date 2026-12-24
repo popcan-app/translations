@@ -1,4 +1,1 @@
-{
-  "wake.last": "Time of day and how many notifications arrived while the device was woken.",
-  "wake.minutes.label": "How long a device woken to check for notifications stays up."
-}
+{}

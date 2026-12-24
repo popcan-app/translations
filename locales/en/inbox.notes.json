@@ -43,6 +43,5 @@
   "openSkill": "Button that opens the skill this change card is about.",
   "openTask": "Button that opens the scheduled task this notice is about.",
   "stale.note": "Shown on a notification the app or the owner removed from the device.",
-  "starting": "Status while a stopped device boots so a reply or action can be sent.",
   "thread.sentBy": "Sender label of a reply the user sent through the panel."
 }
