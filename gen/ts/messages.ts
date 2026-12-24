@@ -3667,6 +3667,28 @@ export type MessageKey =
   | "settings.appearance.unit.degrees"
   | "settings.appearance.unit.percent"
   | "settings.appearance.unit.px"
+  | "settings.claude.address.description"
+  | "settings.claude.address.http"
+  | "settings.claude.address.label"
+  | "settings.claude.address.local"
+  | "settings.claude.address.none"
+  | "settings.claude.address.open"
+  | "settings.claude.address.port"
+  | "settings.claude.address.title"
+  | "settings.claude.key.create"
+  | "settings.claude.key.description"
+  | "settings.claude.key.ends"
+  | "settings.claude.key.header"
+  | "settings.claude.key.label"
+  | "settings.claude.key.once"
+  | "settings.claude.key.title"
+  | "settings.claude.note"
+  | "settings.claude.steps.add"
+  | "settings.claude.steps.header"
+  | "settings.claude.steps.key"
+  | "settings.claude.steps.open"
+  | "settings.claude.steps.title"
+  | "settings.claude.steps.use"
   | "settings.danger.export.button"
   | "settings.danger.export.description"
   | "settings.danger.export.label"
@@ -3763,6 +3785,9 @@ export type MessageKey =
   | "settings.nav.appearance.intro"
   | "settings.nav.appearance.keywords"
   | "settings.nav.appearance.label"
+  | "settings.nav.claude.intro"
+  | "settings.nav.claude.keywords"
+  | "settings.nav.claude.label"
   | "settings.nav.danger.keywords"
   | "settings.nav.danger.label"
   | "settings.nav.empty"
@@ -3798,6 +3823,19 @@ export type MessageKey =
   | "settings.network.certificate.description"
   | "settings.network.certificate.label"
   | "settings.network.certificate.valid"
+  | "settings.network.check.description"
+  | "settings.network.check.label"
+  | "settings.network.check.ok"
+  | "settings.network.check.problem.noLive"
+  | "settings.network.check.problem.noTls"
+  | "settings.network.check.problem.otherHost"
+  | "settings.network.check.problem.pagesPort"
+  | "settings.network.check.problem.panelPort"
+  | "settings.network.check.problem.proxySilent"
+  | "settings.network.check.problem.proxyUnset"
+  | "settings.network.check.problem.unreachable"
+  | "settings.network.check.run"
+  | "settings.network.check.running"
   | "settings.network.egress.allow.edit"
   | "settings.network.egress.allow.label"
   | "settings.network.egress.reach.anyDescription"
@@ -3805,7 +3843,14 @@ export type MessageKey =
   | "settings.network.egress.reach.label"
   | "settings.network.egress.reach.value"
   | "settings.network.egress.title"
+  | "settings.network.pagesAddress.description"
+  | "settings.network.pagesAddress.invalid"
+  | "settings.network.pagesAddress.label"
+  | "settings.network.proxy.description"
+  | "settings.network.proxy.invalid"
+  | "settings.network.proxy.label"
   | "settings.network.publicAddress.description"
+  | "settings.network.publicAddress.invalid"
   | "settings.network.publicAddress.label"
   | "settings.network.reach.direct"
   | "settings.network.reach.label"
@@ -7713,6 +7758,7 @@ export interface MessageArgs {
   "settings.appearance.unit.degrees": { value: string | number }
   "settings.appearance.unit.percent": { value: string | number }
   "settings.appearance.unit.px": { value: string | number }
+  "settings.claude.key.ends": { date: string | number }
   "settings.general.parallel.auto": { count: number }
   "settings.general.parallel.now": { count: number }
   "settings.git.key.lastUsed": { when: string | number }
@@ -7723,6 +7769,9 @@ export interface MessageArgs {
   "settings.network.capture.restartLabel": { name: string | number }
   "settings.network.capture.unsupported": { name: string | number }
   "settings.network.certificate.valid": { count: number }
+  "settings.network.check.problem.otherHost": { host: string | number }
+  "settings.network.check.problem.proxySilent": { proxy: string | number }
+  "settings.network.check.problem.proxyUnset": { proxy: string | number }
   "settings.network.egress.reach.value": { count: number }
   "settings.network.routing.description": { dns: string | number; rules: number; vpn: number }
   "settings.option.days": { count: number }
