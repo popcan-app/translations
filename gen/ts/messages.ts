@@ -3135,6 +3135,7 @@ export type MessageKey =
   | "mailp.account.error.invalid"
   | "mailp.account.error.secret"
   | "mailp.account.error.server"
+  | "mailp.account.error.storage"
   | "mailp.account.field.address"
   | "mailp.account.field.displayName"
   | "mailp.account.field.folder.label"
@@ -3154,6 +3155,7 @@ export type MessageKey =
   | "mailp.account.field.username.label"
   | "mailp.account.field.username.placeholder"
   | "mailp.account.folders.description"
+  | "mailp.account.folders.missing"
   | "mailp.account.folders.none"
   | "mailp.account.folders.synced"
   | "mailp.account.folders.title"
@@ -7610,6 +7612,7 @@ export interface MessageArgs {
   "linkid.row.export.pending": { ago: string | number }
   "linkid.row.id.description": { short: string | number }
   "mailp.account.edit.title": { name: string | number }
+  "mailp.account.folders.missing": { folders: string | number }
   "mailp.account.folders.synced": { folders: string | number }
   "mailp.account.folders.title": { name: string | number }
   "mailp.account.remove.confirm": { name: string | number }
