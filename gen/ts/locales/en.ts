@@ -695,7 +695,7 @@ const messages: Messages = {
   "agentp.title": "Agent",
   "agentp.tokensToday": "Tokens today",
   "agentp.tool.cut": "Output cut at 8 KB.",
-  "agentp.tool.images": "{count, plural, one {# image not shown} other {# images not shown}}",
+  "agentp.tool.image": "Image {number} of {count} from {tool}",
   "agentp.view": "Agent view",
   "agreements.again.text": "The agreement of a service you use has changed. The service is off until you accept the new text or leave it off.",
   "agreements.again.title": "Please read again",

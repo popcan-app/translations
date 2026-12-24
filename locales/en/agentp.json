@@ -249,6 +249,6 @@
   "title": "Agent",
   "tokensToday": "Tokens today",
   "tool.cut": "Output cut at 8 KB.",
-  "tool.images": "{count, plural, one {# image not shown} other {# images not shown}}",
+  "tool.image": "Image {number} of {count} from {tool}",
   "view": "Agent view"
 }

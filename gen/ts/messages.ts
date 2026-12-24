@@ -710,7 +710,7 @@ export type MessageKey =
   | "agentp.title"
   | "agentp.tokensToday"
   | "agentp.tool.cut"
-  | "agentp.tool.images"
+  | "agentp.tool.image"
   | "agentp.view"
   | "agreements.again.text"
   | "agreements.again.title"
@@ -7281,7 +7281,7 @@ export interface MessageArgs {
   "agentp.role.using": { connection: string | number; model: string | number }
   "agentp.screen.open": { name: string | number }
   "agentp.status": { model: string | number; ready: "yes" | (string & {}); running: number }
-  "agentp.tool.images": { count: number }
+  "agentp.tool.image": { count: string | number; number: string | number; tool: string | number }
   "agreements.dialog.title": { name: string | number; version: string | number }
   "agreements.state.onVersion": { version: string | number }
   "approvals.expire.value": { minutes: string | number }
