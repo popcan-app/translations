@@ -394,7 +394,7 @@
   "panel.link.note": "The link to popcan.app is light and optional. With it off, Popcan never contacts popcan.app.",
   "panel.link.title": "popcan.app",
   "panel.minutes": "{count, plural, one {# minute} other {# minutes}}",
-  "panel.nav.link.keywords": "popcan.app news achievements relay ddns privacy link",
+  "panel.nav.link.keywords": "popcan.app news achievements address domain ddns privacy link",
   "panel.nav.link.label": "popcan.app link",
   "panel.network.routing": "Exits, DNS and rules for the phone live on the Internet page",
   "panel.notify.note": "Notifications go to the Inbox. Push to browsers and phones comes later; until then push works like Inbox.",

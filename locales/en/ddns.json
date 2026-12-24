@@ -34,7 +34,7 @@
   "choose.voucher": "Voucher",
   "directory.description": "Popcan accepts the authority's terms for you when it asks for a certificate",
   "directory.label": "Certificate authority",
-  "group.title": "Relay with DDNS",
+  "group.title": "Address under cans.page",
   "listen.description": "popcan.app checks port 443 from outside. Leave empty when a reverse proxy on this server answers for the name.",
   "listen.label": "HTTPS address",
   "listen.placeholder": "No own listener",

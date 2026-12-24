@@ -31,7 +31,7 @@
   "account.folders.none": "Pick at least one folder",
   "account.folders.synced": "Syncs {folders}",
   "account.folders.title": "Folders to sync · {name}",
-  "account.hook.description": "Point your provider's inbound route at this address. It works through the relay or any public address of this server.",
+  "account.hook.description": "Point your provider's inbound route at this address. It works at any public address of this server.",
   "account.hook.label": "Webhook address",
   "account.kind.imap": "IMAP",
   "account.kind.imapSmtp": "IMAP · SMTP",

@@ -20,7 +20,7 @@
   "account.field.secret.zadarma": "API secret",
   "account.field.signatureSecret.hint": "In Vonage's API settings, with signed webhooks set to SHA-256 or SHA-512 HMAC.",
   "account.field.signatureSecret.label": "Signature secret",
-  "account.hook.description": "Set this as the SMS webhook in the service. It must be reachable from the internet: through the relay or any public address of this server.",
+  "account.hook.description": "Set this as the SMS webhook in the service. It must be reachable from the internet, at a public address of this server.",
   "account.hook.label": "Webhook address",
   "account.hook.polls": "New messages are also fetched every few minutes, so SMS arrive even without the webhook.",
   "account.hook.signsUrl": "This service signs the exact address it calls, so set the public address of this server in Settings first.",
