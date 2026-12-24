@@ -466,7 +466,6 @@
   "panel.scope.net.fetch": "Fetch web pages",
   "panel.scope.network.read": "Read network settings",
   "panel.scope.network.write": "Change network settings",
-  "panel.scope.sandbox.exec": "Run code in the sandbox",
   "panel.scope.settings.read": "Read settings",
   "panel.scope.settings.write": "Change settings",
   "panel.scope.shell.read": "Read the panel status",

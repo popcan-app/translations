@@ -2,7 +2,7 @@
   "auto.description": "Skills and agents may send, delete and loosen a skill's checks without asking you, also in scheduled runs. SMS and mail keep to the limits below. Every time is listed in the Inbox and the audit log. Turn it off to be asked first.",
   "auto.label": "Approve automatically",
   "auto.warning": "Popcan knows a payment by the pays mark in a skill. If the mark is missing, or the agent itself taps Pay on the screen, the payment goes through without asking you.",
-  "block.description": "The built-in agent can't fetch web pages from the server, run code in the sandbox, change settings with device commands or schedule tasks for itself.",
+  "block.description": "The built-in agent can't fetch web pages from the server, change settings with device commands or schedule tasks for itself.",
   "block.label": "Block risky steps",
   "expire.description": "In a chat you watch. Scheduled chats and skill runs wait for a day.",
   "expire.label": "Steps in a chat wait for",

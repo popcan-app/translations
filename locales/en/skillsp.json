@@ -77,7 +77,6 @@
   "need.net": "Make web requests",
   "need.notifications": "Read the notifications of its apps",
   "need.notify": "Send notifications",
-  "need.sandbox": "Run programs in the sandbox",
   "need.sms": "Read text messages",
   "need.smsSend": "Send text messages",
   "need.stashOtp": "Generate codes from the Stash entry {entry}",
