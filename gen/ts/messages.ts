@@ -4570,6 +4570,7 @@ export type MessageKey =
   | "stash.copy.value"
   | "stash.delete.question"
   | "stash.detail.edited"
+  | "stash.edit.stale"
   | "stash.edit.title"
   | "stash.edit.valueKeep"
   | "stash.empty.description"

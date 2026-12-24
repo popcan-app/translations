@@ -4555,6 +4555,7 @@ const messages: Messages = {
   "stash.copy.value": "Copy value",
   "stash.delete.question": "Delete this entry? Skills that use its slug stop working.",
   "stash.detail.edited": "edited {time} by",
+  "stash.edit.stale": "This entry was changed somewhere else, so your change was not saved. This is how it is now: make your change again.",
   "stash.edit.title": "Edit {name}",
   "stash.edit.valueKeep": "Leave empty to keep the current value",
   "stash.empty.description": "Try another name or slug.",
