@@ -15,6 +15,7 @@
   "budget.tokens": "{used} of {max} tokens, all agents",
   "budget.value": "${used} of ${max}",
   "detail.badFile": "Its file has a mistake",
+  "detail.deleteQuestion": "Delete this task for good?",
   "detail.empty.description": "Its schedule and runs show here.",
   "detail.empty.title": "Pick a task",
   "detail.enabled": "Enabled",

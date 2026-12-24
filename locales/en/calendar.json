@@ -1,5 +1,7 @@
 {
+  "deleteQuestion": "Delete this event for good?",
   "deleteSeries": "Delete the series",
+  "deleteSeriesQuestion": "Delete every event of this series for good?",
   "empty.description": "Add an event, import an .ics file, or sync the phone.",
   "empty.title": "Nothing coming up",
   "export.button": "Export",

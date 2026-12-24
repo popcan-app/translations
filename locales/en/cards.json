@@ -70,6 +70,7 @@
   "live.widget": "Widget {title}",
   "open": "Open in Popcan",
   "repair.cause": "Cause",
+  "repair.check": "Check this fix",
   "repair.decides": "Popcan decides whether a repair worked from the new code and a run, never from the agent's words.",
   "repair.evidence": "Evidence",
   "repair.next": "Next",
