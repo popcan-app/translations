@@ -1,4 +1,6 @@
 {
+  "picture.address": "The address (URL) of the picture of a widget, also in the other picture.* messages",
+  "picture.scale": "How many pixels the picture has for each point of the widget, 1 to 4",
   "tap.confirm": "{name} is the label of a button in a widget, also in the other tap.* messages",
   "widget.offline": "{time} is when the shown data was read"
 }
