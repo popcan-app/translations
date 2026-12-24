@@ -1687,12 +1687,7 @@ export type MessageKey =
   | "callsp.dock.say.label"
   | "callsp.dock.say.send"
   | "callsp.error"
-  | "callsp.forward.agent"
-  | "callsp.forward.number"
-  | "callsp.forward.panel"
   | "callsp.history.recording"
-  | "callsp.line.forward"
-  | "callsp.line.forwardVoicemail"
   | "callsp.line.noAccount"
   | "callsp.line.noVoice"
   | "callsp.line.panel"
@@ -1700,10 +1695,8 @@ export type MessageKey =
   | "callsp.noVoice"
   | "callsp.note.agent"
   | "callsp.note.blocked"
-  | "callsp.note.number"
   | "callsp.note.recording"
   | "callsp.note.spam"
-  | "callsp.note.user"
   | "callsp.note.voicemail"
   | "callsp.outgoing.auto"
   | "callsp.outgoing.description"
@@ -1722,14 +1715,8 @@ export type MessageKey =
   | "callsp.sip.network.address"
   | "callsp.sip.network.addressHint"
   | "callsp.sip.network.invalid"
-  | "callsp.sip.network.listen"
-  | "callsp.sip.network.listenHint"
   | "callsp.sip.network.sound"
   | "callsp.sip.network.soundHint"
-  | "callsp.sip.noListen"
-  | "callsp.sip.noUsers"
-  | "callsp.sip.nobody"
-  | "callsp.sip.off"
   | "callsp.text.away"
   | "callsp.text.confirm"
   | "callsp.text.hint"
@@ -1795,21 +1782,6 @@ export type MessageKey =
   | "callsp.trunk.state.registered"
   | "callsp.trunk.state.registering"
   | "callsp.trunk.title"
-  | "callsp.users.add"
-  | "callsp.users.addAction"
-  | "callsp.users.addHint"
-  | "callsp.users.created"
-  | "callsp.users.name"
-  | "callsp.users.offline"
-  | "callsp.users.once"
-  | "callsp.users.online"
-  | "callsp.users.password"
-  | "callsp.users.placeholder"
-  | "callsp.users.problem.invalid"
-  | "callsp.users.problem.taken"
-  | "callsp.users.remove"
-  | "callsp.users.removeConfirm"
-  | "callsp.users.title"
   | "callsp.voicemail.description"
   | "cards.asOf"
   | "cards.ask.allow"
@@ -2560,14 +2532,9 @@ export type MessageKey =
   | "inbox.calls.settings.title"
   | "inbox.calls.settings.voicemail.description"
   | "inbox.calls.settings.voicemail.label"
-  | "inbox.calls.sip.codecs"
   | "inbox.calls.sip.encryption.aria"
   | "inbox.calls.sip.encryption.description"
   | "inbox.calls.sip.encryption.label"
-  | "inbox.calls.sip.endpoint.description"
-  | "inbox.calls.sip.endpoint.label"
-  | "inbox.calls.sip.registered"
-  | "inbox.calls.sip.running"
   | "inbox.calls.sip.title"
   | "inbox.calls.spending.limit.description"
   | "inbox.calls.spending.limit.label"
@@ -7415,10 +7382,7 @@ export interface MessageArgs {
   "calendar.open.failed": { device: string | number }
   "calendar.open.noApp": { device: string | number }
   "calendar.status": { calendars: number; events: number }
-  "callsp.forward.number": { number: string | number }
   "callsp.history.recording": { name: string | number }
-  "callsp.line.forward": { to: string | number }
-  "callsp.line.forwardVoicemail": { to: string | number }
   "callsp.sip.check.media": { port: string | number }
   "callsp.text.away": { address: string | number }
   "callsp.text.confirm": { address: string | number }
@@ -7426,9 +7390,6 @@ export interface MessageArgs {
   "callsp.text.stopped": { address: string | number }
   "callsp.trunk.removeConfirm": { name: string | number }
   "callsp.trunk.since": { when: string | number }
-  "callsp.users.created": { name: string | number }
-  "callsp.users.online": { count: number }
-  "callsp.users.removeConfirm": { name: string | number }
   "cards.asOf": { time: string | number }
   "cards.ask.asks": { who: string | number }
   "cards.ask.confirms": { who: string | number }

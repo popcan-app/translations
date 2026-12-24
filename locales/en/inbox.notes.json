@@ -8,7 +8,6 @@
   "calls.line.calls": "Label of how incoming calls on this line are routed.",
   "calls.messages.line.label": "Accessible name of a filter by phone line (number).",
   "calls.services.sip.name": "A generic SIP (voice over IP) account.",
-  "calls.sip.registered": "Which devices are registered at the SIP server.",
   "calls.thread.codeSource": "Under a one-time code card; {name} is the sender of the text message.",
   "calls.thread.they": "Accessible label for the other party's messages in a conversation.",
   "contacts.access.client.token": "{name} is the name of an access token.",
