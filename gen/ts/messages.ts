@@ -1513,13 +1513,40 @@ export type MessageKey =
   | "backups.empty.description"
   | "backups.empty.descriptionNoSchedule"
   | "backups.empty.title"
-  | "backups.encryption.hint"
-  | "backups.encryption.keySaved"
-  | "backups.encryption.keyTitle"
-  | "backups.encryption.keyWarning"
   | "backups.failed"
   | "backups.history.title"
   | "backups.keep.label"
+  | "backups.key.broken"
+  | "backups.key.check.action"
+  | "backups.key.check.current"
+  | "backups.key.check.field"
+  | "backups.key.check.incomplete"
+  | "backups.key.check.label"
+  | "backups.key.check.none"
+  | "backups.key.check.older"
+  | "backups.key.check.title"
+  | "backups.key.created"
+  | "backups.key.current"
+  | "backups.key.hidden"
+  | "backups.key.hide.cancel"
+  | "backups.key.hide.confirm"
+  | "backups.key.hide.field"
+  | "backups.key.hide.label"
+  | "backups.key.hide.title"
+  | "backups.key.hide.warning"
+  | "backups.key.hide.warningOlder"
+  | "backups.key.hide.wrong"
+  | "backups.key.hint"
+  | "backups.key.new.confirm"
+  | "backups.key.new.label"
+  | "backups.key.new.question"
+  | "backups.key.older"
+  | "backups.key.show.label"
+  | "backups.key.show.title"
+  | "backups.key.show.warning"
+  | "backups.key.title"
+  | "backups.key.usedHere"
+  | "backups.key.usedSaved"
   | "backups.kpi.keep.label"
   | "backups.kpi.last.hint"
   | "backups.kpi.last.label"
@@ -1572,12 +1599,9 @@ export type MessageKey =
   | "backups.restore.warning"
   | "backups.row.damaged"
   | "backups.row.failed"
+  | "backups.row.key"
   | "backups.row.newer"
   | "backups.row.server"
-  | "backups.settings.encryption.encrypt"
-  | "backups.settings.encryption.key"
-  | "backups.settings.encryption.keySource"
-  | "backups.settings.encryption.title"
   | "backups.settings.keep.daily"
   | "backups.settings.keep.forever"
   | "backups.settings.keep.pinned"
@@ -7410,6 +7434,11 @@ export interface MessageArgs {
   "backups.contents.phoneLast": { time: string | number }
   "backups.devices.count": { count: number }
   "backups.empty.description": { time: string | number }
+  "backups.key.check.current": { count: number }
+  "backups.key.check.older": { count: number }
+  "backups.key.show.title": { key: string | number }
+  "backups.key.usedHere": { key: string | number }
+  "backups.key.usedSaved": { key: string | number }
   "backups.kpi.last.hint": { minutes: number }
   "backups.kpi.last.value": { time: string | number }
   "backups.kpi.next.value": { time: string | number }
@@ -7422,7 +7451,6 @@ export interface MessageArgs {
   "backups.restore.appsWaiting": { count: number }
   "backups.restore.deviceDone": { device: string | number }
   "backups.restore.pending": { id: string | number }
-  "backups.settings.encryption.keySource": { source: string | number }
   "backups.settings.schedule.timeValue": { time: string | number }
   "backups.table.label": { name: string | number }
   "calendar.import.done": { added: string | number; calendar: string | number; updated: string | number }

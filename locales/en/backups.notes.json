@@ -1,5 +1,7 @@
 {
   "empty.description": "{time} is a clock time. 'Back up now' refers to the button label.",
+  "key.show.title": "{key} is the first characters of the key's id.",
+  "key.usedHere": "In a row of the list of backups: the id of the key the backup is encrypted to.",
   "kpi.last.hint": "Duration the last backup run took.",
   "kpi.next.hint": "The next backup comes from the daily scheduled task.",
   "kpi.restores.label": "Number of restores done.",
@@ -7,7 +9,6 @@
   "legend.daily": "Legend for the 30-day history strip: a daily backup that succeeded.",
   "legend.missed": "Legend: a backup that failed or did not run.",
   "legend.weekly": "Legend: a weekly backup that succeeded.",
-  "settings.encryption.keySource": "{source} is where the key is read from.",
   "settings.keep.pinned": "Pinned backups are never deleted automatically.",
   "settings.keep.title": "How many backups of each kind are kept; values are counts.",
   "settings.schedule.timeValue": "{time} is a clock time.",
