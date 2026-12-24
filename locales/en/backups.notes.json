@@ -7,6 +7,8 @@
   "legend.daily": "Legend for the 30-day history strip: a daily backup that succeeded.",
   "legend.missed": "Legend: a backup that failed or did not run.",
   "legend.weekly": "Legend: a weekly backup that succeeded.",
+  "phoneSkipped.newest.running": "'Back up now' refers to the button label. {time} is a date and time or a relative day.",
+  "phoneSkipped.row.running": "Shown in a row of the list of server backups, before the names of its parts.",
   "settings.encryption.keySource": "{source} is where the key is read from.",
   "settings.keep.pinned": "Pinned backups are never deleted automatically.",
   "settings.keep.title": "How many backups of each kind are kept; values are counts.",
