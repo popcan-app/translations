@@ -50,7 +50,10 @@
   "sidebar.tagline": "Your phone, your server",
   "status.agents": "{count, plural, one {# agent working} other {# agents working}}",
   "status.connected": "Connected to {host}",
+  "status.connecting": "Connecting",
   "status.devices": "{running, select, 0 {Phone stopped} other {Phone running}}",
   "status.free": "{size, number} GB free",
+  "status.lost": "Connection lost",
+  "status.lostAt": "Connection lost, last updated at {time}",
   "update.portal.title": "Portal {version} is available"
 }
