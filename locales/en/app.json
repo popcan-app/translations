@@ -14,13 +14,6 @@
   "pageFailed.text": "Popcan may have been updated while it was open. Reload to get the new version.",
   "pageFailed.title": "This page did not load",
   "planned": "This part of Popcan is being built.",
-  "reauth.confirm": "Confirm",
-  "reauth.description": "Values stay hidden until you have signed in within the last few minutes.",
-  "reauth.failed": "That did not work. Check the password and try again.",
-  "reauth.passkey": "Use a passkey",
-  "reauth.title": "Confirm it is you",
   "todoExternal": "This needs an external service that Popcan does not connect to yet.",
-  "unavailable": "Not connected yet",
-  "unreachable.text": "Check that your server is on and that this device can reach it.",
-  "unreachable.title": "Popcan does not answer"
+  "unavailable": "Not connected yet"
 }
