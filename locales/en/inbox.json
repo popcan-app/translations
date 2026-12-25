@@ -175,7 +175,6 @@
   "mail.accounts.mailboxes": "Mailboxes",
   "mail.agents.mailboxes": "Mailboxes agents may see",
   "mail.agents.title": "What agents may do",
-  "mail.alias.menu.block": "Block a sender",
   "mail.badge.handled": "Handled",
   "mail.davmail.description": "Container on {host} · internal network only",
   "mail.davmail.logs.description": "Connection events only, no mail content",
