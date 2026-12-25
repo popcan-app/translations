@@ -756,7 +756,7 @@ const messages: Messages = {
   "approvals.expire.description": "{minutes, plural, one {In a chat you watch, a step waits # minute for your answer. Scheduled chats and skill runs wait for a day.} other {In a chat you watch, a step waits # minutes for your answer. Scheduled chats and skill runs wait for a day.}}",
   "approvals.link.description": "Whether agents read and send, and how much before Popcan asks you",
   "approvals.link.label": "What agents may do",
-  "approvals.narrow": "Placing calls and publishing pages is always up to you. A stricter rule of an app, a login or a key wins over these answers.",
+  "approvals.narrow": "Calls placed by an agent always ask you. So does putting a page online for the first time, and giving a page new rights. Later changes to a page go online by themselves unless you chose otherwise on that page. A stricter rule of an app, a login or a key wins over these answers.",
   "approvals.payCurrency.bad": "Type a currency code of three letters, such as EUR.",
   "approvals.payCurrency.label": "Currency",
   "approvals.payDayLimit.label": "In 24 hours",
