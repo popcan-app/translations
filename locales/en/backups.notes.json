@@ -1,10 +1,9 @@
 {
   "key.name": "{date} is the day the key was made.",
-  "list.older": "{count} is how many more backups the button shows.",
   "own.added": "{size} is what the backups grew by, since only changes are stored.",
   "places.count": "{size} is how much they take together.",
   "places.folderDisk": "{path} is a folder on the server.",
-  "plan.on": "{time} is a clock time, {keep} a number of backups.",
+  "plan.on": "{preset} is Light, Full or In detail, {time} a clock time.",
   "preset.keep": "Followed by numbers of days, weeks and months.",
   "work.copy": "{place} is the name the owner gave a place for backups."
 }
