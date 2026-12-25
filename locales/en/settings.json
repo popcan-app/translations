@@ -1026,7 +1026,7 @@
   "system.full.title": "The disk is nearly full",
   "system.health": "Health",
   "system.loading": "Asking the server",
-  "system.memory.text": "Close apps on the phone, or give the server more memory.",
+  "system.memory.text": "{free} is free. Close apps on the phone, or give the server more memory.",
   "system.memory.title": "The server is short of memory",
   "system.night.text": "{count, plural, one {# job was not done. Everything still runs.} other {# jobs were not done. Everything still runs.}}",
   "system.night.title": "Last night did not finish",
