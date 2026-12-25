@@ -55,7 +55,6 @@
   "row.export.pending": "Asked for {ago}. Download it once popcan.app has sealed it. It is kept there for a day.",
   "row.forget.description": "popcan.app keeps it. Your 12 words bring it back.",
   "row.forget.label": "Forget it here",
-  "row.id.description": "popcan.app knows this server only by this ID (short ID {short}).",
   "row.id.label": "ID",
   "row.id.short": "Short: {short}",
   "row.merge.description": "Its achievements and support move here, and it stops working",

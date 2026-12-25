@@ -1,7 +1,6 @@
 {
   "access.capability.vaultBound": "Capability granted to a client: read only the vault entries bound to it",
   "accessibility.contrast.system": "Follow the contrast setting of the computer",
-  "accessibility.fixes.app": "{app} is the name of an app on the phone",
   "accessibility.fixes.gesture": "{gesture} is one of settings.accessibility.fixes.gestureOf.*",
   "accessibility.fixes.role": "{role} is the name of a role, like Button, in lower case where the language needs it",
   "accessibility.keys.description": "Keep the key names as on the keyboard",
@@ -37,7 +36,6 @@
   "network.routing.description": "{dns} is the name of the DNS mode",
   "notify.messenger.label": "A chat messenger bot that delivers notifications",
   "option.runs": "Retention choice: keep the artifacts of the last N runs",
-  "privacy.audit.description": "{period} is a retention period such as '1 year'",
   "security.session.lastSeen": "{ago} is a relative time such as '2 h'",
   "security.signedIn.signOutOthers": "Ends every session except the current one",
   "security.thisBrowser.where": "{place} is an approximate location; 'now' means the session is active right now",
@@ -49,7 +47,6 @@
   "updates.images.current": "The installed image is the latest",
   "updates.images.deviceDescription": "Shown for the phone's Android image; {hash} is a short image digest",
   "upkeep.job.dexopt": "Android compiling apps ahead of time so they start faster (dexopt).",
-  "upkeep.next.value": "{start} and {end} are formatted dates and times of the window's start and end.",
   "upkeep.status.late": "Status tag of a job in the log of service time: it did not start because the window had too little time left.",
   "upkeep.status.nothing": "Status tag of a job in the log of service time: it ran and found nothing to do.",
   "voice.endOfSpeech.value": "Milliseconds of silence",

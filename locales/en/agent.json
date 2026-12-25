@@ -1,9 +1,5 @@
 {
-  "backend.disconnect": "Disconnect",
-  "backend.makeDefault": "Make default",
-  "backend.setUp": "Set up",
   "backend.test": "Test",
-  "budget.title": "Budget",
   "chats.deleteQuestion": "Delete this chat for good?",
   "chats.new": "New chat",
   "chats.placeholder": "Ask the agent to do something on the phone",

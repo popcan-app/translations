@@ -333,11 +333,7 @@ export type MessageKey =
   | "achievements.page.title"
   | "achievements.refresh"
   | "achievements.refreshFailed"
-  | "agent.backend.disconnect"
-  | "agent.backend.makeDefault"
-  | "agent.backend.setUp"
   | "agent.backend.test"
-  | "agent.budget.title"
   | "agent.chats.deleteQuestion"
   | "agent.chats.new"
   | "agent.chats.placeholder"
@@ -437,9 +433,6 @@ export type MessageKey =
   | "agentp.conn.about"
   | "agentp.conn.aboutAt"
   | "agentp.conn.aboutLocal"
-  | "agentp.conn.add"
-  | "agentp.conn.addNote"
-  | "agentp.conn.addVia"
   | "agentp.conn.bad.address"
   | "agentp.conn.bad.baseUrl"
   | "agentp.conn.bad.key"
@@ -452,7 +445,6 @@ export type MessageKey =
   | "agentp.conn.default.hint"
   | "agentp.conn.default.label"
   | "agentp.conn.default.set"
-  | "agentp.conn.disconnectQuestion"
   | "agentp.conn.gone"
   | "agentp.conn.key"
   | "agentp.conn.keyHint"
@@ -462,12 +454,10 @@ export type MessageKey =
   | "agentp.conn.kind.local"
   | "agentp.conn.kind.model"
   | "agentp.conn.kind.tools"
-  | "agentp.conn.local"
   | "agentp.conn.model"
   | "agentp.conn.modelHint"
   | "agentp.conn.name"
   | "agentp.conn.new"
-  | "agentp.conn.newDescription"
   | "agentp.conn.none"
   | "agentp.conn.provider"
   | "agentp.conn.removeHint"
@@ -485,10 +475,7 @@ export type MessageKey =
   | "agentp.conn.use"
   | "agentp.conn.used"
   | "agentp.conn.usedOf"
-  | "agentp.conn.viaProvider"
-  | "agentp.conn.viaServer"
   | "agentp.connections.intro"
-  | "agentp.consentNote"
   | "agentp.ext.about.antigravity"
   | "agentp.ext.about.claude"
   | "agentp.ext.about.codex"
@@ -499,7 +486,6 @@ export type MessageKey =
   | "agentp.ext.addDescription"
   | "agentp.ext.addTitle"
   | "agentp.ext.autoModel"
-  | "agentp.ext.cardNote"
   | "agentp.ext.command"
   | "agentp.ext.experimental"
   | "agentp.ext.failed"
@@ -511,8 +497,6 @@ export type MessageKey =
   | "agentp.ext.limitedTitle"
   | "agentp.ext.model"
   | "agentp.ext.modelHint"
-  | "agentp.ext.modelSave"
-  | "agentp.ext.modelTitle"
   | "agentp.ext.ownerOnly"
   | "agentp.ext.planNote"
   | "agentp.ext.reach"
@@ -520,9 +504,7 @@ export type MessageKey =
   | "agentp.ext.reachLabel"
   | "agentp.ext.reachNote"
   | "agentp.ext.reinstall"
-  | "agentp.ext.remove"
   | "agentp.ext.removeDescription"
-  | "agentp.ext.removeTitle"
   | "agentp.ext.signIn.cancel"
   | "agentp.ext.signIn.code"
   | "agentp.ext.signIn.codeHint"
@@ -538,7 +520,6 @@ export type MessageKey =
   | "agentp.ext.terms"
   | "agentp.ext.version"
   | "agentp.ext.versionHint"
-  | "agentp.ext.via"
   | "agentp.file.download"
   | "agentp.file.failed"
   | "agentp.file.remove"
@@ -568,8 +549,6 @@ export type MessageKey =
   | "agentp.mcpServers.check"
   | "agentp.mcpServers.checked"
   | "agentp.mcpServers.connection"
-  | "agentp.mcpServers.delete"
-  | "agentp.mcpServers.empty"
   | "agentp.mcpServers.enabled"
   | "agentp.mcpServers.error"
   | "agentp.mcpServers.failure.address"
@@ -596,10 +575,8 @@ export type MessageKey =
   | "agentp.mcpServers.oauth.client.id"
   | "agentp.mcpServers.oauth.client.intro"
   | "agentp.mcpServers.oauth.client.none"
-  | "agentp.mcpServers.oauth.client.save"
   | "agentp.mcpServers.oauth.client.secret"
   | "agentp.mcpServers.oauth.client.secretHint"
-  | "agentp.mcpServers.oauth.client.set"
   | "agentp.mcpServers.oauth.client.setLabel"
   | "agentp.mcpServers.oauth.client.title"
   | "agentp.mcpServers.oauth.client.withSecret"
@@ -643,8 +620,6 @@ export type MessageKey =
   | "agentp.mcpServers.tool.about"
   | "agentp.mcpServers.tool.allow"
   | "agentp.mcpServers.tool.allowOf"
-  | "agentp.mcpServers.tool.ask"
-  | "agentp.mcpServers.tool.enabled"
   | "agentp.mcpServers.tool.keepOff"
   | "agentp.mcpServers.tool.keepOffOf"
   | "agentp.mcpServers.tool.more"
@@ -658,7 +633,6 @@ export type MessageKey =
   | "agentp.mcpServers.tool.use.ask"
   | "agentp.mcpServers.tool.use.free"
   | "agentp.mcpServers.tool.use.off"
-  | "agentp.mcpServers.tools"
   | "agentp.mcpServers.toolsHint"
   | "agentp.mcpServers.toolsTitle"
   | "agentp.mcpServers.url"
@@ -687,8 +661,6 @@ export type MessageKey =
   | "agentp.provider.openai"
   | "agentp.role.agent.label"
   | "agentp.role.agent.sends"
-  | "agentp.role.change"
-  | "agentp.role.changeTitle"
   | "agentp.role.connection"
   | "agentp.role.consent"
   | "agentp.role.consentHint"
@@ -715,26 +687,20 @@ export type MessageKey =
   | "agentp.role.title"
   | "agentp.role.tts.label"
   | "agentp.role.tts.sends"
-  | "agentp.role.using"
   | "agentp.role.vision.label"
   | "agentp.role.vision.sends"
   | "agentp.screen.hint"
   | "agentp.screen.open"
   | "agentp.screen.title"
-  | "agentp.secretSet"
   | "agentp.setting.agent.consent"
   | "agentp.setting.agent.dailyTokenBudget"
   | "agentp.setting.agent.enabled"
-  | "agentp.setting.agent.httpAllow"
-  | "agentp.setting.agent.httpDeny"
   | "agentp.setting.agent.httpFetch"
   | "agentp.setting.mcp.enabled"
   | "agentp.setting.npm.registry"
   | "agentp.settingHint.agent.consent"
   | "agentp.settingHint.agent.dailyTokenBudget"
   | "agentp.settingHint.agent.enabled"
-  | "agentp.settingHint.agent.httpAllow"
-  | "agentp.settingHint.agent.httpDeny"
   | "agentp.settingHint.agent.httpFetch"
   | "agentp.settingHint.mcp.enabled"
   | "agentp.settingHint.npm.registry"
@@ -803,18 +769,13 @@ export type MessageKey =
   | "approvals.delete.description"
   | "approvals.delete.label"
   | "approvals.expire.description"
-  | "approvals.expire.label"
-  | "approvals.expire.value"
   | "approvals.link.description"
   | "approvals.link.label"
   | "approvals.narrow"
   | "approvals.payCurrency.bad"
-  | "approvals.payCurrency.description"
   | "approvals.payCurrency.label"
-  | "approvals.payDayLimit.description"
   | "approvals.payDayLimit.label"
   | "approvals.payLimit.bad"
-  | "approvals.payLimit.description"
   | "approvals.payLimit.label"
   | "approvals.phone.description"
   | "approvals.phone.label"
@@ -3197,7 +3158,6 @@ export type MessageKey =
   | "linkid.row.export.pending"
   | "linkid.row.forget.description"
   | "linkid.row.forget.label"
-  | "linkid.row.id.description"
   | "linkid.row.id.label"
   | "linkid.row.id.short"
   | "linkid.row.merge.description"
@@ -3544,14 +3504,9 @@ export type MessageKey =
   | "pages.waiting.failed"
   | "pages.waiting.params"
   | "pages.waiting.title"
-  | "settings.about.details.title"
-  | "settings.about.licences.button"
-  | "settings.about.licences.description"
   | "settings.about.licences.label"
   | "settings.about.licences.parts"
-  | "settings.about.support.button"
   | "settings.about.support.label"
-  | "settings.about.tagline"
   | "settings.access.area.agent"
   | "settings.access.area.backups"
   | "settings.access.area.calendar"
@@ -3570,7 +3525,6 @@ export type MessageKey =
   | "settings.access.area.web"
   | "settings.access.area.widgets"
   | "settings.access.autonomous.description"
-  | "settings.access.autonomous.switchLabel"
   | "settings.access.autonomous.title"
   | "settings.access.capability.backupsRead"
   | "settings.access.capability.devicesUse"
@@ -3578,11 +3532,9 @@ export type MessageKey =
   | "settings.access.capability.vaultBound"
   | "settings.access.capability.widgetsRead"
   | "settings.access.cards.description"
-  | "settings.access.cards.switchLabel"
   | "settings.access.cards.title"
   | "settings.access.chatRights.agent"
   | "settings.access.chatRights.description"
-  | "settings.access.chatRights.selectLabel"
   | "settings.access.chatRights.title"
   | "settings.access.chatRights.token"
   | "settings.access.count"
@@ -3594,7 +3546,6 @@ export type MessageKey =
   | "settings.access.kind.dev"
   | "settings.access.kind.lite"
   | "settings.access.kind.mcp"
-  | "settings.access.lifetime.description"
   | "settings.access.lifetime.label"
   | "settings.access.limits.title"
   | "settings.access.line"
@@ -3603,15 +3554,12 @@ export type MessageKey =
   | "settings.access.made.title"
   | "settings.access.make"
   | "settings.access.may"
-  | "settings.access.mcp.connect"
-  | "settings.access.mcp.connectHint"
   | "settings.access.mcp.title"
   | "settings.access.mode.dev"
   | "settings.access.mode.devHint"
   | "settings.access.mode.lite"
   | "settings.access.mode.liteApiHint"
   | "settings.access.mode.liteHint"
-  | "settings.access.mode.selectLabel"
   | "settings.access.mode.title"
   | "settings.access.name"
   | "settings.access.newHint"
@@ -3666,14 +3614,11 @@ export type MessageKey =
   | "settings.accessibility.contrast.system"
   | "settings.accessibility.density.comfortable"
   | "settings.accessibility.density.compact"
-  | "settings.accessibility.density.description"
   | "settings.accessibility.density.label"
   | "settings.accessibility.density.large"
   | "settings.accessibility.display.title"
-  | "settings.accessibility.fixes.app"
   | "settings.accessibility.fixes.command"
   | "settings.accessibility.fixes.count"
-  | "settings.accessibility.fixes.delete"
   | "settings.accessibility.fixes.deleteApp"
   | "settings.accessibility.fixes.deleteAppHint"
   | "settings.accessibility.fixes.deleteAppQuestion"
@@ -3744,7 +3689,6 @@ export type MessageKey =
   | "settings.accessibility.reading.visible.label"
   | "settings.accessibility.recognize.description"
   | "settings.accessibility.recognize.label"
-  | "settings.accessibility.reduceMotion.description"
   | "settings.accessibility.reduceMotion.label"
   | "settings.accessibility.reduceMotion.off"
   | "settings.accessibility.reduceMotion.on"
@@ -3772,7 +3716,6 @@ export type MessageKey =
   | "settings.accessibility.statement.name.tree"
   | "settings.accessibility.statement.name.visible"
   | "settings.accessibility.statement.name.voice"
-  | "settings.accessibility.statement.title"
   | "settings.accessibility.view.description"
   | "settings.accessibility.view.label"
   | "settings.accessibility.visualAlerts.description"
@@ -3798,13 +3741,10 @@ export type MessageKey =
   | "settings.appearance.followSystem.label"
   | "settings.appearance.frosted.description"
   | "settings.appearance.frosted.label"
-  | "settings.appearance.glass.title"
   | "settings.appearance.groupCorners"
-  | "settings.appearance.layout.title"
   | "settings.appearance.lift"
   | "settings.appearance.look.label"
   | "settings.appearance.look.title"
-  | "settings.appearance.motion.title"
   | "settings.appearance.opacity"
   | "settings.appearance.pressScale"
   | "settings.appearance.reducedMotion.description"
@@ -3842,17 +3782,14 @@ export type MessageKey =
   | "settings.claude.steps.open"
   | "settings.claude.steps.title"
   | "settings.claude.steps.use"
-  | "settings.danger.export.button"
   | "settings.danger.export.description"
   | "settings.danger.export.label"
-  | "settings.danger.export.title"
   | "settings.danger.memory.button"
   | "settings.danger.memory.description"
   | "settings.danger.memory.done"
   | "settings.danger.memory.explain"
   | "settings.danger.memory.label"
   | "settings.danger.memory.question"
-  | "settings.danger.memory.title"
   | "settings.danger.reset.button"
   | "settings.danger.reset.description"
   | "settings.danger.reset.label"
@@ -3881,7 +3818,6 @@ export type MessageKey =
   | "settings.general.behaviour.title"
   | "settings.general.changeOf"
   | "settings.general.language.label"
-  | "settings.general.name.aria"
   | "settings.general.name.description"
   | "settings.general.name.label"
   | "settings.general.names.title"
@@ -3890,7 +3826,6 @@ export type MessageKey =
   | "settings.general.openOn.lastPage"
   | "settings.general.openOn.overview"
   | "settings.general.openOn.phone"
-  | "settings.general.owner.aria"
   | "settings.general.owner.description"
   | "settings.general.owner.label"
   | "settings.general.parallel.auto"
@@ -3899,9 +3834,7 @@ export type MessageKey =
   | "settings.general.parallel.description"
   | "settings.general.parallel.label"
   | "settings.general.parallel.now"
-  | "settings.general.parallel.title"
   | "settings.general.region.title"
-  | "settings.general.server.title"
   | "settings.general.shortcuts.description"
   | "settings.general.shortcuts.label"
   | "settings.general.timeFormat.hours12"
@@ -3938,7 +3871,6 @@ export type MessageKey =
   | "settings.git.port.description"
   | "settings.git.port.invalid"
   | "settings.git.port.label"
-  | "settings.git.title"
   | "settings.integrations.calendar.copy"
   | "settings.integrations.calendar.label"
   | "settings.integrations.calendar.title"
@@ -4065,13 +3997,9 @@ export type MessageKey =
   | "settings.network.check.problem.unreachable"
   | "settings.network.check.run"
   | "settings.network.check.running"
-  | "settings.network.egress.allow.edit"
-  | "settings.network.egress.allow.label"
-  | "settings.network.egress.reach.anyDescription"
   | "settings.network.egress.reach.description"
   | "settings.network.egress.reach.label"
   | "settings.network.egress.reach.value"
-  | "settings.network.egress.title"
   | "settings.network.pagesAddress.description"
   | "settings.network.pagesAddress.invalid"
   | "settings.network.pagesAddress.label"
@@ -4087,8 +4015,6 @@ export type MessageKey =
   | "settings.network.reach.tunnel"
   | "settings.network.routing.description"
   | "settings.network.routing.label"
-  | "settings.network.routing.open"
-  | "settings.network.traffic.title"
   | "settings.network.tunnel.disconnect.after"
   | "settings.network.tunnel.disconnect.description"
   | "settings.network.tunnel.disconnect.leave"
@@ -4139,7 +4065,6 @@ export type MessageKey =
   | "settings.network.tunnel.zone.title"
   | "settings.notify.achievements.label"
   | "settings.notify.approval.label"
-  | "settings.notify.apps.aria"
   | "settings.notify.apps.description"
   | "settings.notify.apps.label"
   | "settings.notify.browserPush.description"
@@ -4164,28 +4089,20 @@ export type MessageKey =
   | "settings.notify.reaches.title"
   | "settings.option.days"
   | "settings.option.forever"
-  | "settings.option.inboxOnly"
   | "settings.option.off"
   | "settings.option.pushAndInbox"
   | "settings.option.runs"
   | "settings.option.year"
   | "settings.page.subtitle"
-  | "settings.panel.about.doctor.none"
-  | "settings.panel.about.doctor.title"
   | "settings.panel.about.licence"
-  | "settings.panel.about.runtime"
-  | "settings.panel.about.schema"
-  | "settings.panel.about.started"
   | "settings.panel.about.trademarks"
   | "settings.panel.access.intro"
-  | "settings.panel.access.mcpNote"
   | "settings.panel.access.never"
   | "settings.panel.appearance.on"
   | "settings.panel.audit.empty"
   | "settings.panel.audit.more"
   | "settings.panel.audit.refused"
   | "settings.panel.audit.you"
-  | "settings.panel.cleanup.about"
   | "settings.panel.cleanup.artifacts.description"
   | "settings.panel.cleanup.artifacts.label"
   | "settings.panel.cleanup.audit.description"
@@ -4197,10 +4114,6 @@ export type MessageKey =
   | "settings.panel.copied"
   | "settings.panel.danger.export.description"
   | "settings.panel.danger.reset.description"
-  | "settings.panel.danger.reset.tunnel"
-  | "settings.panel.danger.reset.tunnelOpen"
-  | "settings.panel.danger.reset.type"
-  | "settings.panel.danger.reset.warning"
   | "settings.panel.doctor.binder"
   | "settings.panel.doctor.cgroupV2"
   | "settings.panel.doctor.dmaHeap"
@@ -4219,14 +4132,7 @@ export type MessageKey =
   | "settings.panel.egress.invalid"
   | "settings.panel.general.languageNote"
   | "settings.panel.general.serverZone"
-  | "settings.panel.link.achievements.description"
-  | "settings.panel.link.achievements.label"
   | "settings.panel.link.intro"
-  | "settings.panel.link.news.description"
-  | "settings.panel.link.news.label"
-  | "settings.panel.link.news.on"
-  | "settings.panel.link.none"
-  | "settings.panel.link.note"
   | "settings.panel.link.receives.achievements.text"
   | "settings.panel.link.receives.achievements.title"
   | "settings.panel.link.receives.hint"
@@ -4235,9 +4141,7 @@ export type MessageKey =
   | "settings.panel.link.receives.off.text"
   | "settings.panel.link.receives.off.title"
   | "settings.panel.link.receives.title"
-  | "settings.panel.link.state.how"
   | "settings.panel.link.state.label"
-  | "settings.panel.link.state.off"
   | "settings.panel.link.state.offHint"
   | "settings.panel.link.state.offLabel"
   | "settings.panel.link.state.on"
@@ -4290,10 +4194,8 @@ export type MessageKey =
   | "settings.panel.scope.widgets.read"
   | "settings.panel.scope.widgets.write"
   | "settings.panel.security.codes.once"
-  | "settings.panel.security.passkeyName"
   | "settings.panel.security.password.change"
   | "settings.panel.security.password.changed"
-  | "settings.panel.security.password.done"
   | "settings.panel.security.password.none"
   | "settings.panel.security.password.others"
   | "settings.panel.security.password.set"
@@ -4306,7 +4208,6 @@ export type MessageKey =
   | "settings.panel.storage.chart"
   | "settings.panel.storage.db.label"
   | "settings.panel.storage.disk.title"
-  | "settings.panel.storage.disk.usage"
   | "settings.panel.storage.free.label"
   | "settings.panel.storage.part.agentdata"
   | "settings.panel.storage.part.artifacts"
@@ -4320,9 +4221,7 @@ export type MessageKey =
   | "settings.panel.storage.part.skills"
   | "settings.panel.storage.part.traces"
   | "settings.panel.webhooks.deleteHint"
-  | "settings.panel.webhooks.deleteQuestion"
   | "settings.panel.webhooks.deleteTitle"
-  | "settings.panel.webhooks.edit"
   | "settings.panel.webhooks.enabled"
   | "settings.panel.webhooks.event.backup.failed"
   | "settings.panel.webhooks.event.backup.finished"
@@ -4346,36 +4245,23 @@ export type MessageKey =
   | "settings.panel.webhooks.works"
   | "settings.privacy.agentData.description"
   | "settings.privacy.agentData.label"
-  | "settings.privacy.audit.description"
   | "settings.privacy.audit.intro"
-  | "settings.privacy.audit.label"
-  | "settings.privacy.audit.open"
-  | "settings.privacy.audit.title"
   | "settings.privacy.blur.aria"
   | "settings.privacy.blur.label"
   | "settings.privacy.content.title"
   | "settings.privacy.crash.description"
   | "settings.privacy.crash.label"
-  | "settings.privacy.export.button"
-  | "settings.privacy.export.description"
-  | "settings.privacy.export.label"
-  | "settings.privacy.note"
   | "settings.privacy.screenText.all"
-  | "settings.privacy.screenText.aria"
   | "settings.privacy.screenText.bound"
   | "settings.privacy.screenText.label"
   | "settings.privacy.screenText.none"
   | "settings.privacy.sharing.title"
-  | "settings.privacy.traces.keep.days"
   | "settings.privacy.traces.keep.description"
   | "settings.privacy.traces.keep.label"
   | "settings.privacy.traces.size.label"
-  | "settings.privacy.traces.size.value"
   | "settings.privacy.traces.title"
   | "settings.privacy.usage.description"
   | "settings.privacy.usage.label"
-  | "settings.revoke.label"
-  | "settings.revoke.question"
   | "settings.rules.budgetBad"
   | "settings.rules.intro"
   | "settings.rules.none"
@@ -4385,7 +4271,6 @@ export type MessageKey =
   | "settings.security.browserOn"
   | "settings.security.codes.about"
   | "settings.security.codes.confirm"
-  | "settings.security.codes.description"
   | "settings.security.codes.label"
   | "settings.security.codes.left"
   | "settings.security.codes.question"
@@ -4430,7 +4315,6 @@ export type MessageKey =
   | "settings.security.signedIn.signOutOthers"
   | "settings.security.signedIn.title"
   | "settings.security.stay.label"
-  | "settings.security.thisBrowser.current"
   | "settings.security.thisBrowser.label"
   | "settings.security.thisBrowser.where"
   | "settings.services.empty"
@@ -4439,7 +4323,6 @@ export type MessageKey =
   | "settings.storage.backupsHint"
   | "settings.storage.chartLabel"
   | "settings.storage.cleanUp"
-  | "settings.storage.cleanup.title"
   | "settings.storage.free.description"
   | "settings.storage.free.hint"
   | "settings.storage.free.label"
@@ -4462,7 +4345,6 @@ export type MessageKey =
   | "settings.storage.size"
   | "settings.storage.skillArtifacts.description"
   | "settings.storage.skillArtifacts.label"
-  | "settings.storage.threshold.aria"
   | "settings.storage.threshold.description"
   | "settings.storage.threshold.label"
   | "settings.storage.threshold.value"
@@ -4560,12 +4442,9 @@ export type MessageKey =
   | "settings.upkeep.job.dexopt"
   | "settings.upkeep.job.phoneCopy"
   | "settings.upkeep.job.phoneImage"
-  | "settings.upkeep.last.byOwner"
   | "settings.upkeep.last.empty"
   | "settings.upkeep.last.label"
   | "settings.upkeep.never"
-  | "settings.upkeep.next.label"
-  | "settings.upkeep.next.value"
   | "settings.upkeep.nextAt"
   | "settings.upkeep.notDone"
   | "settings.upkeep.note"
@@ -4590,9 +4469,7 @@ export type MessageKey =
   | "settings.upkeep.result.unsupported"
   | "settings.upkeep.run.busy"
   | "settings.upkeep.run.button"
-  | "settings.upkeep.run.description"
   | "settings.upkeep.run.failed"
-  | "settings.upkeep.run.label"
   | "settings.upkeep.running"
   | "settings.upkeep.runningJob"
   | "settings.upkeep.span"
@@ -4604,7 +4481,6 @@ export type MessageKey =
   | "settings.upkeep.status.late"
   | "settings.upkeep.status.nothing"
   | "settings.upkeep.status.skipped"
-  | "settings.upkeep.status.title"
   | "settings.upkeep.triedAt"
   | "settings.upkeep.what.title"
   | "settings.upkeep.when.title"
@@ -4636,10 +4512,6 @@ export type MessageKey =
   | "settings.voice.install.step.models"
   | "settings.voice.install.step.server"
   | "settings.voice.install.step.start"
-  | "settings.voice.install.stepName.connect"
-  | "settings.voice.install.stepName.models"
-  | "settings.voice.install.stepName.server"
-  | "settings.voice.install.stepName.start"
   | "settings.voice.intent.description"
   | "settings.voice.intent.label"
   | "settings.voice.keys.description"
@@ -4660,12 +4532,10 @@ export type MessageKey =
   | "settings.voice.noiseSuppression.description"
   | "settings.voice.noiseSuppression.label"
   | "settings.voice.phrases.add"
-  | "settings.voice.phrases.delete"
   | "settings.voice.phrases.description"
   | "settings.voice.phrases.dialog"
   | "settings.voice.phrases.empty"
   | "settings.voice.phrases.entry"
-  | "settings.voice.phrases.failed"
   | "settings.voice.phrases.forget"
   | "settings.voice.phrases.forgetHint"
   | "settings.voice.phrases.forgetQuestion"
@@ -4691,7 +4561,6 @@ export type MessageKey =
   | "settings.voice.ttsVoice.label"
   | "settings.voice.ttsVoice.own"
   | "settings.weather.badPosition"
-  | "settings.weather.change"
   | "settings.weather.choose"
   | "settings.weather.description"
   | "settings.weather.dialog"
@@ -4702,7 +4571,6 @@ export type MessageKey =
   | "settings.weather.name"
   | "settings.weather.position"
   | "settings.weather.positionHint"
-  | "settings.weather.save"
   | "settings.weather.title"
   | "settings.weather.turnOff"
   | "shell.account.earned"
@@ -7771,7 +7639,6 @@ export interface MessageArgs {
   "agentp.conn.about": { provider: string | number }
   "agentp.conn.aboutAt": { address: string | number; provider: string | number }
   "agentp.conn.aboutLocal": { address: string | number }
-  "agentp.conn.disconnectQuestion": { name: string | number }
   "agentp.conn.kind.app": { vendor: string | number }
   "agentp.conn.kind.default": { kind: string | number }
   "agentp.conn.kind.local": { kind: string | number }
@@ -7782,26 +7649,20 @@ export interface MessageArgs {
   "agentp.conn.testOk": { time: string | number }
   "agentp.conn.used": { used: number }
   "agentp.conn.usedOf": { budget: number; used: number }
-  "agentp.conn.viaProvider": { provider: string | number }
-  "agentp.conn.viaServer": { url: string | number }
   "agentp.ext.about.page": { vendor: string | number }
   "agentp.ext.addDescription": { name: string | number; vendor: string | number; version: string | number }
   "agentp.ext.addTitle": { name: string | number }
-  "agentp.ext.cardNote": { name: string | number; vendor: string | number }
   "agentp.ext.installing": { name: string | number; vendor: string | number }
   "agentp.ext.limited": { time: string | number; vendor: string | number }
-  "agentp.ext.modelTitle": { name: string | number }
   "agentp.ext.planNote": { vendor: string | number }
   "agentp.ext.reach": { hosts: string | number }
   "agentp.ext.reachNote": { hosts: string | number }
-  "agentp.ext.removeTitle": { name: string | number }
   "agentp.ext.signIn.codeHint": { vendor: string | number }
   "agentp.ext.signIn.deviceHint": { vendor: string | number }
   "agentp.ext.signIn.intro": { name: string | number; vendor: string | number }
   "agentp.ext.signIn.open": { vendor: string | number }
   "agentp.ext.terms": { vendor: string | number }
   "agentp.ext.version": { version: string | number }
-  "agentp.ext.via": { vendor: string | number }
   "agentp.file.download": { name: string | number }
   "agentp.file.failed": { name: string | number; reason: string | number }
   "agentp.file.remove": { name: string | number }
@@ -7823,21 +7684,17 @@ export interface MessageArgs {
   "agentp.mcpServers.tool.allowOf": { name: string | number }
   "agentp.mcpServers.tool.keepOffOf": { name: string | number }
   "agentp.mcpServers.tool.more": { name: string | number }
-  "agentp.mcpServers.tools": { count: number }
   "agentp.problem.external": { name: string | number }
-  "agentp.role.changeTitle": { role: string | number }
   "agentp.role.goesTo": { address: string | number }
   "agentp.role.modelHint": { model: string | number }
   "agentp.role.sameAs": { model: string | number }
   "agentp.role.staysAt": { address: string | number }
-  "agentp.role.using": { connection: string | number; model: string | number }
   "agentp.screen.open": { name: string | number }
   "agentp.status": { model: string | number; ready: "yes" | (string & {}); running: number }
   "agentp.tool.image": { count: string | number; number: string | number; tool: string | number }
   "agreements.dialog.title": { name: string | number; version: string | number }
   "agreements.state.onVersion": { version: string | number }
   "approvals.expire.description": { minutes: number }
-  "approvals.expire.value": { minutes: string | number }
   "approvals.send.count": { count: number }
   "approvals.send.mail.alwaysTask": { name: string | number }
   "approvals.send.mail.stopped": { use: string | number }
@@ -8212,7 +8069,6 @@ export interface MessageArgs {
   "linkid.error.unknownWord": { n: string | number }
   "linkid.restore.count": { count: string | number }
   "linkid.row.export.pending": { ago: string | number }
-  "linkid.row.id.description": { short: string | number }
   "linkid.row.id.short": { short: string | number }
   "mailp.account.edit.title": { name: string | number }
   "mailp.account.remove.confirm": { name: string | number }
@@ -8270,9 +8126,6 @@ export interface MessageArgs {
   "pages.shared.warning.sends": { name: string | number }
   "pages.shared.warning.unasked": { name: string | number }
   "pages.status": { count: number }
-  "settings.access.autonomous.switchLabel": { name: string | number }
-  "settings.access.cards.switchLabel": { name: string | number }
-  "settings.access.chatRights.selectLabel": { name: string | number }
   "settings.access.count": { count: number }
   "settings.access.ends": { date: string | number }
   "settings.access.endsUnused": { date: string | number }
@@ -8281,13 +8134,11 @@ export interface MessageArgs {
   "settings.access.line": { first: string | number; second: string | number }
   "settings.access.longest": { count: number }
   "settings.access.made.title": { name: string | number }
-  "settings.access.mode.selectLabel": { name: string | number }
   "settings.access.pictures.question": { name: string | number }
   "settings.access.pictures.withdrawOf": { name: string | number }
   "settings.access.revoke.question": { name: string | number }
   "settings.access.rights.count": { count: string | number; total: string | number }
   "settings.access.used": { when: string | number }
-  "settings.accessibility.fixes.app": { app: string | number; count: number }
   "settings.accessibility.fixes.command": { phrase: string | number; target: string | number }
   "settings.accessibility.fixes.count": { count: number }
   "settings.accessibility.fixes.deleteAppQuestion": { app: string | number }
@@ -8335,31 +8186,21 @@ export interface MessageArgs {
   "settings.option.runs": { count: number }
   "settings.option.year": { count: number }
   "settings.panel.about.licence": { license: string | number }
-  "settings.panel.cleanup.about": { size: string | number }
   "settings.panel.cleanup.artifacts.description": { count: number; keep: string | number }
   "settings.panel.cleanup.audit.description": { count: number; days: number }
   "settings.panel.cleanup.runs.description": { count: number; days: number }
   "settings.panel.cleanup.temp.description": { count: number }
-  "settings.panel.danger.reset.tunnel": { panel: string | number }
   "settings.panel.egress.hosts": { count: number }
   "settings.panel.egress.invalid": { hosts: string | number }
   "settings.panel.minutes": { count: number }
   "settings.panel.security.password.changed": { when: string | number }
   "settings.panel.security.since": { time: string | number }
-  "settings.panel.storage.disk.usage": { free: string | number; used: string | number }
-  "settings.panel.webhooks.deleteQuestion": { name: string | number }
   "settings.panel.webhooks.deleteTitle": { name: string | number }
-  "settings.panel.webhooks.edit": { name: string | number }
   "settings.panel.webhooks.failures": { count: number }
   "settings.panel.webhooks.testFailed": { error: string | number }
   "settings.panel.webhooks.urlKeep": { host: string | number }
-  "settings.privacy.audit.description": { count: number; period: string | number }
   "settings.privacy.audit.intro": { count: number }
-  "settings.privacy.traces.keep.days": { count: number }
-  "settings.privacy.traces.size.value": { mib: number }
-  "settings.revoke.question": { name: string | number }
   "settings.security.browserOn": { browser: string | number; system: string | number }
-  "settings.security.codes.description": { left: string | number; total: string | number }
   "settings.security.codes.left": { left: string | number; total: string | number }
   "settings.security.codes.questionHint": { count: number }
   "settings.security.passkeys.removeQuestion": { name: string | number }
@@ -8409,7 +8250,6 @@ export interface MessageArgs {
   "settings.updates.images.deviceDescription": { hash: string | number }
   "settings.upkeep.againOf": { name: string | number }
   "settings.upkeep.hours.value": { count: number }
-  "settings.upkeep.next.value": { end: string | number; start: string | number }
   "settings.upkeep.nextAt": { when: string | number }
   "settings.upkeep.notDone": { count: number }
   "settings.upkeep.result.apps": { count: number }

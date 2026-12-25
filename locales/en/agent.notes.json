@@ -1,5 +1,4 @@
 {
-  "backend.makeDefault": "Make this model the default for chats and AI tasks",
   "data.actions.reset": "Erase the database contents",
   "data.actions.snapshot": "Save a point-in-time copy of the database",
   "data.status": "Status bar text; owners are the tasks, skills and agent memory that keep databases"
