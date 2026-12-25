@@ -1094,6 +1094,7 @@
   "upkeep.result.busy": "The phone was in use, so it was not restarted",
   "upkeep.result.cleanup": "Freed {size}",
   "upkeep.result.dexopt": "Apps prepared",
+  "upkeep.result.downloaded": "Downloaded, not installed yet",
   "upkeep.result.error": "Failed",
   "upkeep.result.late": "No time was left",
   "upkeep.result.noSpace": "Not enough free space on the server",
