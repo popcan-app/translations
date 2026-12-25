@@ -3843,6 +3843,27 @@ export type MessageKey =
   | "settings.danger.reset.description"
   | "settings.danger.reset.label"
   | "settings.danger.zone.title"
+  | "settings.day.today"
+  | "settings.day.yesterday"
+  | "settings.erase.backup"
+  | "settings.erase.description"
+  | "settings.erase.giveAway"
+  | "settings.erase.goes.account"
+  | "settings.erase.goes.agents"
+  | "settings.erase.goes.personal"
+  | "settings.erase.goes.settings"
+  | "settings.erase.goes.stash"
+  | "settings.erase.goes.title"
+  | "settings.erase.noBackup"
+  | "settings.erase.openAddress"
+  | "settings.erase.stays.backups"
+  | "settings.erase.stays.downloads"
+  | "settings.erase.stays.elsewhere"
+  | "settings.erase.stays.phone"
+  | "settings.erase.stays.title"
+  | "settings.erase.title"
+  | "settings.erase.tunnel"
+  | "settings.erase.type"
   | "settings.general.behaviour.title"
   | "settings.general.changeOf"
   | "settings.general.language.label"
@@ -3916,11 +3937,16 @@ export type MessageKey =
   | "settings.integrations.webhooks.title"
   | "settings.links.agent"
   | "settings.links.backups"
+  | "settings.log.all"
   | "settings.log.empty"
+  | "settings.log.intro"
   | "settings.log.level.error"
   | "settings.log.level.warn"
+  | "settings.log.more"
+  | "settings.log.noMatch"
   | "settings.log.problems"
   | "settings.log.search"
+  | "settings.log.show"
   | "settings.map.accessibility.about"
   | "settings.map.accessibility.label"
   | "settings.map.account.about"
@@ -4374,15 +4400,28 @@ export type MessageKey =
   | "settings.services.empty"
   | "settings.storage.artifacts"
   | "settings.storage.backups"
+  | "settings.storage.backupsHint"
   | "settings.storage.chartLabel"
+  | "settings.storage.cleanUp"
   | "settings.storage.cleanup.title"
   | "settings.storage.free.description"
+  | "settings.storage.free.hint"
   | "settings.storage.free.label"
+  | "settings.storage.freeNow"
+  | "settings.storage.freed"
+  | "settings.storage.full"
   | "settings.storage.images"
+  | "settings.storage.incomplete"
   | "settings.storage.keep.title"
+  | "settings.storage.nothing"
   | "settings.storage.of"
+  | "settings.storage.ofTotal"
+  | "settings.storage.openBackups"
   | "settings.storage.part"
+  | "settings.storage.phone"
+  | "settings.storage.phoneHint"
   | "settings.storage.recordings"
+  | "settings.storage.rest"
   | "settings.storage.runHistory.label"
   | "settings.storage.size"
   | "settings.storage.skillArtifacts.description"
@@ -4390,10 +4429,58 @@ export type MessageKey =
   | "settings.storage.threshold.aria"
   | "settings.storage.threshold.description"
   | "settings.storage.threshold.label"
+  | "settings.storage.threshold.value"
   | "settings.storage.traffic.description"
   | "settings.storage.traffic.label"
   | "settings.storage.trafficLogs"
+  | "settings.system.back.text"
+  | "settings.system.back.title"
+  | "settings.system.backup"
+  | "settings.system.backupFailed"
+  | "settings.system.backupNone"
+  | "settings.system.bad.text"
+  | "settings.system.bad.title"
+  | "settings.system.checksBad"
+  | "settings.system.checksFine"
+  | "settings.system.dailyAt"
+  | "settings.system.free"
+  | "settings.system.full.text"
+  | "settings.system.full.title"
+  | "settings.system.health"
+  | "settings.system.loading"
+  | "settings.system.lost.command"
+  | "settings.system.lost.network"
+  | "settings.system.lost.power"
+  | "settings.system.lost.retry"
+  | "settings.system.lost.text"
+  | "settings.system.lost.title"
+  | "settings.system.night.text"
+  | "settings.system.night.title"
+  | "settings.system.nightFailed"
+  | "settings.system.ok.text"
+  | "settings.system.ok.title"
+  | "settings.system.openLog"
+  | "settings.system.openNight"
+  | "settings.system.openStorage"
+  | "settings.system.phone"
+  | "settings.system.popcan"
+  | "settings.system.restart.busy.backup"
+  | "settings.system.restart.busy.phone"
+  | "settings.system.restart.byHand"
+  | "settings.system.restart.explain"
+  | "settings.system.restart.label"
+  | "settings.system.restart.question"
+  | "settings.system.restarting.text"
+  | "settings.system.restarting.title"
+  | "settings.system.server"
+  | "settings.system.since"
+  | "settings.system.stopped.chat"
+  | "settings.system.stopped.run"
+  | "settings.system.versionSince"
+  | "settings.system.versions"
+  | "settings.system.weeklyAt"
   | "settings.time.today"
+  | "settings.time.tomorrow"
   | "settings.time.yesterday"
   | "settings.updates.auto.description"
   | "settings.updates.auto.label"
@@ -4410,6 +4497,11 @@ export type MessageKey =
   | "settings.updates.images.title"
   | "settings.updates.images.updateReady"
   | "settings.updates.upToDate"
+  | "settings.upkeep.againOf"
+  | "settings.upkeep.allFine"
+  | "settings.upkeep.appsHint"
+  | "settings.upkeep.appsRow"
+  | "settings.upkeep.button.running"
   | "settings.upkeep.day.fri"
   | "settings.upkeep.day.label"
   | "settings.upkeep.day.mon"
@@ -4421,6 +4513,7 @@ export type MessageKey =
   | "settings.upkeep.every.daily"
   | "settings.upkeep.every.label"
   | "settings.upkeep.every.weekly"
+  | "settings.upkeep.freeSpace"
   | "settings.upkeep.holding"
   | "settings.upkeep.hours.label"
   | "settings.upkeep.hours.value"
@@ -4433,8 +4526,11 @@ export type MessageKey =
   | "settings.upkeep.last.byOwner"
   | "settings.upkeep.last.empty"
   | "settings.upkeep.last.label"
+  | "settings.upkeep.never"
   | "settings.upkeep.next.label"
   | "settings.upkeep.next.value"
+  | "settings.upkeep.nextAt"
+  | "settings.upkeep.notDone"
   | "settings.upkeep.note"
   | "settings.upkeep.phoneImage.description"
   | "settings.upkeep.phoneImage.label"
@@ -4462,6 +4558,8 @@ export type MessageKey =
   | "settings.upkeep.run.label"
   | "settings.upkeep.running"
   | "settings.upkeep.runningJob"
+  | "settings.upkeep.span"
+  | "settings.upkeep.spanByOwner"
   | "settings.upkeep.start.description"
   | "settings.upkeep.start.label"
   | "settings.upkeep.status.done"
@@ -4470,6 +4568,7 @@ export type MessageKey =
   | "settings.upkeep.status.nothing"
   | "settings.upkeep.status.skipped"
   | "settings.upkeep.status.title"
+  | "settings.upkeep.triedAt"
   | "settings.upkeep.what.title"
   | "settings.upkeep.when.title"
   | "settings.voice.cloud.description"
@@ -8171,6 +8270,9 @@ export interface MessageArgs {
   "settings.appearance.unit.percent": { value: string | number }
   "settings.appearance.unit.px": { value: string | number }
   "settings.claude.key.ends": { date: string | number }
+  "settings.erase.backup": { when: string | number }
+  "settings.erase.tunnel": { panel: string | number }
+  "settings.erase.type": { word: string | number }
   "settings.general.changeOf": { name: string | number }
   "settings.general.parallel.auto": { count: number }
   "settings.general.parallel.now": { count: number }
@@ -8226,22 +8328,54 @@ export interface MessageArgs {
   "settings.security.signedIn.signOutOf": { name: string | number }
   "settings.security.thisBrowser.where": { place: string | number }
   "settings.storage.chartLabel": { server: string | number }
+  "settings.storage.cleanUp": { size: string | number }
   "settings.storage.free.description": { gb: string | number }
+  "settings.storage.freeNow": { size: string | number }
+  "settings.storage.freed": { size: string | number }
+  "settings.storage.full": { total: string | number; used: string | number }
   "settings.storage.of": { cap: string | number; server: string | number }
+  "settings.storage.ofTotal": { total: string | number }
   "settings.storage.part": { label: string | number; size: string | number }
   "settings.storage.size": { gb: string | number }
+  "settings.storage.threshold.value": { percent: string | number }
+  "settings.system.back.text": { when: string | number }
+  "settings.system.backup": { when: string | number }
+  "settings.system.backupFailed": { when: string | number }
+  "settings.system.bad.title": { name: string | number }
+  "settings.system.checksBad": { count: number; total: string | number }
+  "settings.system.checksFine": { count: number }
+  "settings.system.dailyAt": { time: string | number }
+  "settings.system.free": { size: string | number }
+  "settings.system.full.text": { free: string | number; total: string | number }
+  "settings.system.lost.command": { command: string | number }
+  "settings.system.night.text": { count: number }
+  "settings.system.nightFailed": { count: number }
+  "settings.system.ok.text": { when: string | number }
+  "settings.system.ok.title": { version: string | number }
+  "settings.system.since": { when: string | number }
+  "settings.system.stopped.chat": { title: string | number }
+  "settings.system.stopped.run": { title: string | number }
+  "settings.system.versionSince": { when: string | number }
+  "settings.system.weeklyAt": { time: string | number }
   "settings.time.today": { time: string | number }
+  "settings.time.tomorrow": { time: string | number }
   "settings.time.yesterday": { time: string | number }
   "settings.updates.auto.description": { from: string | number; to: string | number }
   "settings.updates.checked": { time: string | number; version: string | number }
   "settings.updates.images.agentDescription": { version: string | number }
   "settings.updates.images.deviceDescription": { hash: string | number }
+  "settings.upkeep.againOf": { name: string | number }
   "settings.upkeep.hours.value": { count: number }
   "settings.upkeep.next.value": { end: string | number; start: string | number }
+  "settings.upkeep.nextAt": { when: string | number }
+  "settings.upkeep.notDone": { count: number }
   "settings.upkeep.result.apps": { count: number }
   "settings.upkeep.result.blocklists": { count: number }
   "settings.upkeep.result.cleanup": { size: string | number }
   "settings.upkeep.runningJob": { job: string | number }
+  "settings.upkeep.span": { end: string | number; start: string | number }
+  "settings.upkeep.spanByOwner": { end: string | number; start: string | number }
+  "settings.upkeep.triedAt": { text: string | number; when: string | number }
   "settings.voice.endOfSpeech.value": { seconds: number }
   "settings.voice.leaves.audio": { host: string | number }
   "settings.voice.leaves.text": { host: string | number }
