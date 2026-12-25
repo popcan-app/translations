@@ -1,4 +1,8 @@
 {
+  "report.column.breaks": "Failures an agent has to look at; outages do not count",
+  "report.column.cameBack": "Repairs that worked at first and then failed the same way",
+  "report.column.held": "Repairs that worked and have not broken again",
+  "report.column.inFront": "Breaks while another app or a system dialog covered the screen",
   "sources.last": "{time} is a time today, or a date",
   "sources.runNow": "Accessible name of the Run now button; {source} is the function's name in code, such as forecast",
   "sources.state.stale": "The widget shows older data than it should",
