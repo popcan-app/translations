@@ -88,7 +88,7 @@
   "spend.point": "{when} · {amount}",
   "spend.title": "Spend by model",
   "spend.todayEnd": "Today",
-  "tokens.budgetNote": "The built-in agent and AI tasks stop for the day at the limit. Set it in Settings.",
+  "tokens.budgetNote": "The built-in agent and AI tasks stop for the day at the limit. Set it under Settings, Agents, Rules and limits.",
   "tokens.budgetTitle": "Daily budget",
   "tokens.byModel": "Tokens by model",
   "tokens.cacheCaption": "{tokens} tokens read from cache",

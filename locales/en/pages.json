@@ -59,7 +59,7 @@
   "shared.link.secretHint": "Opens for whoever has the link. It is shown only once.",
   "shared.moved": "The page changed meanwhile. Close this, look at the preview and publish it again.",
   "shared.newLink": "New link",
-  "shared.noAddress": "To publish a page, first set the address for published pages in Settings.",
+  "shared.noAddress": "To publish a page, first set the address for published pages under Settings, Address.",
   "shared.noTimes": "Visitors see no free times, because Popcan cannot read every calendar on the phone.",
   "shared.preview": "Preview",
   "shared.previewBlocked": "The browser did not open the preview. Allow pop-ups for this page and try again.",

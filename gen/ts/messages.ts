@@ -3730,8 +3730,6 @@ export type MessageKey =
   | "settings.integrations.webhooks.title"
   | "settings.links.agent"
   | "settings.links.backups"
-  | "settings.links.label"
-  | "settings.links.vault"
   | "settings.log.empty"
   | "settings.log.level.error"
   | "settings.log.level.warn"
@@ -3811,48 +3809,9 @@ export type MessageKey =
   | "settings.map.voice.label"
   | "settings.map.webhooks.about"
   | "settings.map.webhooks.label"
-  | "settings.nav.about.keywords"
-  | "settings.nav.about.label"
-  | "settings.nav.access.intro"
-  | "settings.nav.access.keywords"
-  | "settings.nav.access.label"
-  | "settings.nav.accessibility.intro"
-  | "settings.nav.accessibility.keywords"
-  | "settings.nav.accessibility.label"
-  | "settings.nav.agents.intro"
-  | "settings.nav.agents.keywords"
-  | "settings.nav.agents.label"
   | "settings.nav.appearance.intro"
-  | "settings.nav.appearance.keywords"
-  | "settings.nav.appearance.label"
-  | "settings.nav.claude.intro"
-  | "settings.nav.claude.keywords"
-  | "settings.nav.claude.label"
-  | "settings.nav.danger.keywords"
-  | "settings.nav.danger.label"
-  | "settings.nav.empty"
-  | "settings.nav.emptyBody"
-  | "settings.nav.general.keywords"
-  | "settings.nav.general.label"
-  | "settings.nav.integrations.keywords"
-  | "settings.nav.integrations.label"
-  | "settings.nav.network.keywords"
-  | "settings.nav.network.label"
-  | "settings.nav.notify.keywords"
-  | "settings.nav.notify.label"
-  | "settings.nav.privacy.keywords"
-  | "settings.nav.privacy.label"
-  | "settings.nav.security.keywords"
-  | "settings.nav.security.label"
-  | "settings.nav.storage.keywords"
-  | "settings.nav.storage.label"
   | "settings.nav.updates.keywords"
   | "settings.nav.updates.label"
-  | "settings.nav.upkeep.keywords"
-  | "settings.nav.upkeep.label"
-  | "settings.nav.voice.intro"
-  | "settings.nav.voice.keywords"
-  | "settings.nav.voice.label"
   | "settings.network.address.title"
   | "settings.network.capture.description"
   | "settings.network.capture.label"
@@ -3974,7 +3933,6 @@ export type MessageKey =
   | "settings.option.pushAndInbox"
   | "settings.option.runs"
   | "settings.option.year"
-  | "settings.page.status"
   | "settings.page.subtitle"
   | "settings.panel.about.doctor.none"
   | "settings.panel.about.doctor.title"
@@ -3986,7 +3944,6 @@ export type MessageKey =
   | "settings.panel.access.intro"
   | "settings.panel.access.mcpNote"
   | "settings.panel.access.never"
-  | "settings.panel.appearance.intro"
   | "settings.panel.appearance.on"
   | "settings.panel.audit.empty"
   | "settings.panel.audit.more"
@@ -4038,8 +3995,6 @@ export type MessageKey =
   | "settings.panel.link.state.on"
   | "settings.panel.link.title"
   | "settings.panel.minutes"
-  | "settings.panel.nav.link.keywords"
-  | "settings.panel.nav.link.label"
   | "settings.panel.network.routing"
   | "settings.panel.notify.note"
   | "settings.panel.page.subtitle"
@@ -4161,7 +4116,6 @@ export type MessageKey =
   | "settings.privacy.usage.label"
   | "settings.revoke.label"
   | "settings.revoke.question"
-  | "settings.search.label"
   | "settings.security.codes.description"
   | "settings.security.codes.label"
   | "settings.security.codes.show"
@@ -7935,7 +7889,6 @@ export interface MessageArgs {
   "settings.git.key.lastUsed": { when: string | number }
   "settings.git.key.question": { name: string | number }
   "settings.integrations.webhooks.events": { failures: number }
-  "settings.nav.emptyBody": { query: string | number }
   "settings.network.capture.pending": { name: string | number }
   "settings.network.capture.restartLabel": { name: string | number }
   "settings.network.capture.unsupported": { name: string | number }
@@ -7951,7 +7904,6 @@ export interface MessageArgs {
   "settings.option.days": { count: number }
   "settings.option.runs": { count: number }
   "settings.option.year": { count: number }
-  "settings.page.status": { count: number }
   "settings.panel.about.licence": { license: string | number }
   "settings.panel.cleanup.about": { size: string | number }
   "settings.panel.cleanup.artifacts.description": { count: number; keep: string | number }
