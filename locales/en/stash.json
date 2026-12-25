@@ -35,7 +35,6 @@
   "consent.old": "This page is older than your Popcan. Load it again to go on.",
   "consent.open": "Open Stash",
   "consent.why": "Why it is not a safe place",
-  "consentV1.accept": "I understand that Stash is not a safe place for important passwords.",
   "consentV1.text": "Popcan saves passwords, one-time codes and passkeys here and uses them on the phone. They are encrypted, but the key is on this server. Do not keep your main email, bank or master password here.",
   "consentV1.title": "Stash keeps logins for your agents",
   "copy.field": "Copy: {label}",

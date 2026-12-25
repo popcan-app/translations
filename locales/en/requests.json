@@ -86,6 +86,7 @@
   "note.off": "The phone is off. Turn it on to send a reply.",
   "note.reply": "Goes out through the notification on the phone.",
   "note.sent": "“{action}” was sent to the phone.",
+  "note.sharedPage": "See the new version",
   "note.starting": "The phone is starting.",
   "note.turnOn": "Turn on the phone",
   "pay.any": "Allow any amount",
