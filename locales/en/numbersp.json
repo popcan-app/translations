@@ -89,6 +89,8 @@
   "thread.failedNote": "Not sent",
   "thread.label": "Conversation",
   "thread.partialNote": "Only part of this message was sent",
+  "thread.refusedNote": "From a number you blocked",
+  "thread.unsureNote": "It may have been sent. Check with the provider before you send it again.",
   "usage.balance": "Service balance",
   "usage.cost": "Recorded cost",
   "usage.monthSpend": "Service spend this month",
