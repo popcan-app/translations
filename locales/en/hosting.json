@@ -1,5 +1,5 @@
 {
-  "need.description": "Any Linux machine with Docker and KVM. 4 CPU cores and 8 GB of memory run the phone with room for a few extra displays. Links go through popcan.app/r/ so the provider can thank the project; nothing about you is sent.",
+  "need.description": "A server of its own on which you can install Alpine Linux 3.25. 4 CPU cores and 8 GB of memory run the phone with room for a few extra displays. Links go through popcan.app/r/ so the provider can thank the project; nothing about you is sent.",
   "need.title": "What a server needs",
   "off.action": "Open Settings",
   "off.description": "popcan.app is off, so prices, promos and referral links are not loaded. Whoever runs the server can turn popcan.app on again in the server's configuration. You can also pick any server yourself.",

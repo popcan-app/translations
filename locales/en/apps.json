@@ -283,7 +283,6 @@
   "phone.fault.lines": "Last lines the phone wrote",
   "phone.fault.memory": "The phone used up its memory and was stopped.",
   "phone.fault.refused": "The container engine says: {reason}",
-  "phone.fault.shared": "Another phone runs on this server, and it can run only one.",
   "phone.fault.silent": "The phone is on, but Android on it does not answer yet.",
   "phone.fault.space": "The server's disk is too full for the phone's Android.",
   "phone.gaveUp": "The phone keeps turning off by itself",

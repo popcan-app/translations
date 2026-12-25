@@ -484,7 +484,7 @@
   "panel.doctor.binder": "Binder",
   "panel.doctor.cgroupV2": "cgroup v2",
   "panel.doctor.dmaHeap": "DMA heap",
-  "panel.doctor.docker": "Docker",
+  "panel.doctor.docker": "Podman",
   "panel.doctor.memory": "Memory",
   "panel.doctor.nftTproxy": "Transparent proxy",
   "panel.doctor.phone": "Phone",
