@@ -858,6 +858,13 @@ export type MessageKey =
   | "apps.actor.agent"
   | "apps.actor.client"
   | "apps.actor.skill"
+  | "apps.add.badLink"
+  | "apps.add.file"
+  | "apps.add.link"
+  | "apps.add.linkField"
+  | "apps.add.linkHint"
+  | "apps.add.linkOpen"
+  | "apps.add.title"
   | "apps.ask.elsewhere"
   | "apps.ask.noRight"
   | "apps.ask.open"
@@ -994,7 +1001,9 @@ export type MessageKey =
   | "apps.install.nothingText"
   | "apps.install.recent"
   | "apps.install.title"
+  | "apps.install.typeName"
   | "apps.install.uploading"
+  | "apps.install.where"
   | "apps.job.done"
   | "apps.job.downloading"
   | "apps.job.downloadingOf"
@@ -1302,6 +1311,9 @@ export type MessageKey =
   | "apps.profile.item"
   | "apps.reading.label"
   | "apps.reading.text"
+  | "apps.row.openOnPhone"
+  | "apps.row.rating"
+  | "apps.row.seeAll"
   | "apps.rules.askGap"
   | "apps.rules.delete"
   | "apps.rules.deleteText"
@@ -1326,9 +1338,18 @@ export type MessageKey =
   | "apps.screen.ready"
   | "apps.screen.touch"
   | "apps.search.label"
+  | "apps.search.with"
+  | "apps.show.all"
+  | "apps.show.installed"
+  | "apps.show.updates"
   | "apps.signIn.count"
   | "apps.signIn.title"
+  | "apps.skill.failed"
   | "apps.skill.needsAnswers"
+  | "apps.skill.notReady"
+  | "apps.skill.off"
+  | "apps.skill.title"
+  | "apps.skill.write"
   | "apps.source.broken"
   | "apps.source.brokenText"
   | "apps.source.limited"
@@ -1479,6 +1500,7 @@ export type MessageKey =
   | "apps.updates.playChecked"
   | "apps.updates.playName"
   | "apps.updates.playSoon"
+  | "apps.updates.ready"
   | "apps.updates.source.add"
   | "apps.updates.source.address"
   | "apps.updates.source.addressHint"
@@ -1507,6 +1529,7 @@ export type MessageKey =
   | "apps.work.waits"
   | "apps.work.wallet"
   | "apps.work.widget"
+  | "apps.yours.title"
   | "appsdata.asleepNoCopy"
   | "appsdata.asleepNote"
   | "appsdata.copied"
@@ -7603,6 +7626,7 @@ export interface MessageArgs {
   "apps.install.done": { package: string | number }
   "apps.install.failed": { code: string | number }
   "apps.install.nothing": { source: string | number }
+  "apps.install.typeName": { store: string | number }
   "apps.install.uploading": { name: string | number }
   "apps.job.downloadingOf": { received: string | number; size: string | number }
   "apps.job.failed.code": { code: string | number }
@@ -7642,8 +7666,13 @@ export interface MessageArgs {
   "apps.phone.space.used": { total: string | number; used: string | number }
   "apps.phone.space.usedOnly": { used: string | number }
   "apps.profile.item": { id: string | number }
+  "apps.row.rating": { rating: string | number }
+  "apps.row.seeAll": { count: string | number }
   "apps.screen.touch": { name: string | number }
+  "apps.search.with": { store: string | number }
+  "apps.show.updates": { count: string | number }
   "apps.signIn.count": { count: number }
+  "apps.skill.title": { name: string | number }
   "apps.source.broken": { name: string | number }
   "apps.source.limitedText": { name: string | number }
   "apps.source.loading": { name: string | number }
