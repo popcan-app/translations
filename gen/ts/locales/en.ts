@@ -4958,6 +4958,7 @@ const messages: Messages = {
   "services.wait.nothing": "It wants nothing new from you.",
   "services.wait.skill": "A tool here comes from a skill that changed. It waits until you allow the skill.",
   "services.wait.skillOpen": "Open the skill",
+  "services.wait.taken": "Taken over. Popcan asks you once more before programs get it.",
   "services.wait.title": "A new version waits for you",
   "services.wait.wants": "It wants to use something new:",
   "settings.about.licences.label": "Licences and trademarks",

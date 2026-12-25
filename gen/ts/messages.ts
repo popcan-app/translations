@@ -4973,6 +4973,7 @@ export type MessageKey =
   | "services.wait.nothing"
   | "services.wait.skill"
   | "services.wait.skillOpen"
+  | "services.wait.taken"
   | "services.wait.title"
   | "services.wait.wants"
   | "settings.about.licences.label"

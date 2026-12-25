@@ -316,6 +316,7 @@
   "wait.nothing": "It wants nothing new from you.",
   "wait.skill": "A tool here comes from a skill that changed. It waits until you allow the skill.",
   "wait.skillOpen": "Open the skill",
+  "wait.taken": "Taken over. Popcan asks you once more before programs get it.",
   "wait.title": "A new version waits for you",
   "wait.wants": "It wants to use something new:"
 }
