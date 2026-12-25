@@ -390,7 +390,7 @@
   "address.form.pages.hint": "Another name, which must lead to port {port}. Leave it empty until you publish a page.",
   "address.form.pages.label": "Address of published pages",
   "address.form.pages.same": "Popcan itself uses this name. Pages need another one, so that a page can never reach your sign-in.",
-  "address.form.pages.wrong": "Enter a full address that starts with https:// and has a name, not numbers.",
+  "address.form.pages.wrong": "Enter a full address that starts with https:// and has a name, not numbers. Only a name that ends in .localhost may start with http://.",
   "address.form.panel.empty": "Enter the address you want to open Popcan at.",
   "address.form.panel.hint": "Must lead to port {port} of this server.",
   "address.form.panel.label": "Address of Popcan",
