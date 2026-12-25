@@ -135,16 +135,26 @@ export type MessageKey =
   | "a11y.help.title"
   | "a11y.help.warning"
   | "a11y.helper.back"
+  | "a11y.helper.close"
   | "a11y.helper.connecting"
+  | "a11y.helper.controls"
   | "a11y.helper.ended"
+  | "a11y.helper.endedText"
   | "a11y.helper.ends"
+  | "a11y.helper.endsShort"
   | "a11y.helper.gone"
+  | "a11y.helper.goneText"
+  | "a11y.helper.hidden"
   | "a11y.helper.home"
   | "a11y.helper.intro.control"
   | "a11y.helper.intro.view"
-  | "a11y.helper.privacy"
+  | "a11y.helper.less"
+  | "a11y.helper.more"
+  | "a11y.helper.notSent"
   | "a11y.helper.private"
+  | "a11y.helper.privateText"
   | "a11y.helper.screen"
+  | "a11y.helper.shown"
   | "a11y.helper.title"
   | "a11y.helper.type.label"
   | "a11y.helper.type.send"
@@ -5616,6 +5626,12 @@ export type MessageKey =
   | "settings.erase.title"
   | "settings.erase.tunnel"
   | "settings.erase.type"
+  | "settings.erased.again"
+  | "settings.erased.backups"
+  | "settings.erased.giveAway"
+  | "settings.erased.open"
+  | "settings.erased.text"
+  | "settings.erased.title"
   | "settings.general.behaviour.title"
   | "settings.general.changeOf"
   | "settings.general.language.label"
@@ -6566,6 +6582,8 @@ export type MessageKey =
   | "setup.todo.phoneOff"
   | "setup.todo.phoneSpace"
   | "setup.todo.server"
+  | "setup.todo.serverCheck"
+  | "setup.todo.serverCheckText"
   | "setup.todo.serverText"
   | "setup.todo.services"
   | "setup.todo.stash"
@@ -9820,6 +9838,7 @@ export interface MessageArgs {
   "a11y.help.inputs": { count: number }
   "a11y.help.minutes.value": { count: number }
   "a11y.helper.ends": { time: string | number }
+  "a11y.helper.endsShort": { time: string | number }
   "a11y.mirror.excluded": { app: "none" | (string & {}) }
   "a11y.mirror.password": { count: number }
   "a11y.mirror.readOnly": { agent: "none" | (string & {}) }

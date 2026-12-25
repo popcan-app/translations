@@ -273,6 +273,8 @@
   "todo.phoneOff": "It is off now.",
   "todo.phoneSpace": "The server's disk is too full for Android.",
   "todo.server": "Finish your AI server",
+  "todo.serverCheck": "Check your own server",
+  "todo.serverCheckText": "The first try with your server did not work.",
   "todo.serverText": "The agent needs its address and a model.",
   "todo.services": "The phone, notifications and Google Play",
   "todo.stash": "Read what Stash is for, and what not to keep there",
