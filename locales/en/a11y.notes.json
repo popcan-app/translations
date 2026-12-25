@@ -5,7 +5,7 @@
   "gestures.where": "Where the gesture buttons touch the phone's screen",
   "key.ctrlBracket": "Keyboard shortcut; keep the key names as on the keyboard",
   "mirror.error.secure": "The app set FLAG_SECURE, so screenshots are black",
-  "mirror.excluded": "{app} is the name of an app on the phone, or none when it is not known. A banking app, for example, may refuse to run while a screen reader is on",
+  "mirror.excluded": "{app} is the name of an app on the phone, or none when it is not known. The owner turned reading off for this app",
   "mirror.password": "Read for a password field of the phone; the password itself is never shown",
   "mirror.readOnly": "{agent} is the name of an AI agent, or none when it has no name",
   "mirror.window": "Spoken when the phone shows another app or window: the app's name, then the window's title",
