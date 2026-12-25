@@ -440,6 +440,7 @@ export type MessageKey =
   | "agentdata.empty.title"
   | "agentdata.fileCount"
   | "agentdata.files"
+  | "agentdata.group.pages"
   | "agentdata.group.uploads"
   | "agentdata.import.failed"
   | "agentdata.import.full"
@@ -448,6 +449,7 @@ export type MessageKey =
   | "agentdata.never"
   | "agentdata.noRows"
   | "agentdata.noTables"
+  | "agentdata.owner.page"
   | "agentdata.owner.upload"
   | "agentdata.resetConfirm"
   | "agentdata.resetHint"
@@ -3626,6 +3628,8 @@ export type MessageKey =
   | "pages.shared.noAddress"
   | "pages.shared.preview"
   | "pages.shared.previewBlocked"
+  | "pages.shared.previewCalls"
+  | "pages.shared.previewFirst"
   | "pages.shared.publish"
   | "pages.shared.publishAgain"
   | "pages.shared.state.noLink"
@@ -3642,6 +3646,7 @@ export type MessageKey =
   | "pages.shared.warning.both"
   | "pages.shared.warning.code"
   | "pages.shared.warning.functions"
+  | "pages.shared.warning.may"
   | "pages.shared.warning.risk"
   | "pages.shared.warning.server"
   | "pages.shared.warning.title"
@@ -7869,6 +7874,7 @@ export interface MessageArgs {
   "pages.shared.warning.again": { title: string | number }
   "pages.shared.warning.both": { count: number }
   "pages.shared.warning.functions": { count: number }
+  "pages.shared.warning.may": { count: number }
   "pages.status": { count: number }
   "settings.access.autonomous.switchLabel": { name: string | number }
   "settings.access.cards.switchLabel": { name: string | number }
