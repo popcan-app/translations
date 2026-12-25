@@ -378,6 +378,7 @@ export type MessageKey =
   | "agentdata.approve.done"
   | "agentdata.approve.run"
   | "agentdata.approve.text"
+  | "agentdata.back"
   | "agentdata.cap"
   | "agentdata.empty.description"
   | "agentdata.empty.title"
@@ -395,8 +396,11 @@ export type MessageKey =
   | "agentdata.owner.page"
   | "agentdata.owner.upload"
   | "agentdata.resetConfirm"
-  | "agentdata.resetHint"
+  | "agentdata.resetQuestion"
+  | "agentdata.resetText"
   | "agentdata.result"
+  | "agentdata.row.copy"
+  | "agentdata.row.none"
   | "agentdata.rows"
   | "agentdata.snapshot.done"
   | "agentdata.tables"
@@ -691,6 +695,7 @@ export type MessageKey =
   | "agentp.screen.hint"
   | "agentp.screen.open"
   | "agentp.screen.title"
+  | "agentp.screen.watch"
   | "agentp.setting.agent.consent"
   | "agentp.setting.agent.dailyTokenBudget"
   | "agentp.setting.agent.enabled"
@@ -1311,6 +1316,7 @@ export type MessageKey =
   | "apps.phone.screen.web"
   | "apps.phone.screens.gone"
   | "apps.phone.screens.large"
+  | "apps.phone.screens.other"
   | "apps.phone.screens.own"
   | "apps.phone.screens.title"
   | "apps.phone.services.accepted"
@@ -1615,6 +1621,7 @@ export type MessageKey =
   | "apps.work.widget"
   | "apps.yours.title"
   | "appsdata.asleepNote"
+  | "appsdata.back"
   | "appsdata.download"
   | "appsdata.empty.description"
   | "appsdata.empty.title"
@@ -1990,9 +1997,17 @@ export type MessageKey =
   | "backups.when.date"
   | "backups.when.today"
   | "backups.when.yesterday"
-  | "calendar.deleteQuestion"
+  | "calendar.day.allDay"
+  | "calendar.day.days"
+  | "calendar.day.empty"
+  | "calendar.day.label"
+  | "calendar.day.now"
+  | "calendar.day.today"
+  | "calendar.delete.seriesText"
+  | "calendar.delete.seriesTitle"
+  | "calendar.delete.text"
+  | "calendar.delete.title"
   | "calendar.deleteSeries"
-  | "calendar.deleteSeriesQuestion"
   | "calendar.empty.description"
   | "calendar.empty.title"
   | "calendar.export.button"
@@ -2005,6 +2020,7 @@ export type MessageKey =
   | "calendar.import.button"
   | "calendar.import.done"
   | "calendar.import.tooLarge"
+  | "calendar.mode.day"
   | "calendar.mode.month"
   | "calendar.mode.week"
   | "calendar.mode.year"
@@ -2033,11 +2049,12 @@ export type MessageKey =
   | "calendar.previous"
   | "calendar.sources.emptyDescription"
   | "calendar.sources.emptyTitle"
+  | "calendar.sources.hint"
   | "calendar.sources.imported"
   | "calendar.sources.popcan"
   | "calendar.sources.title"
-  | "calendar.status"
   | "calendar.sync.button"
+  | "calendar.sync.done"
   | "calendar.sync.unavailable"
   | "calendar.truncated"
   | "calendar.view"
@@ -2762,8 +2779,10 @@ export type MessageKey =
   | "contacts.audit.title"
   | "contacts.audit.token"
   | "contacts.audit.visibility"
+  | "contacts.back"
   | "contacts.count"
-  | "contacts.deleteQuestion"
+  | "contacts.delete.text"
+  | "contacts.delete.title"
   | "contacts.detail.label"
   | "contacts.dup.failed"
   | "contacts.dup.merged"
@@ -2992,6 +3011,7 @@ export type MessageKey =
   | "files.newFolder.placeholder"
   | "files.newFolder.title"
   | "files.newFolder.tooLong"
+  | "files.page.back"
   | "files.page.status"
   | "files.preview.empty.description"
   | "files.preview.empty.title"
@@ -3003,6 +3023,8 @@ export type MessageKey =
   | "files.toolbar.search.label"
   | "files.toolbar.search.placeholder"
   | "files.toolbar.upload"
+  | "files.toolbar.view.asGrid"
+  | "files.toolbar.view.asList"
   | "files.toolbar.view.grid"
   | "files.toolbar.view.label"
   | "files.toolbar.view.list"
@@ -3054,6 +3076,9 @@ export type MessageKey =
   | "home.greeting.evening"
   | "home.greeting.morning"
   | "home.hidden.title"
+  | "home.idea.code"
+  | "home.idea.parcels"
+  | "home.idea.spent"
   | "home.needs.key.broken"
   | "home.needs.key.brokenDetail"
   | "home.needs.key.detail"
@@ -3458,10 +3483,15 @@ export type MessageKey =
   | "internetp.route.test.appChoice"
   | "internetp.route.test.missing"
   | "internetp.route.test.uid"
+  | "internetp.route.testText"
+  | "internetp.route.testTitle"
   | "internetp.route.udpNote"
   | "internetp.rule.addCondition"
   | "internetp.rule.addTitle"
   | "internetp.rule.and"
+  | "internetp.rule.delete"
+  | "internetp.rule.deleteQuestion"
+  | "internetp.rule.deleteText"
   | "internetp.rule.description"
   | "internetp.rule.editTitle"
   | "internetp.rule.enabled"
@@ -3472,6 +3502,7 @@ export type MessageKey =
   | "internetp.rule.kind"
   | "internetp.rule.note"
   | "internetp.rule.otherRefused"
+  | "internetp.rule.place"
   | "internetp.rule.placeholder.app"
   | "internetp.rule.placeholder.domain"
   | "internetp.rule.placeholder.net"
@@ -3851,6 +3882,7 @@ export type MessageKey =
   | "news.subtitle"
   | "news.title"
   | "newsp.article.label"
+  | "newsp.back"
   | "newsp.empty.description"
   | "newsp.empty.noService"
   | "newsp.empty.title"
@@ -6694,6 +6726,7 @@ export type MessageKey =
   | "skillsp.discard.confirm"
   | "skillsp.discard.label"
   | "skillsp.discard.question"
+  | "skillsp.edit"
   | "skillsp.editing.by"
   | "skillsp.editing.end"
   | "skillsp.editing.repair"
@@ -7328,6 +7361,7 @@ export type MessageKey =
   | "tasks.budget.taskValue"
   | "tasks.budget.today"
   | "tasks.budget.tokens"
+  | "tasks.detail.answer"
   | "tasks.detail.badFile"
   | "tasks.detail.deleteQuestion"
   | "tasks.detail.enabled"
@@ -7335,11 +7369,14 @@ export type MessageKey =
   | "tasks.detail.madeBy"
   | "tasks.detail.missing.description"
   | "tasks.detail.missing.title"
+  | "tasks.detail.more"
+  | "tasks.detail.next"
   | "tasks.detail.noAccess"
   | "tasks.detail.notAllowed"
   | "tasks.detail.queueFull"
   | "tasks.detail.resting"
   | "tasks.detail.runNow"
+  | "tasks.detail.settings"
   | "tasks.detail.skippedEditing"
   | "tasks.edit.agentNote"
   | "tasks.edit.badParams"
@@ -7372,6 +7409,8 @@ export type MessageKey =
   | "tasks.filter.agents"
   | "tasks.filter.label"
   | "tasks.filter.scripts"
+  | "tasks.group.waiting"
+  | "tasks.group.working"
   | "tasks.hook.app.hint"
   | "tasks.hook.app.label"
   | "tasks.hook.from.hint"
@@ -7417,6 +7456,7 @@ export type MessageKey =
   | "tasks.recent.more"
   | "tasks.recent.moreFailed"
   | "tasks.recent.title"
+  | "tasks.run.back"
   | "tasks.run.continued"
   | "tasks.run.function"
   | "tasks.run.log"
@@ -7428,20 +7468,14 @@ export type MessageKey =
   | "tasks.run.runAgain"
   | "tasks.run.startedBy"
   | "tasks.run.steps"
-  | "tasks.run.title"
-  | "tasks.run.tokens.input"
-  | "tasks.run.tokens.output"
-  | "tasks.run.tokens.title"
   | "tasks.run.watch"
-  | "tasks.runs.column.result"
-  | "tasks.runs.column.run"
   | "tasks.runs.column.started"
   | "tasks.runs.column.took"
   | "tasks.runs.item"
   | "tasks.runs.last"
   | "tasks.runs.none"
-  | "tasks.runs.open"
   | "tasks.runs.title"
+  | "tasks.runs.tokens"
   | "tasks.schedule.daily"
   | "tasks.schedule.hand"
   | "tasks.schedule.hours"
@@ -9511,6 +9545,12 @@ export type MessageKey =
   | "wallet.action.started"
   | "wallet.action.unapproved"
   | "wallet.action.unavailable"
+  | "wallet.archive.back"
+  | "wallet.archive.done"
+  | "wallet.archive.title"
+  | "wallet.archive.undo"
+  | "wallet.back.all"
+  | "wallet.back.kind"
   | "wallet.cards.add"
   | "wallet.cards.balance.label"
   | "wallet.cards.balance.trend"
@@ -9553,7 +9593,17 @@ export type MessageKey =
   | "wallet.confirm.money"
   | "wallet.confirm.title"
   | "wallet.deadline"
+  | "wallet.delete.card"
+  | "wallet.delete.item"
+  | "wallet.delete.title"
   | "wallet.detail.empty"
+  | "wallet.edit.day"
+  | "wallet.edit.hint"
+  | "wallet.edit.name"
+  | "wallet.edit.numberHint"
+  | "wallet.edit.time"
+  | "wallet.edit.title"
+  | "wallet.edit.unit"
   | "wallet.empty.description"
   | "wallet.empty.title"
   | "wallet.failing"
@@ -9583,9 +9633,10 @@ export type MessageKey =
   | "wallet.kind.receipt"
   | "wallet.kind.subscription"
   | "wallet.kind.ticket"
+  | "wallet.menu"
+  | "wallet.nav.all"
   | "wallet.nav.cards"
   | "wallet.nav.codes"
-  | "wallet.nav.countLabel"
   | "wallet.nav.gifts"
   | "wallet.nav.label"
   | "wallet.nav.monthly"
@@ -9593,6 +9644,7 @@ export type MessageKey =
   | "wallet.nav.orders"
   | "wallet.nav.passes"
   | "wallet.nav.receipts"
+  | "wallet.nav.rest"
   | "wallet.nav.subs"
   | "wallet.nav.tickets"
   | "wallet.needs.action.cancelTrial"
@@ -9603,8 +9655,6 @@ export type MessageKey =
   | "wallet.needs.days"
   | "wallet.needs.minutes"
   | "wallet.needs.overdue"
-  | "wallet.needs.sorted"
-  | "wallet.needs.title"
   | "wallet.new.add"
   | "wallet.new.app"
   | "wallet.new.balance"
@@ -9682,11 +9732,6 @@ export type MessageKey =
   | "wallet.orders.step.shipped"
   | "wallet.orders.subtitle"
   | "wallet.orders.track"
-  | "wallet.page.findOffers"
-  | "wallet.page.findOffersLater"
-  | "wallet.page.findOffersNoCard"
-  | "wallet.page.status"
-  | "wallet.page.statusShort"
   | "wallet.page.subtitle"
   | "wallet.parcel.eta"
   | "wallet.parcel.open"
@@ -9715,6 +9760,7 @@ export type MessageKey =
   | "wallet.secret.copy"
   | "wallet.secret.reveal"
   | "wallet.secret.unavailable"
+  | "wallet.soon.title"
   | "wallet.source.foundBy"
   | "wallet.source.readBy"
   | "wallet.status.archive"
@@ -9763,6 +9809,7 @@ export type MessageKey =
   | "wallet.tickets.field.table"
   | "wallet.tickets.field.time"
   | "wallet.tickets.fullScreen"
+  | "wallet.till.hint"
   | "weather.credit"
 
 export interface MessageArgs {
@@ -9819,6 +9866,8 @@ export interface MessageArgs {
   "agentdata.import.failed": { name: string | number }
   "agentdata.import.full": { files: string | number; name: string | number; size: string | number }
   "agentdata.import.refused": { name: string | number }
+  "agentdata.resetText": { name: string | number }
+  "agentdata.row.copy": { name: string | number }
   "agentdata.rows": { table: string | number }
   "agentdata.snapshot.done": { name: string | number }
   "agentdata.used": { files: number; size: string | number }
@@ -10086,12 +10135,16 @@ export interface MessageArgs {
   "backups.when.date": { date: string | number; time: string | number }
   "backups.when.today": { time: string | number }
   "backups.when.yesterday": { time: string | number }
+  "calendar.day.label": { count: number; day: string | number }
+  "calendar.day.now": { time: string | number }
+  "calendar.day.today": { day: string | number }
+  "calendar.delete.seriesTitle": { title: string | number }
+  "calendar.delete.title": { title: string | number }
   "calendar.import.done": { added: string | number; calendar: string | number; updated: string | number }
   "calendar.open.asleep": { device: string | number }
   "calendar.open.failed": { device: string | number }
   "calendar.open.noApp": { device: string | number }
   "calendar.phone.use": { account: string | number; name: string | number }
-  "calendar.status": { calendars: number; events: number }
   "callcard.also": { line: string | number }
   "callcard.calling": { line: string | number }
   "callcard.code.answeredOwn": { line: string | number }
@@ -10209,7 +10262,7 @@ export interface MessageArgs {
   "contacts.audit.token": { id: string | number }
   "contacts.audit.visibility": { device: string | number; mode: string | number; pkg: string | number }
   "contacts.count": { count: number }
-  "contacts.deleteQuestion": { name: string | number }
+  "contacts.delete.title": { name: string | number }
   "contacts.dup.merged": { name: string | number }
   "contacts.files.imported": { added: string | number; updated: string | number }
   "contacts.person.callValue": { number: string | number }
@@ -10337,6 +10390,7 @@ export interface MessageArgs {
   "internetp.route.hits": { count: number }
   "internetp.rule.kind": { number: number }
   "internetp.rule.otherRefused": { number: number }
+  "internetp.rule.place": { count: number; place: number }
   "internetp.rule.removeCondition": { number: number }
   "internetp.rule.value": { kind: string | number }
   "internetp.traffic.blockedConnections": { count: number }
@@ -10996,6 +11050,7 @@ export interface MessageArgs {
   "tasks.budget.tokens": { max: string | number; used: string | number }
   "tasks.detail.fromSkill": { slug: string | number }
   "tasks.detail.madeBy": { name: string | number }
+  "tasks.detail.next": { time: string | number }
   "tasks.detail.resting": { time: string | number }
   "tasks.edit.agentNote": { name: string | number }
   "tasks.edit.fileNote": { path: string | number }
@@ -11010,10 +11065,9 @@ export interface MessageArgs {
   "tasks.list.scheduleBy": { name: string | number; schedule: string | number }
   "tasks.page.status": { active: string | number; running: string | number }
   "tasks.profile.item": { id: string | number }
-  "tasks.run.title": { id: string | number }
   "tasks.runs.item": { number: string | number }
   "tasks.runs.last": { count: number }
-  "tasks.runs.open": { id: string | number }
+  "tasks.runs.tokens": { count: string | number }
   "tasks.schedule.daily": { time: string | number }
   "tasks.schedule.hours": { count: number }
   "tasks.schedule.minutes": { count: number }
@@ -11377,6 +11431,8 @@ export interface MessageArgs {
   "views.settings.title": { name: string | number }
   "views.settings.usedBy": { views: string | number }
   "views.table.removeFilter": { filter: string | number }
+  "wallet.archive.done": { name: string | number }
+  "wallet.back.kind": { kind: string | number }
   "wallet.cards.balance.value": { value: string | number }
   "wallet.cards.face.stamps": { have: string | number; total: string | number }
   "wallet.cards.logo": { name: string | number }
@@ -11388,10 +11444,12 @@ export interface MessageArgs {
   "wallet.confirm.money": { ref: string | number }
   "wallet.confirm.title": { action: string | number; item: string | number }
   "wallet.deadline": { date: string | number }
+  "wallet.delete.title": { name: string | number }
+  "wallet.edit.title": { kind: "card" | "giftcard" | "order" | "pass" | "promo" | "receipt" | "subscription" | "ticket" | (string & {}) }
   "wallet.failing": { names: string | number }
   "wallet.gifts.description": { date: string | number; left: string | number; total: string | number }
   "wallet.history.label": { name: string | number }
-  "wallet.nav.countLabel": { count: string | number; section: string | number }
+  "wallet.menu": { name: string | number }
   "wallet.nav.monthly": { amount: string | number }
   "wallet.needs.days": { count: number }
   "wallet.needs.minutes": { count: string | number }
@@ -11401,8 +11459,6 @@ export interface MessageArgs {
   "wallet.orders.locker.daysLeft": { count: number }
   "wallet.orders.locker.title": { number: string | number }
   "wallet.orders.subtitle": { carrier: string | number; number: string | number; store: string | number }
-  "wallet.page.status": { amount: string | number; items: number; needs: number }
-  "wallet.page.statusShort": { items: number; needs: number }
   "wallet.parcel.eta": { date: string | number }
   "wallet.passes.used": { name: string | number }
   "wallet.receipts.return.daysLeft": { count: number }

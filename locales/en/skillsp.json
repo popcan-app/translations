@@ -30,6 +30,7 @@
   "discard.confirm": "Discard",
   "discard.label": "Discard changes to this file",
   "discard.question": "Discard unsaved changes?",
+  "edit": "Edit the code",
   "editing.by": "{name} is editing this skill. Its scheduled tasks are skipped until it finishes or stays idle for 15 minutes.",
   "editing.end": "Done editing",
   "editing.repair": "{name} is working on this skill in the background. Its scheduled tasks are skipped until it finishes.",

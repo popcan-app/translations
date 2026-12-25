@@ -1,5 +1,6 @@
 {
   "asleepNote": "Start the phone to read app databases.",
+  "back": "Back to App databases",
   "download": "Download",
   "empty.description": "SQLite databases of installed apps show up here while the phone is running.",
   "empty.title": "No app databases",

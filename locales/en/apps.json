@@ -415,6 +415,7 @@
   "phone.screen.web": "Open a web page",
   "phone.screens.gone": "That screen is closed. This one is yours.",
   "phone.screens.large": "Large view, apps and web",
+  "phone.screens.other": "Another screen needs you",
   "phone.screens.own": "Your screen",
   "phone.screens.title": "Screens",
   "phone.services.accepted": "You accepted version {version} on {date}.",

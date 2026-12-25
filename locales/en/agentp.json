@@ -285,6 +285,7 @@
   "screen.hint": "Live view, read only. Open it to use the app yourself.",
   "screen.open": "Open {name}",
   "screen.title": "Screen",
+  "screen.watch": "Watch on the phone",
   "setting.agent.consent": "Chats and AI tasks may use outside models",
   "setting.agent.dailyTokenBudget": "Daily budget",
   "setting.agent.enabled": "Built-in agent",
