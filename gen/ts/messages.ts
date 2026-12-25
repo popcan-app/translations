@@ -410,6 +410,18 @@ export type MessageKey =
   | "agentdata.view.label"
   | "agentdata.view.schema"
   | "agentdata.view.sql"
+  | "agentp.add.app.hint"
+  | "agentp.add.app.label"
+  | "agentp.add.appBy"
+  | "agentp.add.appHint"
+  | "agentp.add.appNone"
+  | "agentp.add.appTitle"
+  | "agentp.add.button"
+  | "agentp.add.model.hint"
+  | "agentp.add.model.label"
+  | "agentp.add.title"
+  | "agentp.add.tools.hint"
+  | "agentp.add.tools.label"
   | "agentp.builtIn"
   | "agentp.chat.clientOnly"
   | "agentp.chat.empty"
@@ -422,6 +434,9 @@ export type MessageKey =
   | "agentp.chat.tokensValue"
   | "agentp.chat.toolCalls"
   | "agentp.chat.waiting"
+  | "agentp.conn.about"
+  | "agentp.conn.aboutAt"
+  | "agentp.conn.aboutLocal"
   | "agentp.conn.add"
   | "agentp.conn.addNote"
   | "agentp.conn.addVia"
@@ -434,19 +449,42 @@ export type MessageKey =
   | "agentp.conn.baseUrlHint"
   | "agentp.conn.compatibleHint"
   | "agentp.conn.connect"
+  | "agentp.conn.default.hint"
+  | "agentp.conn.default.label"
+  | "agentp.conn.default.set"
   | "agentp.conn.disconnectQuestion"
+  | "agentp.conn.gone"
   | "agentp.conn.key"
   | "agentp.conn.keyHint"
   | "agentp.conn.keyOptional"
+  | "agentp.conn.kind.app"
+  | "agentp.conn.kind.default"
+  | "agentp.conn.kind.local"
+  | "agentp.conn.kind.model"
+  | "agentp.conn.kind.tools"
   | "agentp.conn.local"
   | "agentp.conn.model"
   | "agentp.conn.modelHint"
   | "agentp.conn.name"
   | "agentp.conn.new"
   | "agentp.conn.newDescription"
+  | "agentp.conn.none"
   | "agentp.conn.provider"
+  | "agentp.conn.removeHint"
+  | "agentp.conn.removeTitle"
+  | "agentp.conn.state.error"
+  | "agentp.conn.state.installing"
+  | "agentp.conn.state.limit"
+  | "agentp.conn.state.ready"
+  | "agentp.conn.state.signIn"
+  | "agentp.conn.test.busy"
+  | "agentp.conn.test.label"
+  | "agentp.conn.test.never"
   | "agentp.conn.testFailed"
   | "agentp.conn.testOk"
+  | "agentp.conn.use"
+  | "agentp.conn.used"
+  | "agentp.conn.usedOf"
   | "agentp.conn.viaProvider"
   | "agentp.conn.viaServer"
   | "agentp.connections.intro"
@@ -455,6 +493,8 @@ export type MessageKey =
   | "agentp.ext.about.claude"
   | "agentp.ext.about.codex"
   | "agentp.ext.about.copilot"
+  | "agentp.ext.about.page"
+  | "agentp.ext.aboutTitle"
   | "agentp.ext.add"
   | "agentp.ext.addDescription"
   | "agentp.ext.addTitle"
@@ -463,10 +503,12 @@ export type MessageKey =
   | "agentp.ext.command"
   | "agentp.ext.experimental"
   | "agentp.ext.failed"
+  | "agentp.ext.failedTitle"
   | "agentp.ext.installing"
   | "agentp.ext.keepSignIn"
   | "agentp.ext.keepSignInHint"
   | "agentp.ext.limited"
+  | "agentp.ext.limitedTitle"
   | "agentp.ext.model"
   | "agentp.ext.modelHint"
   | "agentp.ext.modelSave"
@@ -474,6 +516,9 @@ export type MessageKey =
   | "agentp.ext.ownerOnly"
   | "agentp.ext.planNote"
   | "agentp.ext.reach"
+  | "agentp.ext.reachAny"
+  | "agentp.ext.reachLabel"
+  | "agentp.ext.reachNote"
   | "agentp.ext.reinstall"
   | "agentp.ext.remove"
   | "agentp.ext.removeDescription"
@@ -492,6 +537,7 @@ export type MessageKey =
   | "agentp.ext.signIn.terminalHint"
   | "agentp.ext.terms"
   | "agentp.ext.version"
+  | "agentp.ext.versionHint"
   | "agentp.ext.via"
   | "agentp.file.download"
   | "agentp.file.failed"
@@ -502,6 +548,9 @@ export type MessageKey =
   | "agentp.group.may"
   | "agentp.group.model"
   | "agentp.group.packages"
+  | "agentp.leaves.hint"
+  | "agentp.leaves.off"
+  | "agentp.leaves.title"
   | "agentp.mcp.create"
   | "agentp.mcp.endpoint"
   | "agentp.mcp.endpointHint"
@@ -511,12 +560,14 @@ export type MessageKey =
   | "agentp.mcp.scopesHintLite"
   | "agentp.mcp.tokenName"
   | "agentp.mcp.tokenOnce"
+  | "agentp.mcpServers.about"
   | "agentp.mcpServers.add"
   | "agentp.mcpServers.auth.bearer"
   | "agentp.mcpServers.auth.none"
   | "agentp.mcpServers.auth.oauth"
   | "agentp.mcpServers.check"
   | "agentp.mcpServers.checked"
+  | "agentp.mcpServers.connection"
   | "agentp.mcpServers.delete"
   | "agentp.mcpServers.empty"
   | "agentp.mcpServers.enabled"
@@ -532,19 +583,24 @@ export type MessageKey =
   | "agentp.mcpServers.failure.tooLarge"
   | "agentp.mcpServers.failure.url"
   | "agentp.mcpServers.intro"
+  | "agentp.mcpServers.list"
   | "agentp.mcpServers.name"
+  | "agentp.mcpServers.nameBad"
   | "agentp.mcpServers.nameHint"
   | "agentp.mcpServers.neverChecked"
   | "agentp.mcpServers.noTools"
+  | "agentp.mcpServers.noneAllowed"
   | "agentp.mcpServers.oauth.addHint"
   | "agentp.mcpServers.oauth.again"
   | "agentp.mcpServers.oauth.back"
+  | "agentp.mcpServers.oauth.client.id"
   | "agentp.mcpServers.oauth.client.intro"
   | "agentp.mcpServers.oauth.client.none"
   | "agentp.mcpServers.oauth.client.save"
   | "agentp.mcpServers.oauth.client.secret"
   | "agentp.mcpServers.oauth.client.secretHint"
   | "agentp.mcpServers.oauth.client.set"
+  | "agentp.mcpServers.oauth.client.setLabel"
   | "agentp.mcpServers.oauth.client.title"
   | "agentp.mcpServers.oauth.client.withSecret"
   | "agentp.mcpServers.oauth.confirm.action"
@@ -567,32 +623,48 @@ export type MessageKey =
   | "agentp.mcpServers.oauth.problem.register"
   | "agentp.mcpServers.oauth.problem.state"
   | "agentp.mcpServers.oauth.refusedAddress"
+  | "agentp.mcpServers.oauth.signedIn"
   | "agentp.mcpServers.oauth.start"
   | "agentp.mcpServers.oauth.state.again"
   | "agentp.mcpServers.oauth.state.new"
   | "agentp.mcpServers.oauth.state.ok"
   | "agentp.mcpServers.oauth.state.scope"
+  | "agentp.mcpServers.oauth.title"
   | "agentp.mcpServers.private"
   | "agentp.mcpServers.privateHint"
   | "agentp.mcpServers.reach.both"
   | "agentp.mcpServers.reach.chat"
   | "agentp.mcpServers.reach.runtime"
+  | "agentp.mcpServers.removeHint"
   | "agentp.mcpServers.signIn"
   | "agentp.mcpServers.title"
   | "agentp.mcpServers.token"
   | "agentp.mcpServers.tokenHint"
+  | "agentp.mcpServers.tool.about"
   | "agentp.mcpServers.tool.allow"
+  | "agentp.mcpServers.tool.allowOf"
   | "agentp.mcpServers.tool.ask"
   | "agentp.mcpServers.tool.enabled"
+  | "agentp.mcpServers.tool.keepOff"
+  | "agentp.mcpServers.tool.keepOffOf"
+  | "agentp.mcpServers.tool.more"
   | "agentp.mcpServers.tool.mutates"
+  | "agentp.mcpServers.tool.mutatesHint"
   | "agentp.mcpServers.tool.overLimit"
   | "agentp.mcpServers.tool.schema"
   | "agentp.mcpServers.tool.state.changed"
   | "agentp.mcpServers.tool.state.new"
   | "agentp.mcpServers.tool.stateHint"
+  | "agentp.mcpServers.tool.use.ask"
+  | "agentp.mcpServers.tool.use.free"
+  | "agentp.mcpServers.tool.use.off"
   | "agentp.mcpServers.tools"
+  | "agentp.mcpServers.toolsHint"
+  | "agentp.mcpServers.toolsTitle"
   | "agentp.mcpServers.url"
   | "agentp.mcpServers.urlHint"
+  | "agentp.mcpServers.waiting"
+  | "agentp.mcpServers.waits.title"
   | "agentp.mcpServers.who"
   | "agentp.mcpServers.whoHint"
   | "agentp.part.back"
@@ -635,6 +707,7 @@ export type MessageKey =
   | "agentp.role.problem.external"
   | "agentp.role.problem.key"
   | "agentp.role.problem.unset"
+  | "agentp.role.sameAs"
   | "agentp.role.sameAsAgent"
   | "agentp.role.staysAt"
   | "agentp.role.stt.label"
@@ -7556,23 +7629,35 @@ export interface MessageArgs {
   "agentdata.rows": { table: string | number }
   "agentdata.snapshot.done": { name: string | number }
   "agentdata.used": { files: number; size: string | number }
+  "agentp.add.appBy": { vendor: string | number }
   "agentp.chat.clientOnly": { name: string | number }
   "agentp.chat.tokensValue": { input: string | number; output: string | number }
+  "agentp.conn.about": { provider: string | number }
+  "agentp.conn.aboutAt": { address: string | number; provider: string | number }
+  "agentp.conn.aboutLocal": { address: string | number }
   "agentp.conn.disconnectQuestion": { name: string | number }
+  "agentp.conn.kind.app": { vendor: string | number }
+  "agentp.conn.kind.default": { kind: string | number }
+  "agentp.conn.kind.local": { kind: string | number }
+  "agentp.conn.kind.model": { model: string | number }
+  "agentp.conn.kind.tools": { count: number }
+  "agentp.conn.removeTitle": { name: string | number }
   "agentp.conn.testFailed": { error: string | number; time: string | number }
   "agentp.conn.testOk": { time: string | number }
+  "agentp.conn.used": { used: number }
+  "agentp.conn.usedOf": { budget: number; used: number }
   "agentp.conn.viaProvider": { provider: string | number }
   "agentp.conn.viaServer": { url: string | number }
+  "agentp.ext.about.page": { vendor: string | number }
   "agentp.ext.addDescription": { name: string | number; vendor: string | number; version: string | number }
   "agentp.ext.addTitle": { name: string | number }
   "agentp.ext.cardNote": { name: string | number; vendor: string | number }
-  "agentp.ext.failed": { name: string | number }
-  "agentp.ext.installing": { name: string | number }
-  "agentp.ext.limited": { time: string | number }
+  "agentp.ext.installing": { name: string | number; vendor: string | number }
+  "agentp.ext.limited": { time: string | number; vendor: string | number }
   "agentp.ext.modelTitle": { name: string | number }
   "agentp.ext.planNote": { vendor: string | number }
   "agentp.ext.reach": { hosts: string | number }
-  "agentp.ext.removeDescription": { name: string | number }
+  "agentp.ext.reachNote": { hosts: string | number }
   "agentp.ext.removeTitle": { name: string | number }
   "agentp.ext.signIn.codeHint": { vendor: string | number }
   "agentp.ext.signIn.deviceHint": { vendor: string | number }
@@ -7599,11 +7684,15 @@ export interface MessageArgs {
   "agentp.mcpServers.oauth.state.new": { address: string | number }
   "agentp.mcpServers.oauth.state.ok": { provider: string | number }
   "agentp.mcpServers.oauth.state.scope": { provider: string | number }
+  "agentp.mcpServers.tool.allowOf": { name: string | number }
+  "agentp.mcpServers.tool.keepOffOf": { name: string | number }
+  "agentp.mcpServers.tool.more": { name: string | number }
   "agentp.mcpServers.tools": { count: number }
   "agentp.problem.external": { name: string | number }
   "agentp.role.changeTitle": { role: string | number }
   "agentp.role.goesTo": { address: string | number }
   "agentp.role.modelHint": { model: string | number }
+  "agentp.role.sameAs": { model: string | number }
   "agentp.role.staysAt": { address: string | number }
   "agentp.role.using": { connection: string | number; model: string | number }
   "agentp.screen.open": { name: string | number }
