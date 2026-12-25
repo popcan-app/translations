@@ -69,7 +69,7 @@
   "hook.kind.mail": "Mail",
   "hook.kind.notification": "Notification",
   "hook.kind.sms": "SMS",
-  "hook.mailNote": "Tasks see only the mail that skills and agents may read. If that is set to codes and receipts in the mail settings, no other mail starts this task.",
+  "hook.mailNote": "Tasks see only the mail that skills and agents may read. If that is set to codes and links, no other mail starts this task.",
   "hook.narrow": "Say who it is from or which words it has.",
   "hook.note": "The task gets the text of what matches, without sign-in codes.",
   "hook.text.appUpdated": "Update of {app}",

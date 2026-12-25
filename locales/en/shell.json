@@ -7,7 +7,6 @@
   "count.calendar": "{count, number} left today",
   "count.contacts": "{count, plural, one {# missed call} other {# missed calls}}",
   "count.inbox": "{count, plural, one {# needs you} other {# need you}}",
-  "count.mail": "{count, number} unread",
   "count.news": "{count, number} new",
   "count.sip": "{count, number} unread",
   "count.skills": "{count, plural, one {# skill} other {# skills}}",

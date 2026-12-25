@@ -25,7 +25,7 @@
   "preset.label": "Fill in the answers",
   "read.all": "Everything",
   "read.codes": "Codes and links",
-  "read.description": "Codes and links shows agents only messages with a code, a receipt or a sign-in link. Contacts need Everything.",
+  "read.description": "Codes and links shows agents only messages with a code. Contacts need Everything.",
   "read.label": "Read my mail, SMS and contacts",
   "read.nothing": "Nothing",
   "send.always": "Always asks",
