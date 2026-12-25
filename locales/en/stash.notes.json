@@ -1,6 +1,5 @@
 {
   "bound.title": "Heading for the sites, apps and devices an entry is limited to",
-  "card.pay.limit": "Maximum amount an agent may spend in one purchase",
   "deleted.when": "{time} and {gone} are short dates with a time",
   "detail.edited": "Followed by the name of whoever edited the entry; {time} is a short date",
   "filter.otp": "One-time passcode (two-factor codes)",
