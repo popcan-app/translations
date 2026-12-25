@@ -77,6 +77,7 @@
   "shared.warning.accept": "I understand",
   "shared.warning.again": "Visitors of “{title}” get the changed version.",
   "shared.warning.both": "The page and its server part both use {count, plural, one {this value} other {these values}}, so visitors can read {count, plural, one {it} other {them}}:",
+  "shared.warning.changes": "Change data with {name}",
   "shared.warning.code": "Every visitor can read this code, with every text and value in it.",
   "shared.warning.functions": "Every visitor can call {count, plural, one {this server function} other {these server functions}}:",
   "shared.warning.may": "With {count, plural, one {it} other {them}}, strangers can make this server:",
