@@ -64,7 +64,6 @@
   "accounts.empty.title": "No mailboxes yet",
   "agents.mailboxes.all": "Every mailbox",
   "agents.mailboxes.description": "Agents see mail only from the mailboxes ticked here. With none ticked they see every mailbox.",
-  "agents.read.description": "Applies to MCP clients, scripts and the built-in agent",
   "alias.made": "Made {address}",
   "alias.new.create": "Make alias",
   "alias.new.note": "Note",

@@ -34,8 +34,6 @@
   "account.remove.action": "Disconnect",
   "account.remove.confirm": "Disconnect {name}? Its lines and messages are deleted from this server.",
   "accounts.title": "Connected services",
-  "agents.readSms.description": "For API tokens and MCP clients; your own session sees everything",
-  "agents.sendSms.description": "Within the limits, skills and agents send without asking you, and above them a message waits in the Inbox. Replies to rules only answers people who wrote first, within the same limits.",
   "agents.signUp.none": "No line",
   "blocked.unblock": "Unblock number",
   "calls.empty.description": "Calls from services that list them show up here within a few minutes.",
