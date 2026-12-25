@@ -5131,6 +5131,7 @@ export type MessageKey =
   | "ui.accountCard.menu"
   | "ui.accountCard.reconnect"
   | "ui.accountCard.remove"
+  | "ui.accountMenu.accountLabel"
   | "ui.achievementCan.earned"
   | "ui.achievementCan.locked"
   | "ui.achievementCan.points"
@@ -5308,6 +5309,11 @@ export type MessageKey =
   | "ui.appListItem.runningLabel"
   | "ui.appListItem.unread"
   | "ui.appListItem.update"
+  | "ui.appShell.inspectorLabel"
+  | "ui.appShell.menuLabel"
+  | "ui.appShell.resizeLabel"
+  | "ui.appShell.sidebarLabel"
+  | "ui.appShell.skipLabel"
   | "ui.appSkillCard.description"
   | "ui.appSkillCard.empty"
   | "ui.appSkillCard.emptyDescription"
@@ -5609,6 +5615,9 @@ export type MessageKey =
   | "ui.confirmItsYou.passwordLabel"
   | "ui.confirmItsYou.usePasskeyLabel"
   | "ui.confirmItsYou.usePasswordLabel"
+  | "ui.connectionBanner.lostLabel"
+  | "ui.connectionBanner.retryLabel"
+  | "ui.connectionBanner.staleLabel"
   | "ui.contactCard.addToDevice"
   | "ui.contactCard.call"
   | "ui.contactCard.copy"
@@ -5912,6 +5921,7 @@ export type MessageKey =
   | "ui.hostList.input"
   | "ui.hostList.placeholder"
   | "ui.hostList.remove"
+  | "ui.inboxButton.inboxLabel"
   | "ui.inlineConfirm.cancelLabel"
   | "ui.integrationSwitches.moreLabel"
   | "ui.jsonViewer.omittedLabel"
@@ -6065,6 +6075,9 @@ export type MessageKey =
   | "ui.messageView.openAttachmentLabel"
   | "ui.messageView.toLabel"
   | "ui.messageView.truncatedLabel"
+  | "ui.modeSwitch.developLabel"
+  | "ui.modeSwitch.everydayLabel"
+  | "ui.modeSwitch.modeLabel"
   | "ui.monthGrid.moreLabel"
   | "ui.networkModeCard.direct.description"
   | "ui.networkModeCard.direct.label"
@@ -6195,6 +6208,9 @@ export type MessageKey =
   | "ui.ownerPromptCard.expiresLabel"
   | "ui.ownerPromptCard.inputLabel"
   | "ui.ownerPromptCard.submitLabel"
+  | "ui.pageHeader.backLabel"
+  | "ui.pageHeader.moreLabel"
+  | "ui.pageHeader.tabsLabel"
   | "ui.parcelCard.stepsLabel"
   | "ui.passView.liveLabel"
   | "ui.passView.usedLabel"
@@ -6500,6 +6516,9 @@ export type MessageKey =
   | "ui.secretValue.hiddenLabel"
   | "ui.secretValue.hideLabel"
   | "ui.secretValue.revealLabel"
+  | "ui.sectionGroup.moreLabel"
+  | "ui.sectionGroup.pinHint"
+  | "ui.sectionGroup.pinLabel"
   | "ui.serverCard.cleanupTitle"
   | "ui.serverCard.cpuChartLabel"
   | "ui.serverCard.cpuUnit"
@@ -6518,6 +6537,11 @@ export type MessageKey =
   | "ui.settingsLayout.navLabel"
   | "ui.setupSteps.label"
   | "ui.sheetContent.closeLabel"
+  | "ui.shellBar.homeLabel"
+  | "ui.shellBar.searchLabel"
+  | "ui.sidebarTop.closeLabel"
+  | "ui.sidebarTop.homeLabel"
+  | "ui.sidebarTop.searchLabel"
   | "ui.signInForm.passkeyLabel"
   | "ui.signInForm.passwordLabel"
   | "ui.signInForm.submitLabel"
@@ -6686,8 +6710,17 @@ export type MessageKey =
   | "ui.supportBanner.toggleLabel"
   | "ui.tableChips.lessText"
   | "ui.tableChips.moreText"
+  | "ui.taskGroup.emptyLabel"
+  | "ui.taskGroup.groupLabel"
+  | "ui.taskGroup.newLabel"
+  | "ui.taskGroup.viewAllLabel"
+  | "ui.taskGroup.viewAllName"
   | "ui.taskKindTag.kindLabels.agent"
   | "ui.taskKindTag.kindLabels.script"
+  | "ui.taskLink.doneLabel"
+  | "ui.taskLink.failedLabel"
+  | "ui.taskLink.liveLabel"
+  | "ui.taskLink.waitingLabel"
   | "ui.taskRow.offLabel"
   | "ui.taskStatusPill.statusLabels.cancelled"
   | "ui.taskStatusPill.statusLabels.done"
@@ -8103,6 +8136,7 @@ export interface MessageArgs {
   "ui.apkDrop.remove": { name: string | number }
   "ui.apkDrop.retry": { name: string | number }
   "ui.appListItem.unread": { count: string | number }
+  "ui.appShell.resizeLabel": { pane: string | number }
   "ui.appSkillCard.description": { app: string | number }
   "ui.appSkillCard.run": { skill: string | number }
   "ui.appTile.percent": { percent: string | number }
@@ -8209,6 +8243,7 @@ export interface MessageArgs {
   "ui.headersViewer.moreLabel": { count: number }
   "ui.hostList.count": { count: string | number; max: string | number }
   "ui.hostList.remove": { host: string | number }
+  "ui.inboxButton.inboxLabel": { count: number }
   "ui.integrationSwitches.moreLabel": { count: number }
   "ui.jsonViewer.omittedLabel": { count: number }
   "ui.jsonViewer.showMoreLabel": { count: string | number }
@@ -8306,6 +8341,7 @@ export interface MessageArgs {
   "ui.schemaCards.moreTables": { hidden: string | number }
   "ui.schemaCards.rows": { count: string | number }
   "ui.screenshotStrip.shot": { number: string | number; total: string | number }
+  "ui.sectionGroup.pinLabel": { section: string | number }
   "ui.serverCard.cleanupTitle": { name: string | number }
   "ui.serverCard.cpuChartLabel": { name: string | number }
   "ui.serverCard.diskMeterLabel": { name: string | number }
