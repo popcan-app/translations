@@ -33,6 +33,7 @@
   "needs.key.title": "Save your backup key",
   "needs.space.action": "Free up space",
   "needs.space.detail": "{size, number} GB free on the server",
+  "phone.notYet": "Your phone is not on yet. Agents can use it once it runs.",
   "phone.off": "The phone is off",
   "phone.offText": "Notifications, codes from apps and calls inside apps do not arrive.",
   "picture.address": "Address",

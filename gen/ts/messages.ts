@@ -3067,6 +3067,7 @@ export type MessageKey =
   | "home.needs.key.title"
   | "home.needs.space.action"
   | "home.needs.space.detail"
+  | "home.phone.notYet"
   | "home.phone.off"
   | "home.phone.offText"
   | "home.picture.address"
@@ -3294,11 +3295,8 @@ export type MessageKey =
   | "internet.dns.blocking.ads.label"
   | "internet.dns.blocking.adult.description"
   | "internet.dns.blocking.adult.label"
-  | "internet.dns.blocking.allow.count"
   | "internet.dns.blocking.allow.description"
   | "internet.dns.blocking.allow.label"
-  | "internet.dns.blocking.lists.description"
-  | "internet.dns.blocking.lists.label"
   | "internet.dns.blocking.lists.summary"
   | "internet.dns.blocking.malware.label"
   | "internet.dns.blocking.title"
@@ -3307,19 +3305,13 @@ export type MessageKey =
   | "internet.dns.custom.hint"
   | "internet.dns.custom.primary"
   | "internet.dns.custom.secondary"
-  | "internet.dns.custom.serverLabel"
   | "internet.dns.custom.title"
   | "internet.dns.encryption.fallback.description"
   | "internet.dns.encryption.fallback.label"
-  | "internet.dns.encryption.protocol.ariaLabel"
-  | "internet.dns.encryption.protocol.description"
   | "internet.dns.encryption.protocol.https"
-  | "internet.dns.encryption.protocol.label"
   | "internet.dns.encryption.protocol.plain"
   | "internet.dns.encryption.protocol.tls"
   | "internet.dns.encryption.title"
-  | "internet.dns.recent.fullLog"
-  | "internet.dns.recent.title"
   | "internet.dns.resolver.custom.address"
   | "internet.dns.resolver.custom.name"
   | "internet.dns.resolver.default.address"
@@ -3412,6 +3404,10 @@ export type MessageKey =
   | "internetp.dns.list.failedOld"
   | "internetp.dns.list.pending"
   | "internetp.dns.list.updatedOn"
+  | "internetp.dns.log.about"
+  | "internetp.dns.log.allow"
+  | "internetp.dns.log.allowed"
+  | "internetp.dns.log.blocked"
   | "internetp.dns.log.blockedOnly"
   | "internetp.dns.log.description"
   | "internetp.dns.log.empty"
@@ -3420,7 +3416,13 @@ export type MessageKey =
   | "internetp.dns.otherDomains"
   | "internetp.dns.protocol.custom"
   | "internetp.dns.protocol.default"
-  | "internetp.dns.recent.empty"
+  | "internetp.dns.service.about"
+  | "internetp.dns.service.doh"
+  | "internetp.dns.service.dot"
+  | "internetp.dns.service.plain"
+  | "internetp.dns.today.blocked"
+  | "internetp.dns.today.meter"
+  | "internetp.dns.today.more"
   | "internetp.error.config"
   | "internetp.error.dns"
   | "internetp.error.duplicateKey"
@@ -4596,12 +4598,14 @@ export type MessageKey =
   | "requests.letter.line"
   | "requests.letter.to"
   | "requests.more.time"
+  | "requests.note.failedReply"
   | "requests.note.gone"
   | "requests.note.off"
   | "requests.note.reply"
   | "requests.note.sent"
   | "requests.note.sharedPage"
   | "requests.note.starting"
+  | "requests.note.startingReply"
   | "requests.note.turnOn"
   | "requests.pay.any"
   | "requests.pay.anyNote"
@@ -5551,6 +5555,7 @@ export type MessageKey =
   | "settings.advanced.newApps"
   | "settings.advanced.underAgents"
   | "settings.advanced.version"
+  | "settings.agents.connected"
   | "settings.appearance.blur"
   | "settings.appearance.controlCorners"
   | "settings.appearance.damping"
@@ -6086,6 +6091,8 @@ export type MessageKey =
   | "settings.system.full.title"
   | "settings.system.health"
   | "settings.system.loading"
+  | "settings.system.memory.text"
+  | "settings.system.memory.title"
   | "settings.system.night.text"
   | "settings.system.night.title"
   | "settings.system.nightFailed"
@@ -7329,9 +7336,12 @@ export type MessageKey =
   | "tasks.budget.taskValue"
   | "tasks.budget.today"
   | "tasks.budget.tokens"
+  | "tasks.delete.agent"
+  | "tasks.delete.running"
+  | "tasks.delete.script"
+  | "tasks.delete.title"
   | "tasks.detail.answer"
   | "tasks.detail.badFile"
-  | "tasks.detail.deleteQuestion"
   | "tasks.detail.enabled"
   | "tasks.detail.fromSkill"
   | "tasks.detail.madeBy"
@@ -7461,6 +7471,19 @@ export type MessageKey =
   | "tasks.send.openRequest"
   | "tasks.send.title"
   | "tasks.send.waiting"
+  | "tasks.values.about"
+  | "tasks.values.add"
+  | "tasks.values.hint"
+  | "tasks.values.name"
+  | "tasks.values.nameOf"
+  | "tasks.values.none"
+  | "tasks.values.remove"
+  | "tasks.values.title"
+  | "tasks.values.tooLong"
+  | "tasks.values.twice"
+  | "tasks.values.unnamed"
+  | "tasks.values.value"
+  | "tasks.values.valueOf"
   | "tasks.when.every"
   | "tasks.when.hand"
   | "tasks.when.handNote"
@@ -10327,10 +10350,8 @@ export interface MessageArgs {
   "inbox.reply.offNote": { device: string | number }
   "inbox.reply.placeholder": { app: string | number }
   "inbox.thread.label": { app: string | number }
-  "internet.dns.blocking.allow.count": { count: number }
   "internet.dns.blocking.lists.summary": { domains: number; lists: number }
   "internet.dns.blocking.updated": { time: string | number }
-  "internet.dns.custom.serverLabel": { label: string | number }
   "internet.page.status": { connected: number; resolver: string | number; rules: number }
   "internet.routing.share.item": { label: string | number; percent: number }
   "internet.routing.test.matchedRule": { number: string | number }
@@ -10347,6 +10368,8 @@ export interface MessageArgs {
   "internetp.dns.custom.more": { number: number }
   "internetp.dns.list.failedOld": { date: string | number }
   "internetp.dns.list.updatedOn": { date: string | number }
+  "internetp.dns.log.allow": { domain: string | number }
+  "internetp.dns.today.blocked": { total: number }
   "internetp.lan.description.auto": { subnets: string | number }
   "internetp.lan.subnets.invalid": { value: string | number }
   "internetp.route.hits": { count: number }
@@ -10735,6 +10758,7 @@ export interface MessageArgs {
   "settings.address.programs.whileUsed": { date: string | number }
   "settings.advanced.build": { arch: string | number; go: string | number; os: string | number; schema: string | number }
   "settings.advanced.version": { version: string | number }
+  "settings.agents.connected": { count: number }
   "settings.appearance.sidebarWidth.value": { width: string | number }
   "settings.appearance.unit.degrees": { value: string | number }
   "settings.appearance.unit.percent": { value: string | number }
@@ -11008,6 +11032,7 @@ export interface MessageArgs {
   "support.goal.title": { month: string | number }
   "tasks.budget.taskValue": { cost: string | number; tokens: string | number }
   "tasks.budget.tokens": { max: string | number; used: string | number }
+  "tasks.delete.title": { name: string | number }
   "tasks.detail.fromSkill": { slug: string | number }
   "tasks.detail.madeBy": { name: string | number }
   "tasks.detail.next": { time: string | number }
@@ -11036,6 +11061,11 @@ export interface MessageArgs {
   "tasks.schedule.windowDays": { days: string | number; every: string | number; from: string | number; to: string | number }
   "tasks.scheduled.all": { count: string | number }
   "tasks.send.waiting": { count: number }
+  "tasks.values.about": { skill: string | number }
+  "tasks.values.nameOf": { number: string | number }
+  "tasks.values.remove": { number: string | number }
+  "tasks.values.twice": { name: string | number }
+  "tasks.values.valueOf": { number: string | number }
   "ui.a11yModeBadge.paused": { app: "none" | (string & {}) }
   "ui.accessMatrix.cellLabel": { capability: string | number; description: "none" | (string & {}); row: string | number }
   "ui.accessMatrix.moreRows": { count: string | number }
