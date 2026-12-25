@@ -1,14 +1,10 @@
 {
-  "bound.title": "Heading for the sites, apps and devices an entry is limited to",
-  "deleted.when": "{time} and {gone} are short dates with a time",
-  "detail.edited": "Followed by the name of whoever edited the entry; {time} is a short date",
-  "filter.otp": "One-time passcode (two-factor codes)",
-  "new.atYourRisk": "Tag on entry types that keep sensitive personal data",
-  "persona.add": "Button that adds a row to a persona list; {list} is emails, phones, addresses or other custom fields",
-  "persona.extra": "Heading for the persona's additional custom fields",
-  "persona.group.recipient": "Group heading for delivery contact details",
-  "persona.sensitive": "Marks a persona field whose value is hidden until revealed",
-  "pickup.preferred": "Tag on the pickup point the user prefers",
-  "pickup.title": "Parcel lockers and pickup points near the persona's address",
-  "value.value": "Row label for a generic stored value"
+  "access.sinceAsk": "{name} is a login that was joined into this one",
+  "deleted.when": "{when} is a short date, or today or yesterday with a time",
+  "done.used": "{what} is one of the stash.used words, such as Password",
+  "join.different": "{label} is the name of a row where the two logins differ",
+  "names.and": "Joins a list of names; {first} may hold several, parted by commas",
+  "passkey.usedLast": "{saved} is stash.passkey.saved",
+  "safety.badge": "Button in the page header that opens the explanation",
+  "used.last": "Stands under the name of an item; {when} is a short date, or today or yesterday with a time"
 }
