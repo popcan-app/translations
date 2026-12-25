@@ -850,7 +850,7 @@
   "voice.problem.external": "This role is on an agent app, which can't take audio.",
   "voice.problem.key": "The connection needs its key again.",
   "voice.problem.unset": "No model has this role.",
-  "voice.roles": "Voice uses the speech-to-text and text-to-speech roles of your models. Install local voice to run them on this server, or give the roles to a model in Settings, Agents, Models by role.",
+  "voice.roles": "Voice uses the speech-to-text and text-to-speech roles of your models. Install local voice to run them on this server, or give the roles to a model under Agents, models and tools in Settings.",
   "voice.server.title": "Speech server",
   "voice.side.uses": "{model} on {connection}",
   "voice.speak": "Speaking",
