@@ -63,6 +63,7 @@
   "sound.failed": "The sound stream stopped.",
   "sound.unsupported": "This phone can't play its sound here yet.",
   "stage.createDisplay": "Open another screen",
+  "stage.reduced": "Slow connection: the picture is less sharp for now.",
   "stage.takeOver": "Take over",
   "stage.unsupported": "This phone can't show its main screen here yet.",
   "status.connecting": "Connecting",
