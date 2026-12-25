@@ -82,6 +82,7 @@
   "shared.warning.functions": "Every visitor can call {count, plural, one {this server function} other {these server functions}}:",
   "shared.warning.may": "With {count, plural, one {it} other {them}}, strangers can make this server:",
   "shared.warning.risk": "Popcan cannot check whether the page gives away more than you want. You take this risk.",
+  "shared.warning.sends": "Send messages with {name}, without changing data",
   "shared.warning.server": "Visitors may see this server's internet address and find out that this page and your panel are on the same server.",
   "shared.warning.title": "This page will be open to strangers",
   "shared.warning.version": "Later changes stay private until you publish them.",
