@@ -62,7 +62,6 @@
   "data.owner.skill": "Skill",
   "data.sql.note": "Runs on the live database. Writes need your approval.",
   "data.status": "{count, plural, one {# owner} other {# owners}} · {databases, plural, one {# database} other {# databases}}",
-  "data.subtitle": "Databases that tasks, skills and agents keep",
   "inspector.chat.agent": "Agent",
   "inspector.chat.cost": "Cost",
   "inspector.chat.label": "This chat",

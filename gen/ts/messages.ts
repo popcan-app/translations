@@ -396,7 +396,6 @@ export type MessageKey =
   | "agent.data.owner.skill"
   | "agent.data.sql.note"
   | "agent.data.status"
-  | "agent.data.subtitle"
   | "agent.inspector.chat.agent"
   | "agent.inspector.chat.cost"
   | "agent.inspector.chat.label"
@@ -2333,7 +2332,6 @@ export type MessageKey =
   | "data.indexes.title"
   | "data.page.inspectorLabel"
   | "data.page.status"
-  | "data.page.subtitle"
   | "data.profile.item"
   | "data.profile.label"
   | "data.profile.main"
@@ -4578,6 +4576,7 @@ export type MessageKey =
   | "skillsp.conflict.moved"
   | "skillsp.conflict.saved"
   | "skillsp.conflict.title"
+  | "skillsp.delete.action"
   | "skillsp.delete.assets"
   | "skillsp.delete.data"
   | "skillsp.delete.description"
@@ -4613,7 +4612,6 @@ export type MessageKey =
   | "skillsp.functions"
   | "skillsp.history"
   | "skillsp.hosts"
-  | "skillsp.inspector"
   | "skillsp.kind.app"
   | "skillsp.kind.browser"
   | "skillsp.kind.label"
@@ -4756,9 +4754,16 @@ export type MessageKey =
   | "skillsp.run"
   | "skillsp.runTests"
   | "skillsp.runTitle"
+  | "skillsp.runs.inProfile"
+  | "skillsp.runs.named"
+  | "skillsp.runs.startedBy"
+  | "skillsp.runs.unsaved"
   | "skillsp.side.artifacts"
-  | "skillsp.side.git"
+  | "skillsp.side.changes"
+  | "skillsp.side.changesCount"
   | "skillsp.side.info"
+  | "skillsp.side.label"
+  | "skillsp.side.phone"
   | "skillsp.source"
   | "skillsp.sources.error.code"
   | "skillsp.sources.error.notStarted"
@@ -4789,7 +4794,6 @@ export type MessageKey =
   | "skillsp.state.paused"
   | "skillsp.status.approved"
   | "skillsp.status.pending"
-  | "skillsp.subtitle"
   | "skillsp.summary"
   | "skillsp.tests"
   | "skillsp.testsNone"
@@ -8183,6 +8187,10 @@ export interface MessageArgs {
   "skillsp.review.rejectTo": { functions: string | number; time: string | number }
   "skillsp.review.since": { count: number }
   "skillsp.review.unseen": { count: number }
+  "skillsp.runs.inProfile": { by: string | number; profile: string | number }
+  "skillsp.runs.named": { by: string | number; name: string | number }
+  "skillsp.runs.startedBy": { kind: "agent" | "check" | "hook" | "owner" | "page" | "service" | "source" | "task" | "token" | "view" | "visitor" | "wallet" | "widget" | (string & {}) }
+  "skillsp.side.changesCount": { count: number }
   "skillsp.source": { file: string | number }
   "skillsp.sources.last": { time: string | number }
   "skillsp.sources.next": { time: string | number }

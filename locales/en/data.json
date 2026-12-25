@@ -30,7 +30,6 @@
   "indexes.title": "Indexes",
   "page.inspectorLabel": "Cell and table",
   "page.status": "{count, plural, one {# app} other {# apps}} · {databases, plural, one {# database} other {# databases}}",
-  "page.subtitle": "SQLite databases of installed apps",
   "profile.item": "Profile {id}",
   "profile.label": "Profile",
   "profile.main": "Main (0)",
