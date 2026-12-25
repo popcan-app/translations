@@ -4457,6 +4457,7 @@ export type MessageKey =
   | "settings.system.night.text"
   | "settings.system.night.title"
   | "settings.system.nightFailed"
+  | "settings.system.ok.fine"
   | "settings.system.ok.text"
   | "settings.system.ok.title"
   | "settings.system.openLog"
@@ -8350,6 +8351,7 @@ export interface MessageArgs {
   "settings.system.lost.command": { command: string | number }
   "settings.system.night.text": { count: number }
   "settings.system.nightFailed": { count: number }
+  "settings.system.ok.fine": { when: string | number }
   "settings.system.ok.text": { when: string | number }
   "settings.system.ok.title": { version: string | number }
   "settings.system.since": { when: string | number }
