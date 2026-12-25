@@ -20,6 +20,5 @@
   "phone.space.part.snapshots": "Saved copies (snapshots) of this phone, the same word as the Copies page.",
   "special.hibernation": "Android takes permissions away from apps unused for months and pauses them.",
   "special.overlay": "Android special access: draw over other apps.",
-  "storage.databasesNote": "Apps data is a link to another page.",
   "storage.total": "Size already formatted, e.g. 1.2 GB."
 }

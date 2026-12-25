@@ -1,4 +1,6 @@
 {
+  "account.earned": "{earned, number} of {total, number}",
+  "account.spentToday": "{amount} today",
   "connection.since": "Last update at {time}. Popcan tries again by itself.",
   "count.backups": "{count, plural, one {# backup} other {# backups}}",
   "count.calendar": "{count, number} left today",

@@ -1,10 +1,1 @@
-{
-  "about.entry": "The file the skill starts from",
-  "artifacts.intro": "Artifacts are files a skill saves between runs",
-  "bottom.output": "Tab showing the log output of a run",
-  "bottom.problems": "Tab listing type-check errors",
-  "bottom.runs": "Tab listing past runs of the skill",
-  "inspector.tab.git": "Version control; leave 'Git' untranslated",
-  "usedBy.title": "Tasks that run this skill",
-  "vault.title": "Vault entries the skill reads"
-}
+{}
