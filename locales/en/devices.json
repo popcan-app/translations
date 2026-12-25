@@ -58,7 +58,6 @@
   "notifications.empty": "No notifications",
   "notifications.open": "Open",
   "profiles.user": "Profile {id}",
-  "snapshot.default": "Saved by you",
   "sound.browser": "This browser can't play the phone's sound.",
   "sound.failed": "The sound stream stopped.",
   "sound.unsupported": "This phone can't play its sound here yet.",
