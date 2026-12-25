@@ -69,6 +69,8 @@ Supersedes 12. The maintainer, sole author and rights holder, relicensed transla
 
 Supersedes the part of 10 that seeds English from label's pages: those pages are gone, and the words of a screen are written with the screen, in popcan. 944 messages that neither popcan, label nor device uses are removed: words of the first drawings and the `ui` words of kit components that no longer exist. A key counts as used when it stands in popcan's code as a literal, when a template there can produce it, or when `kit.gen.ts` or the device app names it. Templates were read one by one where their prefix is wide.
 
+popcan's gate checks this now with `scripts/unused-strings.ts`: it fails on a vendored key that nothing uses, and lists the few exceptions with their reasons. So a new word lands together with the screen that shows it, and one that loses its last use is removed here in the same piece of work.
+
 A key under `ui.` belongs to a component of the kit that exists. A page that needs the same word has a key of its own.
 
 `common.action.manage` and `common.action.search` stay for now although nothing uses them: they are part of the resources device vendors, and leave with its next update.

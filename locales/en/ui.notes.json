@@ -31,7 +31,6 @@
   "talkTimeline.they": "Read by screen readers before a message of the other side.",
   "taskGroup.viewAllName": "What a screen reader says for the button that shows View all; it must contain the same words.",
   "uploadDialog.limits": "{maxFiles} is the file limit (0 when only the size is limited); {maxSize} is a formatted size, or none.",
-  "waitingRow.label": "Name of the row above the message field in which a task asks the owner something.",
   "walletFace.numberLabel": "{last} is the last digits, or none when the number is hidden.",
   "widgetCard.makerLabel": "{updated} is a relative time, or none when never updated.",
   "widgetFace.add": "Spoken label of a counter button; {step} is the amount, {what} what is counted",

@@ -1,4 +1,5 @@
 {
+  "run.watch": "Watch a running task live",
   "section.calls": "SMS conversations and voice calls on your own phone numbers.",
   "section.vault": "The password and secrets store."
 }
