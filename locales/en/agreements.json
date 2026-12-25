@@ -4,7 +4,7 @@
   "dialog.accept": "Accept and turn on",
   "dialog.title": "{name}: agreement, version {version}",
   "error.changed": "The agreement has changed meanwhile. Read the new text first.",
-  "first.text": "Your phone has two services that talk to Google. Each runs only if you agree. Switch off what you don't want; you can change it later in Apps, The phone.",
+  "first.text": "Your phone has two services that talk to Google. Each runs only if you agree. Switch off what you don't want; you can change it later on the Phone page.",
   "first.title": "Two services for your phone",
   "gate.accept": "Accept and continue",
   "gate.continue": "Continue without them",
