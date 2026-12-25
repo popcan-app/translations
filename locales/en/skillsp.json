@@ -51,6 +51,7 @@
   "kind.app": "App skill",
   "kind.browser": "Browser skill",
   "kind.label": "Kind",
+  "kind.service": "Service",
   "kind.widget": "Widget module",
   "kind.workflow": "Workflow",
   "name": "Name",
