@@ -1642,6 +1642,7 @@ export type MessageKey =
   | "auth.confirm.title"
   | "auth.confirm.waiting"
   | "auth.console.found"
+  | "auth.console.local"
   | "auth.console.open"
   | "auth.console.run"
   | "auth.console.signIn"

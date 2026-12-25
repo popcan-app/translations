@@ -1627,6 +1627,7 @@ const messages: Messages = {
   "auth.confirm.title": "Confirm it is you",
   "auth.confirm.waiting": "Waiting for your passkey",
   "auth.console.found": "I found a recovery code",
+  "auth.console.local": "If the link starts with localhost and does not open, put your server's address in place of localhost.",
   "auth.console.open": "Open the link it prints. It works once, within 24 hours, and lets you set a new password.",
   "auth.console.run": "Run this command.",
   "auth.console.signIn": "Sign in on the server, at its own screen or over SSH.",
