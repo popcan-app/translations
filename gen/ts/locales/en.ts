@@ -6609,6 +6609,7 @@ const messages: Messages = {
   "ui.tableChips.moreText": "+{hidden} more",
   "ui.talkTimeline.callAgain": "Call again",
   "ui.talkTimeline.callBack": "Call back",
+  "ui.talkTimeline.clipped": "Shortened",
   "ui.talkTimeline.copied": "Copied",
   "ui.talkTimeline.copyCode": "Copy the code",
   "ui.talkTimeline.failed": "Not sent",

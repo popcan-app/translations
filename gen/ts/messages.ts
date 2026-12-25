@@ -6624,6 +6624,7 @@ export type MessageKey =
   | "ui.tableChips.moreText"
   | "ui.talkTimeline.callAgain"
   | "ui.talkTimeline.callBack"
+  | "ui.talkTimeline.clipped"
   | "ui.talkTimeline.copied"
   | "ui.talkTimeline.copyCode"
   | "ui.talkTimeline.failed"
