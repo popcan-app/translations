@@ -1307,6 +1307,7 @@ export type MessageKey =
   | "apps.phone.space.image.server"
   | "apps.phone.space.low"
   | "apps.phone.space.lowCopy"
+  | "apps.phone.space.lowCopyOnly"
   | "apps.phone.space.needsPhone"
   | "apps.phone.space.none"
   | "apps.phone.space.ofServer"
@@ -8188,6 +8189,7 @@ export interface MessageArgs {
   "apps.phone.space.image.server": { size: string | number }
   "apps.phone.space.low": { total: string | number }
   "apps.phone.space.lowCopy": { needed: string | number; total: string | number }
+  "apps.phone.space.lowCopyOnly": { needed: string | number; total: string | number }
   "apps.phone.space.ofServer": { total: string | number }
   "apps.phone.space.onlyFree": { size: string | number }
   "apps.phone.space.part.phonesText": { count: number }

@@ -459,6 +459,7 @@
   "phone.space.image.server": "Server {size}",
   "phone.space.low": "Of {total} on this server. The next backup may fail. Popcan never deletes backups or copies by itself to make room.",
   "phone.space.lowCopy": "Of {total} on this server. The next backup may fail, and a copy of the phone needs about {needed}. Popcan never deletes backups or copies that you made to make room.",
+  "phone.space.lowCopyOnly": "Of {total} on this server. A copy of the phone needs about {needed}. Popcan never deletes backups or copies that you made to make room.",
   "phone.space.needsPhone": "Start the phone to see what takes the space.",
   "phone.space.none": "No sizes to show",
   "phone.space.ofServer": "Of {total} on this server. The phone shares the disk with everything else here.",

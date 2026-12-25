@@ -106,7 +106,7 @@
   "hero.runningText": "Popcan and the phone keep working. The new backup appears in the list when it is finished.",
   "hero.save": "Save the backup key",
   "hero.stopped": "Backups have stopped",
-  "hero.stoppedLast": "The last good backup is from {time}. It opens with the key you saved.",
+  "hero.stoppedLast": "The last good backup is from {time}. It opens only with the key you saved for it.",
   "hero.stoppedText": "Popcan cannot read the backup key on this server, and it never writes a backup without encryption. Make a new key, then back up.",
   "hero.turnOn": "Turn on daily backups",
   "hero.unsaved": "Backed up, but the key is not saved",
