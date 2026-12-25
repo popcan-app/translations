@@ -2785,11 +2785,13 @@ export type MessageKey =
   | "inbox.parcel.step.outForDelivery"
   | "inbox.prefs.always.none"
   | "inbox.prefs.always.title"
+  | "inbox.prefs.muted.hint"
   | "inbox.prefs.muted.none"
   | "inbox.prefs.muted.title"
   | "inbox.prefs.revoke"
   | "inbox.prefs.since"
   | "inbox.prefs.unmute"
+  | "inbox.prefs.unmuteName"
   | "inbox.reply.label"
   | "inbox.reply.note"
   | "inbox.reply.offNote"
@@ -3506,8 +3508,10 @@ export type MessageKey =
   | "settings.accessibility.display.title"
   | "settings.accessibility.fixes.app"
   | "settings.accessibility.fixes.command"
+  | "settings.accessibility.fixes.count"
   | "settings.accessibility.fixes.delete"
   | "settings.accessibility.fixes.deleteApp"
+  | "settings.accessibility.fixes.deleteAppHint"
   | "settings.accessibility.fixes.deleteAppQuestion"
   | "settings.accessibility.fixes.description"
   | "settings.accessibility.fixes.empty"
@@ -3520,7 +3524,9 @@ export type MessageKey =
   | "settings.accessibility.fixes.hide"
   | "settings.accessibility.fixes.import"
   | "settings.accessibility.fixes.importFailed"
+  | "settings.accessibility.fixes.importLabel"
   | "settings.accessibility.fixes.imported"
+  | "settings.accessibility.fixes.more"
   | "settings.accessibility.fixes.rename"
   | "settings.accessibility.fixes.role"
   | "settings.accessibility.fixes.title"
@@ -3532,6 +3538,7 @@ export type MessageKey =
   | "settings.accessibility.guessLabels.label"
   | "settings.accessibility.guesses.forget"
   | "settings.accessibility.guesses.forgotten"
+  | "settings.accessibility.guesses.label"
   | "settings.accessibility.hearing.title"
   | "settings.accessibility.kept.description"
   | "settings.accessibility.kept.empty"
@@ -3539,6 +3546,7 @@ export type MessageKey =
   | "settings.accessibility.kept.removeLabel"
   | "settings.accessibility.kept.title"
   | "settings.accessibility.keyboard.title"
+  | "settings.accessibility.keys.all"
   | "settings.accessibility.keys.description"
   | "settings.accessibility.keys.invalid"
   | "settings.accessibility.keys.title"
@@ -3566,6 +3574,7 @@ export type MessageKey =
   | "settings.accessibility.reading.off.description"
   | "settings.accessibility.reading.off.label"
   | "settings.accessibility.reading.sensitive"
+  | "settings.accessibility.reading.sensitiveOff"
   | "settings.accessibility.reading.title"
   | "settings.accessibility.reading.visible.description"
   | "settings.accessibility.reading.visible.label"
@@ -3590,14 +3599,26 @@ export type MessageKey =
   | "settings.accessibility.statement.limit.tree"
   | "settings.accessibility.statement.limit.visible"
   | "settings.accessibility.statement.limit.voice"
+  | "settings.accessibility.statement.name.captions"
+  | "settings.accessibility.statement.name.columns"
+  | "settings.accessibility.statement.name.gestures"
+  | "settings.accessibility.statement.name.motion"
+  | "settings.accessibility.statement.name.olderImage"
+  | "settings.accessibility.statement.name.tested"
+  | "settings.accessibility.statement.name.tree"
+  | "settings.accessibility.statement.name.visible"
+  | "settings.accessibility.statement.name.voice"
   | "settings.accessibility.statement.title"
   | "settings.accessibility.view.description"
   | "settings.accessibility.view.label"
   | "settings.accessibility.visualAlerts.description"
   | "settings.accessibility.visualAlerts.label"
+  | "settings.action.change"
+  | "settings.action.deleteOf"
   | "settings.appearance.blur"
   | "settings.appearance.controlCorners"
   | "settings.appearance.damping"
+  | "settings.appearance.details.title"
   | "settings.appearance.followSystem.description"
   | "settings.appearance.followSystem.label"
   | "settings.appearance.frosted.description"
@@ -3660,10 +3681,12 @@ export type MessageKey =
   | "settings.danger.reset.label"
   | "settings.danger.zone.title"
   | "settings.general.behaviour.title"
+  | "settings.general.changeOf"
   | "settings.general.language.label"
   | "settings.general.name.aria"
   | "settings.general.name.description"
   | "settings.general.name.label"
+  | "settings.general.names.title"
   | "settings.general.openOn.inbox"
   | "settings.general.openOn.label"
   | "settings.general.openOn.lastPage"
@@ -3910,6 +3933,7 @@ export type MessageKey =
   | "settings.notify.achievements.label"
   | "settings.notify.approval.label"
   | "settings.notify.apps.aria"
+  | "settings.notify.apps.description"
   | "settings.notify.apps.label"
   | "settings.notify.browserPush.description"
   | "settings.notify.browserPush.label"
@@ -3917,13 +3941,18 @@ export type MessageKey =
   | "settings.notify.email.label"
   | "settings.notify.failed.dailyDigest"
   | "settings.notify.failed.label"
+  | "settings.notify.failed.now"
   | "settings.notify.from.label"
   | "settings.notify.hold.description"
   | "settings.notify.hold.label"
+  | "settings.notify.inbox"
   | "settings.notify.messenger.connect"
   | "settings.notify.messenger.description"
   | "settings.notify.messenger.label"
   | "settings.notify.phonePush.label"
+  | "settings.notify.questions.description"
+  | "settings.notify.questions.label"
+  | "settings.notify.questions.value"
   | "settings.notify.quiet.title"
   | "settings.notify.reaches.title"
   | "settings.option.days"
@@ -4247,8 +4276,12 @@ export type MessageKey =
   | "settings.voice.install.failed.server"
   | "settings.voice.install.failed.start"
   | "settings.voice.install.label"
+  | "settings.voice.install.more"
   | "settings.voice.install.remove"
+  | "settings.voice.install.removeHint"
   | "settings.voice.install.removeModels"
+  | "settings.voice.install.removeModelsHint"
+  | "settings.voice.install.removeQuestion"
   | "settings.voice.install.state.none"
   | "settings.voice.install.state.ready"
   | "settings.voice.install.state.stopped"
@@ -4277,15 +4310,19 @@ export type MessageKey =
   | "settings.voice.mode.conversation"
   | "settings.voice.mode.label"
   | "settings.voice.mode.pushToTalk"
+  | "settings.voice.models"
   | "settings.voice.noiseSuppression.description"
   | "settings.voice.noiseSuppression.label"
   | "settings.voice.phrases.add"
   | "settings.voice.phrases.delete"
   | "settings.voice.phrases.description"
+  | "settings.voice.phrases.dialog"
   | "settings.voice.phrases.empty"
   | "settings.voice.phrases.entry"
   | "settings.voice.phrases.failed"
   | "settings.voice.phrases.forget"
+  | "settings.voice.phrases.forgetHint"
+  | "settings.voice.phrases.forgetQuestion"
   | "settings.voice.phrases.forgotten"
   | "settings.voice.phrases.means"
   | "settings.voice.phrases.record"
@@ -4298,17 +4335,21 @@ export type MessageKey =
   | "settings.voice.problem.unset"
   | "settings.voice.roles"
   | "settings.voice.server.title"
+  | "settings.voice.shortcuts.title"
   | "settings.voice.side.uses"
   | "settings.voice.speak"
   | "settings.voice.speakReplies.description"
   | "settings.voice.speakReplies.label"
+  | "settings.voice.speaking.title"
   | "settings.voice.ttsVoice.description"
   | "settings.voice.ttsVoice.label"
+  | "settings.voice.ttsVoice.own"
   | "settings.weather.badPosition"
   | "settings.weather.change"
   | "settings.weather.choose"
   | "settings.weather.description"
   | "settings.weather.dialog"
+  | "settings.weather.edit"
   | "settings.weather.label"
   | "settings.weather.locate"
   | "settings.weather.locateFailed"
@@ -7755,6 +7796,7 @@ export interface MessageArgs {
   "inbox.mail.reader.shipment.detail": { when: string | number }
   "inbox.mail.status": { aliases: number; synced: number; total: number }
   "inbox.prefs.since": { date: string | number }
+  "inbox.prefs.unmuteName": { name: string | number }
   "inbox.reply.note": { device: string | number }
   "inbox.reply.offNote": { device: string | number }
   "inbox.reply.placeholder": { app: string | number }
@@ -7867,23 +7909,25 @@ export interface MessageArgs {
   "settings.access.mode.selectLabel": { name: string | number }
   "settings.accessibility.fixes.app": { app: string | number; count: number }
   "settings.accessibility.fixes.command": { phrase: string | number; target: string | number }
-  "settings.accessibility.fixes.deleteApp": { app: string | number }
+  "settings.accessibility.fixes.count": { count: number }
   "settings.accessibility.fixes.deleteAppQuestion": { app: string | number }
-  "settings.accessibility.fixes.export": { app: string | number }
   "settings.accessibility.fixes.gesture": { gesture: string | number; phrase: string | number }
   "settings.accessibility.fixes.group": { count: number; name: string | number }
   "settings.accessibility.fixes.hide": { target: string | number }
   "settings.accessibility.fixes.imported": { count: number }
+  "settings.accessibility.fixes.more": { app: string | number }
   "settings.accessibility.fixes.rename": { name: string | number; target: string | number }
   "settings.accessibility.fixes.role": { role: string | number; target: string | number }
   "settings.accessibility.kept.removeLabel": { app: string | number }
   "settings.accessibility.models.leaves": { host: string | number }
   "settings.accessibility.profile.applied": { profile: string | number }
+  "settings.action.deleteOf": { name: string | number }
   "settings.appearance.sidebarWidth.value": { width: string | number }
   "settings.appearance.unit.degrees": { value: string | number }
   "settings.appearance.unit.percent": { value: string | number }
   "settings.appearance.unit.px": { value: string | number }
   "settings.claude.key.ends": { date: string | number }
+  "settings.general.changeOf": { name: string | number }
   "settings.general.parallel.auto": { count: number }
   "settings.general.parallel.now": { count: number }
   "settings.git.key.lastUsed": { when: string | number }
@@ -7943,7 +7987,7 @@ export interface MessageArgs {
   "settings.upkeep.result.blocklists": { count: number }
   "settings.upkeep.result.cleanup": { size: string | number }
   "settings.upkeep.runningJob": { job: string | number }
-  "settings.voice.endOfSpeech.value": { ms: string | number }
+  "settings.voice.endOfSpeech.value": { seconds: number }
   "settings.voice.leaves.audio": { host: string | number }
   "settings.voice.leaves.text": { host: string | number }
   "settings.voice.phrases.entry": { means: string | number; said: string | number }
