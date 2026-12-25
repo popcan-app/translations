@@ -158,7 +158,7 @@
   "text.local": "Recordings and voicemail go to {address} on your network.",
   "text.off": "Off. While it is on, recordings and voicemail are sent to the model you pick.",
   "text.stopped": "Stopped: the model is not on your network any more. Turn this off and on again to send recordings to {address}.",
-  "text.unset": "No model yet. Pick one in Agent, Connections, Models by role, Recordings to text.",
+  "text.unset": "No model yet. Pick one in Settings, Agents, Models by role, Recordings to text.",
   "transcript.again": "Turn into text again",
   "transcript.againConfirm": "Turn this call into text again? The new text replaces this one.",
   "transcript.ask": "Turn into text",

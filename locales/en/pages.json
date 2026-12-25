@@ -24,7 +24,7 @@
   "pick.first": "Pick something first",
   "pick.full": "{count} rows picked, which is the most at once.",
   "pick.one": "Pick {name}",
-  "press.agent": "The agent can't answer now. Check its model in Agent.",
+  "press.agent": "The agent can't answer now. Check it in Settings, Agents.",
   "press.done": "{name} is done",
   "press.stale": "The page changed, so {name} was not done. Look at it and press again.",
   "pressed.denied": "Not allowed, so nothing was paid",
