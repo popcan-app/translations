@@ -5345,6 +5345,8 @@ export type MessageKey =
   | "ui.appUpdateAction.done"
   | "ui.appUpdateAction.downloading"
   | "ui.appUpdateAction.installing"
+  | "ui.appUpdateAction.open"
+  | "ui.appUpdateAction.openApp"
   | "ui.appUpdateAction.retry"
   | "ui.appUpdateAction.update"
   | "ui.appUpdateAction.updateApp"
@@ -5449,6 +5451,8 @@ export type MessageKey =
   | "ui.blockRuleList.pattern"
   | "ui.blockRuleList.patternHint"
   | "ui.blockRuleList.remove"
+  | "ui.bottomPanel.closeLabel"
+  | "ui.bottomPanel.openLabel"
   | "ui.bottomPanel.problemCountLabel"
   | "ui.bottomPanel.tabLabels.output"
   | "ui.bottomPanel.tabLabels.problems"
@@ -5695,6 +5699,12 @@ export type MessageKey =
   | "ui.deleteFilesDialog.description"
   | "ui.deleteFilesDialog.more"
   | "ui.deleteFilesDialog.title"
+  | "ui.developFrame.part"
+  | "ui.developFrame.parts.editor"
+  | "ui.developFrame.parts.panel"
+  | "ui.developFrame.parts.side"
+  | "ui.developFrame.resizePanel"
+  | "ui.developFrame.resizeSide"
   | "ui.deviceA11yMirror.actions.collapse"
   | "ui.deviceA11yMirror.actions.copy"
   | "ui.deviceA11yMirror.actions.cut"
@@ -5925,6 +5935,10 @@ export type MessageKey =
   | "ui.hostList.remove"
   | "ui.inboxButton.inboxLabel"
   | "ui.inlineConfirm.cancelLabel"
+  | "ui.installedAppRow.more"
+  | "ui.installedAppRow.upToDate"
+  | "ui.installedAppRow.version"
+  | "ui.installedAppRow.versions"
   | "ui.integrationSwitches.moreLabel"
   | "ui.jsonViewer.omittedLabel"
   | "ui.jsonViewer.showMoreLabel"
@@ -6508,6 +6522,15 @@ export type MessageKey =
   | "ui.schemaCards.primaryKey"
   | "ui.schemaCards.rows"
   | "ui.schemaCards.unique"
+  | "ui.screenList.label"
+  | "ui.screenList.states.done"
+  | "ui.screenList.states.failed"
+  | "ui.screenList.states.needsYou"
+  | "ui.screenList.states.own"
+  | "ui.screenList.states.paused"
+  | "ui.screenList.states.working"
+  | "ui.screenPreview.openTask"
+  | "ui.screenPreview.screen"
   | "ui.screenshotStrip.broken"
   | "ui.screenshotStrip.close"
   | "ui.screenshotStrip.label"
@@ -6539,6 +6562,8 @@ export type MessageKey =
   | "ui.serverFacts.label"
   | "ui.settingsLayout.linksLabel"
   | "ui.settingsLayout.navLabel"
+  | "ui.setupList.less"
+  | "ui.setupList.more"
   | "ui.setupSteps.label"
   | "ui.sheetContent.closeLabel"
   | "ui.shellBar.homeLabel"
@@ -6676,6 +6701,9 @@ export type MessageKey =
   | "ui.storeResult.installing"
   | "ui.storeResult.rating"
   | "ui.storeResult.update"
+  | "ui.storeRow.install"
+  | "ui.storeRow.installApp"
+  | "ui.storeRow.installed"
   | "ui.storeSearch.placeholder"
   | "ui.storeSearch.search"
   | "ui.storeSearch.source"
@@ -8149,6 +8177,7 @@ export interface MessageArgs {
   "ui.appSkillCard.run": { skill: string | number }
   "ui.appTile.percent": { percent: string | number }
   "ui.appTile.unread": { count: string | number }
+  "ui.appUpdateAction.openApp": { app: string | number }
   "ui.appUpdateAction.updateApp": { app: string | number }
   "ui.appUpdateCard.current": { version: string | number }
   "ui.appUpdateCard.title": { version: string | number }
@@ -8253,6 +8282,9 @@ export interface MessageArgs {
   "ui.hostList.count": { count: string | number; max: string | number }
   "ui.hostList.remove": { host: string | number }
   "ui.inboxButton.inboxLabel": { count: number }
+  "ui.installedAppRow.more": { app: string | number }
+  "ui.installedAppRow.version": { version: string | number }
+  "ui.installedAppRow.versions": { from: string | number; to: string | number }
   "ui.integrationSwitches.moreLabel": { count: number }
   "ui.jsonViewer.omittedLabel": { count: number }
   "ui.jsonViewer.showMoreLabel": { count: string | number }
@@ -8350,6 +8382,7 @@ export interface MessageArgs {
   "ui.schemaCards.moreColumns": { hidden: string | number }
   "ui.schemaCards.moreTables": { hidden: string | number }
   "ui.schemaCards.rows": { count: string | number }
+  "ui.screenPreview.screen": { title: string | number }
   "ui.screenshotStrip.shot": { number: string | number; total: string | number }
   "ui.sectionGroup.pinLabel": { section: string | number }
   "ui.serverCard.cleanupTitle": { name: string | number }
@@ -8357,6 +8390,7 @@ export interface MessageArgs {
   "ui.serverCard.diskMeterLabel": { name: string | number }
   "ui.serverCard.memoryMeterLabel": { name: string | number }
   "ui.serverCard.uptimeLabel": { uptime: string | number }
+  "ui.setupList.more": { count: number }
   "ui.signerNote.checked": { maker: string | number }
   "ui.signerNote.different": { maker: string | number }
   "ui.signerNote.willCheck": { maker: string | number }
@@ -8375,6 +8409,7 @@ export interface MessageArgs {
   "ui.storeFacts.ratings": { count: string | number }
   "ui.storeHeader.update": { version: string | number }
   "ui.storeResult.rating": { rating: string | number }
+  "ui.storeRow.installApp": { app: string | number }
   "ui.storeVersionList.installVersion": { version: string | number }
   "ui.subscriptionView.idleText": { spent: string | number }
   "ui.subscriptionView.idleTitle": { days: string | number }
