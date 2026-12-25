@@ -3953,6 +3953,7 @@ export type MessageKey =
   | "settings.map.models.about"
   | "settings.map.models.label"
   | "settings.map.more"
+  | "settings.map.needsYou"
   | "settings.map.night.about"
   | "settings.map.night.label"
   | "settings.map.notifications.about"

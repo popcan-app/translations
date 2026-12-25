@@ -3938,6 +3938,7 @@ const messages: Messages = {
   "settings.map.models.about": "What is connected, and what may leave this server",
   "settings.map.models.label": "Agents, models and tools",
   "settings.map.more": "More",
+  "settings.map.needsYou": "Needs you",
   "settings.map.night.about": "Updates and clean-up while you sleep",
   "settings.map.night.label": "Night work",
   "settings.map.notifications.about": "What reaches you",
