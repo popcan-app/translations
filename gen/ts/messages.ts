@@ -3454,6 +3454,23 @@ export type MessageKey =
   | "settings.about.support.button"
   | "settings.about.support.label"
   | "settings.about.tagline"
+  | "settings.access.area.agent"
+  | "settings.access.area.backups"
+  | "settings.access.area.calendar"
+  | "settings.access.area.contacts"
+  | "settings.access.area.data"
+  | "settings.access.area.inbox"
+  | "settings.access.area.network"
+  | "settings.access.area.phone"
+  | "settings.access.area.popcan"
+  | "settings.access.area.settings"
+  | "settings.access.area.skills"
+  | "settings.access.area.stash"
+  | "settings.access.area.tasks"
+  | "settings.access.area.traffic"
+  | "settings.access.area.wallet"
+  | "settings.access.area.web"
+  | "settings.access.area.widgets"
   | "settings.access.autonomous.description"
   | "settings.access.autonomous.switchLabel"
   | "settings.access.autonomous.title"
@@ -3470,9 +3487,24 @@ export type MessageKey =
   | "settings.access.chatRights.selectLabel"
   | "settings.access.chatRights.title"
   | "settings.access.chatRights.token"
+  | "settings.access.count"
+  | "settings.access.empty"
+  | "settings.access.ends"
+  | "settings.access.endsAfter"
+  | "settings.access.endsUnused"
+  | "settings.access.kind.api"
+  | "settings.access.kind.dev"
+  | "settings.access.kind.lite"
+  | "settings.access.kind.mcp"
   | "settings.access.lifetime.description"
   | "settings.access.lifetime.label"
   | "settings.access.limits.title"
+  | "settings.access.line"
+  | "settings.access.longest"
+  | "settings.access.made.once"
+  | "settings.access.made.title"
+  | "settings.access.make"
+  | "settings.access.may"
   | "settings.access.mcp.connect"
   | "settings.access.mcp.connectHint"
   | "settings.access.mcp.title"
@@ -3483,14 +3515,48 @@ export type MessageKey =
   | "settings.access.mode.liteHint"
   | "settings.access.mode.selectLabel"
   | "settings.access.mode.title"
+  | "settings.access.name"
+  | "settings.access.newHint"
   | "settings.access.origins.description"
   | "settings.access.origins.label"
   | "settings.access.pictures.hint"
+  | "settings.access.pictures.question"
+  | "settings.access.pictures.questionHint"
   | "settings.access.pictures.title"
+  | "settings.access.pictures.withdraw"
+  | "settings.access.pictures.withdrawOf"
+  | "settings.access.revoke.button"
+  | "settings.access.revoke.confirm"
+  | "settings.access.revoke.hint"
+  | "settings.access.revoke.question"
+  | "settings.access.rights.careful"
+  | "settings.access.rights.count"
+  | "settings.access.rights.more"
+  | "settings.access.rights.none"
+  | "settings.access.rights.usual"
   | "settings.access.rpm.description"
   | "settings.access.rpm.label"
+  | "settings.access.services"
   | "settings.access.tokens.new"
   | "settings.access.tokens.title"
+  | "settings.access.unused"
+  | "settings.access.used"
+  | "settings.access.usual.agent.hint"
+  | "settings.access.usual.agent.label"
+  | "settings.access.usual.calendar.hint"
+  | "settings.access.usual.calendar.label"
+  | "settings.access.usual.contacts.hint"
+  | "settings.access.usual.contacts.label"
+  | "settings.access.usual.mcp.hint"
+  | "settings.access.usual.mcp.label"
+  | "settings.access.usual.phone.hint"
+  | "settings.access.usual.phone.label"
+  | "settings.access.usual.skills.hint"
+  | "settings.access.usual.skills.label"
+  | "settings.access.usual.stash.hint"
+  | "settings.access.usual.stash.label"
+  | "settings.access.usual.wallet.hint"
+  | "settings.access.usual.wallet.label"
   | "settings.accessibility.captions.description"
   | "settings.accessibility.captions.label"
   | "settings.accessibility.cloud.description"
@@ -3615,6 +3681,9 @@ export type MessageKey =
   | "settings.accessibility.visualAlerts.label"
   | "settings.action.change"
   | "settings.action.deleteOf"
+  | "settings.action.goOn"
+  | "settings.action.removeOf"
+  | "settings.action.set"
   | "settings.appearance.blur"
   | "settings.appearance.controlCorners"
   | "settings.appearance.damping"
@@ -4072,7 +4141,12 @@ export type MessageKey =
   | "settings.panel.scope.widgets.write"
   | "settings.panel.security.codes.once"
   | "settings.panel.security.passkeyName"
+  | "settings.panel.security.password.change"
+  | "settings.panel.security.password.changed"
   | "settings.panel.security.password.done"
+  | "settings.panel.security.password.none"
+  | "settings.panel.security.password.others"
+  | "settings.panel.security.password.set"
   | "settings.panel.security.password.title"
   | "settings.panel.security.password.wrong"
   | "settings.panel.security.reveal.description"
@@ -4145,18 +4219,51 @@ export type MessageKey =
   | "settings.privacy.usage.label"
   | "settings.revoke.label"
   | "settings.revoke.question"
+  | "settings.security.browserOn"
+  | "settings.security.codes.about"
+  | "settings.security.codes.confirm"
   | "settings.security.codes.description"
   | "settings.security.codes.label"
+  | "settings.security.codes.left"
+  | "settings.security.codes.question"
+  | "settings.security.codes.questionHint"
+  | "settings.security.codes.saved"
   | "settings.security.codes.show"
+  | "settings.security.codes.unsaved"
+  | "settings.security.codes.yours"
   | "settings.security.contact.description"
   | "settings.security.contact.label"
   | "settings.security.contact.notSet"
+  | "settings.security.passkeys.about"
+  | "settings.security.passkeys.add"
+  | "settings.security.passkeys.addHint"
+  | "settings.security.passkeys.address"
+  | "settings.security.passkeys.insecure"
+  | "settings.security.passkeys.name"
+  | "settings.security.passkeys.none"
+  | "settings.security.passkeys.noneHint"
+  | "settings.security.passkeys.passwordFirst"
+  | "settings.security.passkeys.removeHint"
+  | "settings.security.passkeys.removeLast"
+  | "settings.security.passkeys.removeQuestion"
+  | "settings.security.passkeys.rename"
+  | "settings.security.passkeys.renameOf"
   | "settings.security.passkeys.title"
+  | "settings.security.passkeys.unsupported"
+  | "settings.security.passkeys.unused"
+  | "settings.security.passkeys.used"
+  | "settings.security.programs.hint"
+  | "settings.security.programs.title"
   | "settings.security.recovery.title"
   | "settings.security.riskyPasskey.description"
   | "settings.security.riskyPasskey.label"
   | "settings.security.session.lastSeen"
   | "settings.security.sessions.title"
+  | "settings.security.signedIn.confirm"
+  | "settings.security.signedIn.question"
+  | "settings.security.signedIn.questionHint"
+  | "settings.security.signedIn.signOut"
+  | "settings.security.signedIn.signOutOf"
   | "settings.security.signedIn.signOutOthers"
   | "settings.security.signedIn.title"
   | "settings.security.stay.label"
@@ -4185,6 +4292,8 @@ export type MessageKey =
   | "settings.storage.traffic.description"
   | "settings.storage.traffic.label"
   | "settings.storage.trafficLogs"
+  | "settings.time.today"
+  | "settings.time.yesterday"
   | "settings.updates.auto.description"
   | "settings.updates.auto.label"
   | "settings.updates.channel.aria"
@@ -7906,7 +8015,20 @@ export interface MessageArgs {
   "settings.access.autonomous.switchLabel": { name: string | number }
   "settings.access.cards.switchLabel": { name: string | number }
   "settings.access.chatRights.selectLabel": { name: string | number }
+  "settings.access.count": { count: number }
+  "settings.access.ends": { date: string | number }
+  "settings.access.endsUnused": { date: string | number }
+  "settings.access.kind.api": { tools: string | number }
+  "settings.access.kind.mcp": { tools: string | number }
+  "settings.access.line": { first: string | number; second: string | number }
+  "settings.access.longest": { count: number }
+  "settings.access.made.title": { name: string | number }
   "settings.access.mode.selectLabel": { name: string | number }
+  "settings.access.pictures.question": { name: string | number }
+  "settings.access.pictures.withdrawOf": { name: string | number }
+  "settings.access.revoke.question": { name: string | number }
+  "settings.access.rights.count": { count: string | number; total: string | number }
+  "settings.access.used": { when: string | number }
   "settings.accessibility.fixes.app": { app: string | number; count: number }
   "settings.accessibility.fixes.command": { phrase: string | number; target: string | number }
   "settings.accessibility.fixes.count": { count: number }
@@ -7922,6 +8044,7 @@ export interface MessageArgs {
   "settings.accessibility.models.leaves": { host: string | number }
   "settings.accessibility.profile.applied": { profile: string | number }
   "settings.action.deleteOf": { name: string | number }
+  "settings.action.removeOf": { name: string | number }
   "settings.appearance.sidebarWidth.value": { width: string | number }
   "settings.appearance.unit.degrees": { value: string | number }
   "settings.appearance.unit.percent": { value: string | number }
@@ -7958,6 +8081,7 @@ export interface MessageArgs {
   "settings.panel.egress.hosts": { count: number }
   "settings.panel.egress.invalid": { hosts: string | number }
   "settings.panel.minutes": { count: number }
+  "settings.panel.security.password.changed": { when: string | number }
   "settings.panel.security.since": { time: string | number }
   "settings.panel.storage.disk.usage": { free: string | number; used: string | number }
   "settings.panel.webhooks.deleteQuestion": { name: string | number }
@@ -7969,14 +8093,24 @@ export interface MessageArgs {
   "settings.privacy.traces.keep.days": { count: number }
   "settings.privacy.traces.size.value": { mib: number }
   "settings.revoke.question": { name: string | number }
+  "settings.security.browserOn": { browser: string | number; system: string | number }
   "settings.security.codes.description": { left: string | number; total: string | number }
+  "settings.security.codes.left": { left: string | number; total: string | number }
+  "settings.security.codes.questionHint": { count: number }
+  "settings.security.passkeys.removeQuestion": { name: string | number }
+  "settings.security.passkeys.renameOf": { name: string | number }
+  "settings.security.passkeys.unused": { added: string | number }
+  "settings.security.passkeys.used": { added: string | number; used: string | number }
   "settings.security.session.lastSeen": { ago: string | number }
+  "settings.security.signedIn.signOutOf": { name: string | number }
   "settings.security.thisBrowser.where": { place: string | number }
   "settings.storage.chartLabel": { server: string | number }
   "settings.storage.free.description": { gb: string | number }
   "settings.storage.of": { cap: string | number; server: string | number }
   "settings.storage.part": { label: string | number; size: string | number }
   "settings.storage.size": { gb: string | number }
+  "settings.time.today": { time: string | number }
+  "settings.time.yesterday": { time: string | number }
   "settings.updates.auto.description": { from: string | number; to: string | number }
   "settings.updates.checked": { time: string | number; version: string | number }
   "settings.updates.images.agentDescription": { version: string | number }
