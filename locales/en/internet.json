@@ -59,7 +59,7 @@
   "routing.when.time": "Time",
   "tabs.dns": "Blocking",
   "tabs.label": "Internet view",
-  "tabs.routing": "Routing",
+  "tabs.rules": "Rules",
   "tabs.vpn": "VPN",
   "vpn.add.openvpn.description": "Import an .ovpn file",
   "vpn.add.openvpn.title": "OpenVPN profile",
