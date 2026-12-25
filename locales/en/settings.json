@@ -1059,7 +1059,6 @@
   "security.stay.label": "Stay signed in for",
   "security.thisBrowser.label": "This browser",
   "security.thisBrowser.where": "{place} · now",
-  "services.empty": "No services yet",
   "storage.artifacts": "Skill artifacts",
   "storage.backups": "Backups",
   "storage.backupsHint": "Clean-up never touches them",
