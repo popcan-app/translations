@@ -29,6 +29,7 @@
   "audit.visibility": "set {pkg} on {device} to {mode}",
   "count": "{count, plural, one {# contact} other {# contacts}}",
   "deleteQuestion": "Delete {name} for good?",
+  "detail.label": "Contact",
   "dup.failed": "The contacts could not be merged.",
   "dup.merged": "Merged into {name}.",
   "dup.notice": "Looks like {name}",

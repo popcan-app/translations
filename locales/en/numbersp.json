@@ -89,6 +89,7 @@
   "thread.empty.description": "Pick a conversation to read it.",
   "thread.empty.title": "No conversation selected",
   "thread.failedNote": "Not sent",
+  "thread.label": "Conversation",
   "thread.partialNote": "Only part of this message was sent",
   "usage.balance": "Service balance",
   "usage.cost": "Recorded cost",

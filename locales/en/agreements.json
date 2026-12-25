@@ -16,7 +16,7 @@
   "part.does": "What it does",
   "part.note": "Good to know",
   "part.sends": "What goes to Google",
-  "service.microg": "Google services",
+  "service.microg": "microG",
   "service.store": "Popcan Store",
   "state.applying": "The phone is switching it now",
   "state.failed": "The phone could not switch it. Popcan keeps trying.",

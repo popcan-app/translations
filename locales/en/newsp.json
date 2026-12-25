@@ -1,4 +1,5 @@
 {
+  "article.label": "Article",
   "empty.description": "News comes from popcan.app. Refresh to fetch it now.",
   "empty.noService": "popcan.app does not publish news yet. Popcan looks again on its own.",
   "empty.title": "No news yet",

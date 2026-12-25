@@ -25,6 +25,7 @@
   "copy.value": "Copy value",
   "delete.question": "Delete this entry? Skills that use its slug stop working.",
   "detail.edited": "edited {time} by",
+  "detail.label": "Entry",
   "edit.stale": "This entry was changed somewhere else, so your change was not saved. This is how it is now: make your change again.",
   "edit.title": "Edit {name}",
   "edit.valueKeep": "Leave empty to keep the current value",

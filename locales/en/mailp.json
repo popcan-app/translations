@@ -113,6 +113,7 @@
   "moveToInbox": "Move to inbox",
   "reader.empty.description": "Pick a message to read it.",
   "reader.empty.title": "No message selected",
+  "reader.label": "Message",
   "send.error": "The server did not accept the message",
   "sent": "Sent",
   "status": "{synced, number} of {total, number} mailboxes synced · {aliases, number} aliases on · {unread, number} unread",
