@@ -1,6 +1,9 @@
 {
+  "greeting.morning": "{name} is the owner's name; none when it is not known. Also in the other greeting.* messages",
+  "needs.open": "{title} is the question or request that waits",
   "picture.address": "The address (URL) of the picture of a widget, also in the other picture.* messages",
   "picture.scale": "How many pixels the picture has for each point of the widget, 1 to 4",
   "tap.confirm": "{name} is the label of a button in a widget, also in the other tap.* messages",
+  "task.file": "Put into the owner's message to the agent; {path} is where the file is on the phone",
   "widget.offline": "{time} is when the shown data was read"
 }

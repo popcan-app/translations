@@ -2537,11 +2537,31 @@ export type MessageKey =
   | "home.builtin.inbox.needs.title"
   | "home.builtin.news.latest.caption"
   | "home.builtin.news.latest.title"
+  | "home.builtin.panel.server.title"
+  | "home.builtin.panel.today.title"
   | "home.builtin.wallet.needs.caption"
   | "home.builtin.wallet.needs.title"
   | "home.empty.action"
+  | "home.greeting.afternoon"
+  | "home.greeting.evening"
+  | "home.greeting.morning"
   | "home.hidden.title"
+  | "home.needs.answered"
+  | "home.needs.chosen"
+  | "home.needs.key.broken"
+  | "home.needs.key.brokenDetail"
+  | "home.needs.key.detail"
+  | "home.needs.key.done"
+  | "home.needs.key.open"
+  | "home.needs.key.saved"
+  | "home.needs.key.show"
+  | "home.needs.key.title"
+  | "home.needs.more"
   | "home.needs.none"
+  | "home.needs.open"
+  | "home.needs.replied"
+  | "home.needs.space.action"
+  | "home.needs.space.detail"
   | "home.phone.off"
   | "home.phone.offText"
   | "home.picture.address"
@@ -2603,6 +2623,15 @@ export type MessageKey =
   | "home.tap.refused.nothingToUndo"
   | "home.tap.refused.paused"
   | "home.tap.stale"
+  | "home.task.attach"
+  | "home.task.file"
+  | "home.task.label"
+  | "home.task.placeholder"
+  | "home.task.settings"
+  | "home.task.start"
+  | "home.task.uploadFailed"
+  | "home.task.uploadNoPhone"
+  | "home.task.uploading"
   | "home.today.none"
   | "home.widget.earlier"
   | "home.widget.empty"
@@ -7777,6 +7806,13 @@ export interface MessageArgs {
   "home.builtin.backups.last.kept": { count: string | number }
   "home.builtin.inbox.needs.caption": { unread: string | number }
   "home.builtin.news.latest.caption": { unread: string | number }
+  "home.greeting.afternoon": { name: "none" | (string & {}) }
+  "home.greeting.evening": { name: "none" | (string & {}) }
+  "home.greeting.morning": { name: "none" | (string & {}) }
+  "home.needs.chosen": { answer: string | number }
+  "home.needs.more": { count: number }
+  "home.needs.open": { title: string | number }
+  "home.needs.space.detail": { size: number }
   "home.picture.idle": { time: string | number }
   "home.picture.title": { title: string | number }
   "home.picture.used": { time: string | number; until: string | number }
@@ -7799,6 +7835,10 @@ export interface MessageArgs {
   "home.tap.refused.nothingToUndo": { name: string | number }
   "home.tap.refused.paused": { name: string | number }
   "home.tap.stale": { name: string | number }
+  "home.task.file": { path: string | number }
+  "home.task.uploadFailed": { name: string | number; reason: string | number }
+  "home.task.uploadNoPhone": { name: string | number }
+  "home.task.uploading": { name: string | number }
   "home.widget.earlier": { title: string | number }
   "home.widget.failing": { names: string | number }
   "home.widget.later": { title: string | number }
