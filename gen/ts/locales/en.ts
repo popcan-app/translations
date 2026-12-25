@@ -11,7 +11,7 @@ const messages: Messages = {
   "a11y.alerts.open": "Open the phone",
   "a11y.assist.done": "Assist is done",
   "a11y.assist.failed": "Assist stopped with an error",
-  "a11y.assist.off": "The agent is off or has no model. Turn it on under Agent.",
+  "a11y.assist.off": "The agent is off or has no model. Turn it on in Settings, Agents.",
   "a11y.assist.started": "Assist is working on it",
   "a11y.assist.stop": "Stop assist",
   "a11y.assist.stopped": "Assist stopped",

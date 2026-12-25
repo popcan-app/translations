@@ -7,7 +7,7 @@
   "alerts.open": "Open the phone",
   "assist.done": "Assist is done",
   "assist.failed": "Assist stopped with an error",
-  "assist.off": "The agent is off or has no model. Turn it on under Agent.",
+  "assist.off": "The agent is off or has no model. Turn it on in Settings, Agents.",
   "assist.started": "Assist is working on it",
   "assist.stop": "Stop assist",
   "assist.stopped": "Assist stopped",
