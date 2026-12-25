@@ -1591,6 +1591,7 @@ const messages: Messages = {
   "backups.restore.error.key": "The key does not open this backup.",
   "backups.restore.error.newer": "This backup was made by a newer Popcan. Update Popcan, then restore it. Nothing was staged.",
   "backups.restore.error.noSpace": "There is not enough free space on the server to restore this backup. Nothing was staged.",
+  "backups.restore.error.older": "This backup was made by an older Popcan, which this one cannot read. Nothing was staged.",
   "backups.restore.keyHint": "The key of this backup is not on this server. Paste the one you saved.",
   "backups.restore.keyLabel": "Backup key",
   "backups.restore.keyWrong": "The key is missing or does not open this backup.",

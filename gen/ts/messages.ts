@@ -1606,6 +1606,7 @@ export type MessageKey =
   | "backups.restore.error.key"
   | "backups.restore.error.newer"
   | "backups.restore.error.noSpace"
+  | "backups.restore.error.older"
   | "backups.restore.keyHint"
   | "backups.restore.keyLabel"
   | "backups.restore.keyWrong"
