@@ -4007,6 +4007,7 @@ const messages: Messages = {
   "settings.map.night.label": "Night work",
   "settings.map.notifications.about": "What reaches you",
   "settings.map.notifications.label": "Notifications",
+  "settings.map.paused": "Paused",
   "settings.map.popcan.about": "News, achievements and your ID",
   "settings.map.popcan.label": "popcan.app",
   "settings.map.rules.about": "Rare choices for all agents",

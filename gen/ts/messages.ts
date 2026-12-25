@@ -4022,6 +4022,7 @@ export type MessageKey =
   | "settings.map.night.label"
   | "settings.map.notifications.about"
   | "settings.map.notifications.label"
+  | "settings.map.paused"
   | "settings.map.popcan.about"
   | "settings.map.popcan.label"
   | "settings.map.rules.about"
