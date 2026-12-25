@@ -5609,6 +5609,8 @@ export type MessageKey =
   | "ui.commitList.emptyTitle"
   | "ui.commitList.loadMoreLabel"
   | "ui.commitList.notPushedLabel"
+  | "ui.composerPicker.label"
+  | "ui.composerPicker.triggerLabel"
   | "ui.confirmItsYou.cancelLabel"
   | "ui.confirmItsYou.confirmLabel"
   | "ui.confirmItsYou.passkeyLabel"
@@ -6079,6 +6081,8 @@ export type MessageKey =
   | "ui.modeSwitch.everydayLabel"
   | "ui.modeSwitch.modeLabel"
   | "ui.monthGrid.moreLabel"
+  | "ui.needsYouRow.answerLabel"
+  | "ui.needsYouStrip.title"
   | "ui.networkModeCard.direct.description"
   | "ui.networkModeCard.direct.label"
   | "ui.networkModeCard.offline.description"
@@ -6930,6 +6934,10 @@ export type MessageKey =
   | "ui.widgetLookMenu.toneLabels.plain"
   | "ui.widgetLookMenu.toneLabels.solid"
   | "ui.widgetLookMenu.toneLabels.tint"
+  | "ui.widgetMosaic.earlierLabel"
+  | "ui.widgetMosaic.laterLabel"
+  | "ui.widgetMosaic.movedLabel"
+  | "ui.widgetMosaic.removeLabel"
   | "ui.widgetUpdated.days"
   | "ui.widgetUpdated.hours"
   | "ui.widgetUpdated.justNow"
@@ -8180,6 +8188,7 @@ export interface MessageArgs {
   "ui.codeEditor.tooLongText": { maxLength: string | number }
   "ui.codeView.markLabel": { line: string | number; messages: string | number; severity: string | number }
   "ui.codeView.moreLines": { count: number }
+  "ui.composerPicker.triggerLabel": { label: string | number; value: string | number }
   "ui.contactCard.addToDevice": { device: string | number }
   "ui.contactCard.copy": { value: string | number }
   "ui.copyMoveDialog.confirm": { mode: "copy" | (string & {}) }
@@ -8280,6 +8289,7 @@ export interface MessageArgs {
   "ui.messageView.moreLabel": { count: string | number }
   "ui.messageView.openAttachmentLabel": { name: string | number }
   "ui.monthGrid.moreLabel": { count: string | number }
+  "ui.needsYouStrip.title": { count: number }
   "ui.newToken.createdTitle": { name: string | number }
   "ui.newToken.nameTooLong": { max: string | number }
   "ui.newsList.postCount": { count: number }
@@ -8417,6 +8427,10 @@ export interface MessageArgs {
   "ui.widgetFace.step": { at: string | number; total: string | number }
   "ui.widgetList.moreLabel": { hidden: string | number }
   "ui.widgetLookMenu.menuLabel": { title: string | number }
+  "ui.widgetMosaic.earlierLabel": { title: string | number }
+  "ui.widgetMosaic.laterLabel": { title: string | number }
+  "ui.widgetMosaic.movedLabel": { at: number; title: string | number; total: number }
+  "ui.widgetMosaic.removeLabel": { title: string | number }
   "ui.widgetUpdated.days": { count: string | number }
   "ui.widgetUpdated.hours": { count: string | number }
   "ui.widgetUpdated.minutes": { count: string | number }
