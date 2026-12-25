@@ -1,0 +1,13 @@
+{
+  "book.no": "Button that declines a booking somebody asks for.",
+  "book.yes": "Button that confirms a booking somebody asks for.",
+  "change.kept": "Heading of a folded list of rights a skill already has.",
+  "chat.hide": "Button that hides an answered request from the chat.",
+  "done.elsewhere": "{outcome} is a sentence such as 'You allowed it'; the owner answered in another window.",
+  "group.needs": "Heading of the messages that wait for the owner.",
+  "letter.line": "One line above a short message: {to} is the recipient, {from} the sender.",
+  "pay.to": "After a large amount; {name} is who gets the money.",
+  "pay.yes": "Button; {amount} is an amount with its currency.",
+  "until": "{time} is the time or the day and time when the request ends.",
+  "writes": "Above a quote; {who} is the agent, skill or program whose words follow."
+}

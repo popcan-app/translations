@@ -206,7 +206,6 @@
   "stage.reconnecting": "The phone's screen is reconnecting",
   "stage.waking": "The phone is starting",
   "time.extended": "It now waits until {time}",
-  "time.more": "More time",
   "time.noMore": "This request cannot wait any longer",
   "video.fullResolution": "Full resolution",
   "view.both": "Both",

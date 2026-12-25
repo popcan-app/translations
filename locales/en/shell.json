@@ -17,8 +17,6 @@
   "group.phoneSetup": "Phone setup",
   "group.tasks": "Tasks",
   "group.yours": "Yours",
-  "inbox.more": "{count, plural, one {# more needs you} other {# more need you}}",
-  "inbox.seeAll": "See all",
   "look.switch": "Switch to the {look} look",
   "lowSpace.text": "{free} of {total} free",
   "lowSpace.title": "Your server is running out of space",

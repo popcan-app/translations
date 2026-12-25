@@ -13,7 +13,6 @@
   "reader.field": "{label} is a form field's label, {type} its kind such as text, email or password",
   "screen.hint.idle": "Shown under the live phone screen while it has keyboard focus. {key} is a shortcut such as Ctrl+]",
   "shortcut.view": "Keyboard shortcut action: show the phone's screen as video or as text for a screen reader",
-  "time.more": "Button: let an approval or question wait longer for your answer",
   "voice.asleep": "Wake up is a voice command; keep it as the command in voice.command.wake",
   "voice.code.filled": "{from} is who sent the code, or none when it is not known. The code itself is never said",
   "voice.command.fillCode": "Voice command: types the newest one-time code from an SMS, mail or notification. Alternatives are separated by |",

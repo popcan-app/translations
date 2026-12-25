@@ -1,7 +1,4 @@
 {
-  "answered.verb": "Verb of the sentence '<who> chose <answer>'.",
-  "answered.who": "Subject of the sentence '<who> chose <answer>' shown after the user answers an agent question.",
-  "approval.footnote": "Security reassurance under an approval request: the AI model cannot approve its own actions.",
   "calendar.grid.week": "Accessible name of the week grid.",
   "calendar.nowAndNext.title": "Heading of a list showing the current and upcoming events.",
   "calls.line.calls": "Label of how incoming calls on this line are routed.",
@@ -11,12 +8,9 @@
   "contacts.access.levelLabel": "Accessible name of a permission picker: {label} is who and what, {level} the current permission.",
   "contacts.access.who": "Column header: who gets the permission (agent or app).",
   "contacts.sync.own": "Description of a device whose contacts are not merged with the others.",
-  "level.approval": "Badge on a notification where an agent waits for the user to allow or deny an action.",
-  "level.prompt": "Badge on a notification where an agent asks the user a question.",
   "open.app": "Button: starts the device if needed and opens the app that posted a notification that is gone.",
   "openChat": "Button that opens the agent chat in which this request was made.",
   "openSkill": "Button that opens the skill this change card is about.",
   "openTask": "Button that opens the scheduled task this notice is about.",
-  "stale.note": "Shown on a notification the app or the owner removed from the device.",
   "thread.sentBy": "Sender label of a reply the user sent through the panel."
 }

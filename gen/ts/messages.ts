@@ -225,7 +225,6 @@ export type MessageKey =
   | "a11y.stage.reconnecting"
   | "a11y.stage.waking"
   | "a11y.time.extended"
-  | "a11y.time.more"
   | "a11y.time.noMore"
   | "a11y.video.fullResolution"
   | "a11y.view.both"
@@ -2660,6 +2659,8 @@ export type MessageKey =
   | "cards.signin.missing"
   | "cards.signin.note"
   | "cards.signin.open"
+  | "cards.signin.save"
+  | "cards.signin.saveNote"
   | "cards.signin.show"
   | "cards.signin.someone"
   | "cards.signin.submit"
@@ -3050,8 +3051,6 @@ export type MessageKey =
   | "home.greeting.evening"
   | "home.greeting.morning"
   | "home.hidden.title"
-  | "home.needs.answered"
-  | "home.needs.chosen"
   | "home.needs.key.broken"
   | "home.needs.key.brokenDetail"
   | "home.needs.key.detail"
@@ -3060,10 +3059,6 @@ export type MessageKey =
   | "home.needs.key.saved"
   | "home.needs.key.show"
   | "home.needs.key.title"
-  | "home.needs.more"
-  | "home.needs.none"
-  | "home.needs.open"
-  | "home.needs.replied"
   | "home.needs.space.action"
   | "home.needs.space.detail"
   | "home.phone.off"
@@ -3165,16 +3160,7 @@ export type MessageKey =
   | "hostingp.plan.size"
   | "hostingp.promo"
   | "hostingp.refresh"
-  | "inbox.action.sent"
   | "inbox.action.unavailable"
-  | "inbox.answered.verb"
-  | "inbox.answered.who"
-  | "inbox.approval.allowAlways"
-  | "inbox.approval.allowedAlways"
-  | "inbox.approval.allowedOnce"
-  | "inbox.approval.denied"
-  | "inbox.approval.expired"
-  | "inbox.approval.footnote"
   | "inbox.calendar.grid.week"
   | "inbox.calendar.nav.next"
   | "inbox.calendar.nav.previous"
@@ -3259,20 +3245,12 @@ export type MessageKey =
   | "inbox.day.earlier"
   | "inbox.day.today"
   | "inbox.day.yesterday"
-  | "inbox.detail.empty.description"
-  | "inbox.detail.empty.title"
   | "inbox.detail.label"
   | "inbox.error"
   | "inbox.filter.agents"
   | "inbox.filter.apps"
   | "inbox.filter.label"
   | "inbox.filter.needsYou"
-  | "inbox.level.approval"
-  | "inbox.level.prompt"
-  | "inbox.level.reply"
-  | "inbox.level.signin"
-  | "inbox.list.empty.description"
-  | "inbox.list.empty.title"
   | "inbox.list.label"
   | "inbox.mail.title"
   | "inbox.markAllRead"
@@ -3307,10 +3285,6 @@ export type MessageKey =
   | "inbox.reply.note"
   | "inbox.reply.offNote"
   | "inbox.reply.placeholder"
-  | "inbox.settings"
-  | "inbox.stale.note"
-  | "inbox.status"
-  | "inbox.subtitle"
   | "inbox.thread.label"
   | "inbox.thread.sentBy"
   | "inbox.title"
@@ -4371,6 +4345,153 @@ export type MessageKey =
   | "pages.waiting.failed"
   | "pages.waiting.params"
   | "pages.waiting.title"
+  | "requests.about.calendar.free"
+  | "requests.about.calendar.unread"
+  | "requests.about.deletes"
+  | "requests.about.instructions"
+  | "requests.about.offline"
+  | "requests.about.visitors"
+  | "requests.allow"
+  | "requests.always.agent"
+  | "requests.always.changeLink"
+  | "requests.always.said"
+  | "requests.always.skill"
+  | "requests.always.skillSaid"
+  | "requests.answer.close"
+  | "requests.answer.no"
+  | "requests.answer.open"
+  | "requests.answer.other"
+  | "requests.answer.own"
+  | "requests.answer.read"
+  | "requests.bell.empty"
+  | "requests.bell.label"
+  | "requests.bell.seeAll"
+  | "requests.bell.seeCount"
+  | "requests.bell.space"
+  | "requests.bell.spaceAction"
+  | "requests.bell.title"
+  | "requests.bell.unread"
+  | "requests.book.no"
+  | "requests.book.yes"
+  | "requests.change.code"
+  | "requests.change.kept"
+  | "requests.change.new"
+  | "requests.change.noNew"
+  | "requests.chat.else"
+  | "requests.chat.hide"
+  | "requests.deny"
+  | "requests.details"
+  | "requests.done.allowed"
+  | "requests.done.always"
+  | "requests.done.answered"
+  | "requests.done.booked"
+  | "requests.done.denied"
+  | "requests.done.deniedAt"
+  | "requests.done.elsewhere"
+  | "requests.done.expired"
+  | "requests.done.expiredAt"
+  | "requests.done.failed"
+  | "requests.done.mark"
+  | "requests.done.nothing"
+  | "requests.done.openMail"
+  | "requests.done.openTalk"
+  | "requests.done.paid"
+  | "requests.done.paidAny"
+  | "requests.done.replied"
+  | "requests.done.sending"
+  | "requests.done.sent"
+  | "requests.done.signedIn"
+  | "requests.done.signedInText"
+  | "requests.done.withdrawn"
+  | "requests.done.withdrawnText"
+  | "requests.done.your"
+  | "requests.group.needs"
+  | "requests.home.empty"
+  | "requests.home.more"
+  | "requests.inbox.choose"
+  | "requests.inbox.chooseText"
+  | "requests.inbox.empty"
+  | "requests.inbox.emptyNeeds"
+  | "requests.inbox.emptyNeedsText"
+  | "requests.inbox.emptyText"
+  | "requests.inbox.failed"
+  | "requests.inbox.failedText"
+  | "requests.inbox.gone"
+  | "requests.inbox.goneText"
+  | "requests.inbox.loading"
+  | "requests.inbox.more"
+  | "requests.inbox.mute"
+  | "requests.inbox.muteLoss"
+  | "requests.inbox.status"
+  | "requests.inbox.statusQuiet"
+  | "requests.letter.from"
+  | "requests.letter.line"
+  | "requests.letter.to"
+  | "requests.more.time"
+  | "requests.note.gone"
+  | "requests.note.off"
+  | "requests.note.reply"
+  | "requests.note.sent"
+  | "requests.note.starting"
+  | "requests.note.turnOn"
+  | "requests.pay.any"
+  | "requests.pay.anyNote"
+  | "requests.pay.day"
+  | "requests.pay.limit"
+  | "requests.pay.no"
+  | "requests.pay.to"
+  | "requests.pay.unknown"
+  | "requests.pay.yes"
+  | "requests.place.app"
+  | "requests.place.bell"
+  | "requests.place.change"
+  | "requests.place.chat"
+  | "requests.place.client"
+  | "requests.place.code"
+  | "requests.place.home"
+  | "requests.place.inbox"
+  | "requests.place.panel"
+  | "requests.place.setting"
+  | "requests.place.task"
+  | "requests.place.voice"
+  | "requests.prefs.always"
+  | "requests.prefs.close"
+  | "requests.prefs.muted"
+  | "requests.prefs.mutedHint"
+  | "requests.prefs.mutedNone"
+  | "requests.prefs.notify"
+  | "requests.prefs.open"
+  | "requests.prefs.title"
+  | "requests.refused.text"
+  | "requests.refused.title"
+  | "requests.send.answer"
+  | "requests.send.no"
+  | "requests.send.people"
+  | "requests.send.yes"
+  | "requests.signin.changed"
+  | "requests.signin.changedText"
+  | "requests.signin.how"
+  | "requests.signin.no"
+  | "requests.signin.once"
+  | "requests.signin.onceText"
+  | "requests.signin.open"
+  | "requests.signin.other"
+  | "requests.signin.phone"
+  | "requests.signin.phoneDone"
+  | "requests.signin.phoneEffect"
+  | "requests.signin.phoneNow"
+  | "requests.signin.phoneText"
+  | "requests.signin.phoneThanks"
+  | "requests.signin.phoneThanksText"
+  | "requests.signin.save"
+  | "requests.signin.saveText"
+  | "requests.signin.savedEffect"
+  | "requests.signin.yes"
+  | "requests.unsent.text"
+  | "requests.unsent.title"
+  | "requests.until"
+  | "requests.voice"
+  | "requests.writes"
   | "settings.about.licences.label"
   | "settings.about.licences.parts"
   | "settings.about.support.label"
@@ -6015,8 +6136,6 @@ export type MessageKey =
   | "shell.group.phoneSetup"
   | "shell.group.tasks"
   | "shell.group.yours"
-  | "shell.inbox.more"
-  | "shell.inbox.seeAll"
   | "shell.look.switch"
   | "shell.lowSpace.text"
   | "shell.lowSpace.title"
@@ -6060,8 +6179,6 @@ export type MessageKey =
   | "signin.gone.title"
   | "signin.http"
   | "signin.note"
-  | "signin.saved.title"
-  | "signin.subtitle"
   | "signin.title"
   | "skillsp.app"
   | "skillsp.artifacts.about"
@@ -9658,9 +9775,6 @@ export interface MessageArgs {
   "home.greeting.afternoon": { name: "none" | (string & {}) }
   "home.greeting.evening": { name: "none" | (string & {}) }
   "home.greeting.morning": { name: "none" | (string & {}) }
-  "home.needs.chosen": { answer: string | number }
-  "home.needs.more": { count: number }
-  "home.needs.open": { title: string | number }
   "home.needs.space.detail": { size: number }
   "home.picture.idle": { time: string | number }
   "home.picture.title": { title: string | number }
@@ -9695,7 +9809,6 @@ export interface MessageArgs {
   "hostingp.plan.perHour": { price: string | number }
   "hostingp.plan.perYear": { price: string | number }
   "hostingp.plan.size": { size: number }
-  "inbox.action.sent": { action: string | number; device: string | number }
   "inbox.action.unavailable": { device: string | number }
   "inbox.calendar.status": { calendars: number; events: number }
   "inbox.calls.history.callBack": { name: string | number }
@@ -9712,8 +9825,6 @@ export interface MessageArgs {
   "inbox.reply.note": { device: string | number }
   "inbox.reply.offNote": { device: string | number }
   "inbox.reply.placeholder": { app: string | number }
-  "inbox.stale.note": { device: string | number }
-  "inbox.status": { needs: number; unread: number }
   "inbox.thread.label": { app: string | number }
   "internet.dns.blocking.allow.count": { count: number }
   "internet.dns.blocking.lists.summary": { domains: number; lists: number }
@@ -9905,6 +10016,44 @@ export interface MessageArgs {
   "pages.shared.warning.sends": { name: string | number }
   "pages.shared.warning.unasked": { name: string | number }
   "pages.status": { count: number }
+  "requests.bell.seeCount": { count: number }
+  "requests.bell.space": { free: string | number }
+  "requests.bell.title": { count: number }
+  "requests.bell.unread": { count: number }
+  "requests.change.kept": { count: number }
+  "requests.done.deniedAt": { time: string | number }
+  "requests.done.elsewhere": { outcome: string | number }
+  "requests.done.expiredAt": { time: string | number }
+  "requests.done.paid": { amount: string | number }
+  "requests.done.your": { answer: string | number }
+  "requests.home.more": { count: number }
+  "requests.inbox.mute": { name: string | number }
+  "requests.inbox.status": { needs: number; unread: number }
+  "requests.inbox.statusQuiet": { unread: number }
+  "requests.letter.line": { from: string | number; to: string | number }
+  "requests.note.sent": { action: string | number }
+  "requests.pay.day": { limit: string | number; spent: string | number }
+  "requests.pay.limit": { limit: string | number }
+  "requests.pay.to": { name: string | number }
+  "requests.pay.yes": { amount: string | number }
+  "requests.place.app": { time: string | number }
+  "requests.place.bell": { time: string | number }
+  "requests.place.change": { time: string | number }
+  "requests.place.chat": { time: string | number }
+  "requests.place.client": { time: string | number }
+  "requests.place.code": { time: string | number }
+  "requests.place.home": { time: string | number }
+  "requests.place.inbox": { time: string | number }
+  "requests.place.panel": { time: string | number }
+  "requests.place.setting": { time: string | number }
+  "requests.place.task": { time: string | number }
+  "requests.place.voice": { time: string | number }
+  "requests.prefs.always": { count: number }
+  "requests.send.people": { count: number }
+  "requests.signin.savedEffect": { name: string | number }
+  "requests.until": { time: string | number }
+  "requests.voice": { code: string | number }
+  "requests.writes": { who: string | number }
   "settings.access.count": { count: number }
   "settings.access.ends": { date: string | number }
   "settings.access.endsUnused": { date: string | number }
@@ -10127,7 +10276,6 @@ export interface MessageArgs {
   "shell.count.skills": { count: number }
   "shell.count.tasks": { count: number }
   "shell.count.wallet": { count: number }
-  "shell.inbox.more": { count: number }
   "shell.look.switch": { look: string | number }
   "shell.lowSpace.text": { free: string | number; total: string | number }
   "skillsp.artifacts.delete.title": { name: string | number }
