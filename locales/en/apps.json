@@ -277,7 +277,7 @@
   "phone.failedText": "Start it again. Your apps and their data are safe.",
   "phone.fault.engine": "The container engine did not start the phone or does not answer.",
   "phone.fault.exited": "The phone stopped by itself with exit code {code}.",
-  "phone.fault.host": "This server has no binder devices for the phone. Run install.sh again.",
+  "phone.fault.host": "This server has no binder devices for the phone. The host checks in Settings say how to mend that.",
   "phone.fault.lines": "Last lines the phone wrote",
   "phone.fault.memory": "The phone used up its memory and was stopped.",
   "phone.fault.refused": "The container engine says: {reason}",
