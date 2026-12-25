@@ -2044,6 +2044,21 @@ export type MessageKey =
   | "callsp.call.note"
   | "callsp.call.number"
   | "callsp.call.when"
+  | "callsp.delete.all"
+  | "callsp.delete.allText"
+  | "callsp.delete.busy"
+  | "callsp.delete.call"
+  | "callsp.delete.callText"
+  | "callsp.delete.forGood"
+  | "callsp.delete.hidden"
+  | "callsp.delete.messages"
+  | "callsp.delete.messagesText"
+  | "callsp.delete.onlyCalls"
+  | "callsp.delete.onlyMessages"
+  | "callsp.delete.recordedText"
+  | "callsp.delete.talk"
+  | "callsp.delete.voicemail"
+  | "callsp.delete.what"
   | "callsp.dial.action"
   | "callsp.dial.title"
   | "callsp.dock.agent"
@@ -2114,6 +2129,27 @@ export type MessageKey =
   | "callsp.dock.voicemail"
   | "callsp.dock.waitCall"
   | "callsp.error"
+  | "callsp.foot.blocked.text"
+  | "callsp.foot.blocked.title"
+  | "callsp.foot.blocking"
+  | "callsp.foot.draft"
+  | "callsp.foot.draftAgain"
+  | "callsp.foot.drafted"
+  | "callsp.foot.drafting"
+  | "callsp.foot.from"
+  | "callsp.foot.hidden.text"
+  | "callsp.foot.hidden.title"
+  | "callsp.foot.message"
+  | "callsp.foot.noSms.extension"
+  | "callsp.foot.noSms.other"
+  | "callsp.foot.noSms.text"
+  | "callsp.foot.noSms.title"
+  | "callsp.foot.paused.action"
+  | "callsp.foot.paused.text"
+  | "callsp.foot.paused.title"
+  | "callsp.foot.placeholder"
+  | "callsp.foot.send"
+  | "callsp.foot.unblock"
   | "callsp.history.noticeFailed"
   | "callsp.history.recording"
   | "callsp.history.side.label"
@@ -2121,10 +2157,39 @@ export type MessageKey =
   | "callsp.keep.days"
   | "callsp.keep.hint"
   | "callsp.keep.label"
+  | "callsp.kind.blocked"
+  | "callsp.kind.failed"
+  | "callsp.kind.in"
+  | "callsp.kind.missed"
+  | "callsp.kind.number"
+  | "callsp.kind.out"
+  | "callsp.kind.voice"
+  | "callsp.kind.voicemail"
   | "callsp.line.noAccount"
   | "callsp.line.noVoice"
   | "callsp.line.panel"
   | "callsp.line.panelVoicemail"
+  | "callsp.lure.block"
+  | "callsp.lure.text"
+  | "callsp.lure.title"
+  | "callsp.new.contacts"
+  | "callsp.new.cost.premium"
+  | "callsp.new.cost.satellite"
+  | "callsp.new.cost.shared"
+  | "callsp.new.cost.short"
+  | "callsp.new.emergency"
+  | "callsp.new.from"
+  | "callsp.new.invalid"
+  | "callsp.new.keypad.hide"
+  | "callsp.new.keypad.show"
+  | "callsp.new.message"
+  | "callsp.new.neither"
+  | "callsp.new.noCalls"
+  | "callsp.new.noSms"
+  | "callsp.new.nobody"
+  | "callsp.new.other"
+  | "callsp.new.title"
+  | "callsp.new.to"
   | "callsp.noVoice"
   | "callsp.note.agent"
   | "callsp.note.blocked"
@@ -2167,8 +2232,53 @@ export type MessageKey =
   | "callsp.outgoing.auto"
   | "callsp.outgoing.description"
   | "callsp.outgoing.label"
+  | "callsp.preview.code"
+  | "callsp.preview.failed"
+  | "callsp.preview.lure"
+  | "callsp.preview.partial"
+  | "callsp.preview.spam"
+  | "callsp.preview.unsure"
+  | "callsp.preview.you"
+  | "callsp.recent.allLines"
+  | "callsp.recent.back"
+  | "callsp.recent.choose.description"
+  | "callsp.recent.choose.title"
+  | "callsp.recent.empty.description"
+  | "callsp.recent.empty.title"
+  | "callsp.recent.error.description"
+  | "callsp.recent.error.title"
+  | "callsp.recent.filter.all"
+  | "callsp.recent.filter.blocked"
+  | "callsp.recent.filter.missed"
+  | "callsp.recent.filter.remove"
+  | "callsp.recent.filter.task"
+  | "callsp.recent.filter.unread"
+  | "callsp.recent.filter.voicemail"
+  | "callsp.recent.hidden"
+  | "callsp.recent.list"
+  | "callsp.recent.more"
+  | "callsp.recent.noLine.action"
+  | "callsp.recent.noLine.description"
+  | "callsp.recent.noLine.note"
+  | "callsp.recent.noLine.title"
+  | "callsp.recent.noMatch.description"
+  | "callsp.recent.noMatch.title"
+  | "callsp.recent.none.description"
+  | "callsp.recent.none.title"
+  | "callsp.recent.onLine"
+  | "callsp.recent.search.label"
+  | "callsp.recent.search.placeholder"
+  | "callsp.recent.show"
+  | "callsp.recent.showAll"
+  | "callsp.recent.unread"
+  | "callsp.recent.waits"
+  | "callsp.record.both"
   | "callsp.record.every"
+  | "callsp.record.label"
   | "callsp.record.manual"
+  | "callsp.record.playFrom"
+  | "callsp.record.position"
+  | "callsp.record.positionText"
   | "callsp.record.waits"
   | "callsp.search.empty"
   | "callsp.search.label"
@@ -2186,11 +2296,54 @@ export type MessageKey =
   | "callsp.sip.network.invalid"
   | "callsp.sip.network.sound"
   | "callsp.sip.network.soundHint"
+  | "callsp.spam.text"
+  | "callsp.spam.textCall"
+  | "callsp.spam.title"
   | "callsp.start.after"
   | "callsp.start.afterHint"
   | "callsp.start.label"
   | "callsp.start.once"
   | "callsp.start.onceHint"
+  | "callsp.talk.addContact"
+  | "callsp.talk.block"
+  | "callsp.talk.call"
+  | "callsp.talk.callName"
+  | "callsp.talk.contactName"
+  | "callsp.talk.delete"
+  | "callsp.talk.error"
+  | "callsp.talk.first.description"
+  | "callsp.talk.first.title"
+  | "callsp.talk.gone.description"
+  | "callsp.talk.gone.title"
+  | "callsp.talk.markUnread"
+  | "callsp.talk.menu.deleteCall"
+  | "callsp.talk.menu.deleteRecorded"
+  | "callsp.talk.menu.deleteVoicemail"
+  | "callsp.talk.menu.text"
+  | "callsp.talk.menu.textAgain"
+  | "callsp.talk.more"
+  | "callsp.talk.new"
+  | "callsp.talk.newAction"
+  | "callsp.talk.newer"
+  | "callsp.talk.note.agent"
+  | "callsp.talk.note.answered"
+  | "callsp.talk.note.blocked"
+  | "callsp.talk.note.cancelled"
+  | "callsp.talk.note.declined"
+  | "callsp.talk.note.now"
+  | "callsp.talk.note.number"
+  | "callsp.talk.note.spam"
+  | "callsp.talk.note.task"
+  | "callsp.talk.note.taskLink"
+  | "callsp.talk.note.voice"
+  | "callsp.talk.openContact"
+  | "callsp.talk.refused"
+  | "callsp.talk.sendAgain"
+  | "callsp.talk.title"
+  | "callsp.talk.today"
+  | "callsp.talk.unblock"
+  | "callsp.talk.unsure"
+  | "callsp.talk.yesterday"
   | "callsp.text.away"
   | "callsp.text.confirm"
   | "callsp.text.hint"
@@ -2201,6 +2354,8 @@ export type MessageKey =
   | "callsp.text.unset"
   | "callsp.transcript.again"
   | "callsp.transcript.againConfirm"
+  | "callsp.transcript.againText"
+  | "callsp.transcript.againTitle"
   | "callsp.transcript.ask"
   | "callsp.transcript.both"
   | "callsp.transcript.byModel"
@@ -2224,6 +2379,7 @@ export type MessageKey =
   | "callsp.transcript.silent"
   | "callsp.transcript.them"
   | "callsp.transcript.waiting"
+  | "callsp.transcript.whole"
   | "callsp.transcript.writing"
   | "callsp.transcript.you"
   | "callsp.trunk.addExtension"
@@ -2276,32 +2432,100 @@ export type MessageKey =
   | "callsp.trunk.title"
   | "callsp.voicemail.description"
   | "callsp.wait.action"
+  | "callsp.wait.again"
   | "callsp.wait.answered"
   | "callsp.wait.call"
+  | "callsp.wait.calls.notAnswered"
+  | "callsp.wait.calls.notRecorded"
+  | "callsp.wait.calls.pause"
+  | "callsp.wait.calls.play"
+  | "callsp.wait.callsTitle"
   | "callsp.wait.cancel"
+  | "callsp.wait.code.another"
   | "callsp.wait.code.copy"
+  | "callsp.wait.code.for"
+  | "callsp.wait.code.forTask"
   | "callsp.wait.code.label"
+  | "callsp.wait.code.over"
   | "callsp.wait.code.send"
   | "callsp.wait.code.sent"
+  | "callsp.wait.copyNumber"
+  | "callsp.wait.copyOwn"
   | "callsp.wait.done"
+  | "callsp.wait.ended.text"
+  | "callsp.wait.extension"
   | "callsp.wait.from.hint"
   | "callsp.wait.from.invalid"
   | "callsp.wait.from.label"
   | "callsp.wait.full"
+  | "callsp.wait.give"
+  | "callsp.wait.gone.description"
+  | "callsp.wait.gone.title"
   | "callsp.wait.hidden"
+  | "callsp.wait.hiddenNumber"
   | "callsp.wait.hint"
+  | "callsp.wait.left"
+  | "callsp.wait.live.answered"
+  | "callsp.wait.live.listening"
+  | "callsp.wait.live.taken"
   | "callsp.wait.mode.label"
   | "callsp.wait.mode.number"
   | "callsp.wait.mode.numberHint"
+  | "callsp.wait.mode.numberText"
   | "callsp.wait.mode.unknown"
   | "callsp.wait.mode.unknownHint"
+  | "callsp.wait.mode.unknownText"
   | "callsp.wait.mode.voice"
   | "callsp.wait.mode.voiceHint"
+  | "callsp.wait.mode.voiceText"
+  | "callsp.wait.new.from"
+  | "callsp.wait.new.note"
+  | "callsp.wait.new.text"
+  | "callsp.wait.new.title"
+  | "callsp.wait.next.number"
+  | "callsp.wait.next.unknown"
+  | "callsp.wait.next.voice"
+  | "callsp.wait.number.none"
+  | "callsp.wait.number.own"
+  | "callsp.wait.number.task"
   | "callsp.wait.open"
+  | "callsp.wait.over.again"
+  | "callsp.wait.over.refuse"
+  | "callsp.wait.over.waited"
+  | "callsp.wait.ownNote"
+  | "callsp.wait.place.from"
+  | "callsp.wait.place.line"
+  | "callsp.wait.place.task"
+  | "callsp.wait.ring.answers"
+  | "callsp.wait.ring.inNumber"
+  | "callsp.wait.ring.silent"
+  | "callsp.wait.row.site"
+  | "callsp.wait.row.task"
+  | "callsp.wait.row.you"
+  | "callsp.wait.sent.others"
+  | "callsp.wait.sent.site"
+  | "callsp.wait.sent.task"
   | "callsp.wait.start"
+  | "callsp.wait.stop.ends"
+  | "callsp.wait.stop.keeps"
+  | "callsp.wait.stopAction"
+  | "callsp.wait.take"
+  | "callsp.wait.takeNote"
   | "callsp.wait.task"
   | "callsp.wait.taskSite"
+  | "callsp.wait.timeLeft"
   | "callsp.wait.title"
+  | "callsp.wait.view.ended"
+  | "callsp.wait.view.hidden"
+  | "callsp.wait.view.in"
+  | "callsp.wait.view.listening"
+  | "callsp.wait.view.none"
+  | "callsp.wait.view.number"
+  | "callsp.wait.view.over"
+  | "callsp.wait.view.ringing"
+  | "callsp.wait.view.sent"
+  | "callsp.wait.view.taken"
+  | "callsp.wait.view.waiting"
   | "cards.asOf"
   | "cards.ask.allow"
   | "cards.ask.allowed"
@@ -2560,6 +2784,28 @@ export type MessageKey =
   | "contacts.label.workMobile"
   | "contacts.label.workPager"
   | "contacts.new.title"
+  | "contacts.person.call"
+  | "contacts.person.callValue"
+  | "contacts.person.copy"
+  | "contacts.person.delete"
+  | "contacts.person.deleteText"
+  | "contacts.person.edit"
+  | "contacts.person.email"
+  | "contacts.person.from"
+  | "contacts.person.fromLine"
+  | "contacts.person.labels"
+  | "contacts.person.message"
+  | "contacts.person.messageValue"
+  | "contacts.person.more"
+  | "contacts.person.noNumber"
+  | "contacts.person.note"
+  | "contacts.person.onLine"
+  | "contacts.person.push"
+  | "contacts.person.reach"
+  | "contacts.person.same"
+  | "contacts.person.talks"
+  | "contacts.person.talksNone"
+  | "contacts.person.write"
   | "contacts.pick.description"
   | "contacts.pick.favorites"
   | "contacts.pick.favoritesHint"
@@ -8751,16 +8997,38 @@ export interface MessageArgs {
   "calendar.open.noApp": { device: string | number }
   "calendar.phone.use": { account: string | number; name: string | number }
   "calendar.status": { calendars: number; events: number }
+  "callsp.delete.allText": { count: number }
+  "callsp.delete.callText": { kind: string | number; time: string | number }
+  "callsp.delete.messagesText": { count: number }
+  "callsp.delete.onlyCalls": { count: number }
+  "callsp.delete.onlyMessages": { count: number }
+  "callsp.delete.recordedText": { kind: string | number; time: string | number }
+  "callsp.delete.talk": { name: string | number }
   "callsp.dock.agentSite": { site: string | number }
   "callsp.dock.confirm.premium": { number: string | number }
   "callsp.dock.confirm.satellite": { number: string | number }
   "callsp.dock.confirm.shared": { number: string | number }
   "callsp.dock.confirm.short": { number: string | number }
   "callsp.dock.elsewhereName": { device: string | number }
+  "callsp.foot.from": { line: string | number }
+  "callsp.foot.message": { name: string | number }
   "callsp.history.recording": { name: string | number }
   "callsp.keep.days": { count: number }
   "callsp.notice.on": { phrase: string | number }
+  "callsp.preview.failed": { text: string | number }
+  "callsp.preview.partial": { text: string | number }
+  "callsp.preview.unsure": { text: string | number }
+  "callsp.preview.you": { text: string | number }
+  "callsp.recent.filter.remove": { name: string | number }
+  "callsp.record.label": { kind: string | number; time: string | number }
+  "callsp.record.playFrom": { time: string | number }
+  "callsp.record.position": { label: string | number }
+  "callsp.record.positionText": { duration: string | number; position: string | number }
   "callsp.sip.check.media": { port: string | number }
+  "callsp.talk.callName": { name: string | number }
+  "callsp.talk.first.title": { name: string | number }
+  "callsp.talk.more": { name: string | number }
+  "callsp.talk.note.task": { task: string | number }
   "callsp.text.away": { address: string | number }
   "callsp.text.confirm": { address: string | number }
   "callsp.text.local": { address: string | number }
@@ -8770,7 +9038,19 @@ export interface MessageArgs {
   "callsp.trunk.removeConfirm": { name: string | number }
   "callsp.trunk.since": { when: string | number }
   "callsp.wait.call": { time: string | number }
+  "callsp.wait.calls.play": { time: string | number }
+  "callsp.wait.code.for": { site: string | number }
+  "callsp.wait.left": { time: string | number }
   "callsp.wait.open": { line: string | number; time: string | number }
+  "callsp.wait.over.waited": { line: string | number }
+  "callsp.wait.place.from": { number: string | number }
+  "callsp.wait.place.line": { line: string | number }
+  "callsp.wait.place.task": { line: string | number; task: string | number }
+  "callsp.wait.ring.answers": { seconds: number }
+  "callsp.wait.row.site": { line: string | number; site: string | number }
+  "callsp.wait.row.task": { line: string | number }
+  "callsp.wait.row.you": { line: string | number }
+  "callsp.wait.sent.site": { site: string | number }
   "callsp.wait.taskSite": { site: string | number }
   "cards.asOf": { time: string | number }
   "cards.ask.asks": { who: string | number }
@@ -8825,6 +9105,15 @@ export interface MessageArgs {
   "contacts.dup.merged": { name: string | number }
   "contacts.dup.notice": { name: string | number }
   "contacts.files.imported": { added: string | number; updated: string | number }
+  "contacts.person.callValue": { number: string | number }
+  "contacts.person.copy": { value: string | number }
+  "contacts.person.fromLine": { line: string | number }
+  "contacts.person.messageValue": { number: string | number }
+  "contacts.person.more": { name: string | number }
+  "contacts.person.onLine": { line: string | number }
+  "contacts.person.same": { name: string | number }
+  "contacts.person.talksNone": { name: string | number }
+  "contacts.person.write": { address: string | number }
   "contacts.pick.description": { device: string | number }
   "contacts.pick.title": { app: string | number }
   "contacts.push.done": { device: string | number }
