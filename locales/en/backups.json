@@ -237,6 +237,7 @@
   "restore.confirm": "Restore",
   "restore.error.damaged": "The file of this backup is damaged. Nothing was changed. Try another one.",
   "restore.error.failed": "Something went wrong while preparing it. Nothing was changed.",
+  "restore.error.interrupted": "Popcan was restarted before the backup was ready. Nothing was changed. Restore it again.",
   "restore.error.key": "The key does not open this backup. Nothing was changed.",
   "restore.error.newer": "This backup was made by a newer Popcan. Update Popcan, then restore it. Nothing was changed.",
   "restore.error.noSpace": "There is not enough free space on the server to restore this backup. Nothing was changed.",
