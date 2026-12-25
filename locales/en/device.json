@@ -5,7 +5,7 @@
   "keyboard.name": "Popcan keyboard",
   "passkeys.name": "Popcan passkeys",
   "passkeys.passkey": "Passkey",
-  "permission.fakeSignature.description": "Lets the app make other apps see a signing certificate it names in its fake-signature meta-data. Granted only from the portal.",
+  "permission.fakeSignature.description": "Lets the Google services built into this phone show other apps the certificate those apps expect. No other app can use it.",
   "permission.fakeSignature.label": "report a different package signature",
   "recents.clearAll": "Clear all",
   "recents.empty": "No recent apps"

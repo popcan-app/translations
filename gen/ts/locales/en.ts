@@ -2160,7 +2160,7 @@ const messages: Messages = {
   "device.keyboard.name": "Popcan keyboard",
   "device.passkeys.name": "Popcan passkeys",
   "device.passkeys.passkey": "Passkey",
-  "device.permission.fakeSignature.description": "Lets the app make other apps see a signing certificate it names in its fake-signature meta-data. Granted only from the portal.",
+  "device.permission.fakeSignature.description": "Lets the Google services built into this phone show other apps the certificate those apps expect. No other app can use it.",
   "device.permission.fakeSignature.label": "report a different package signature",
   "device.recents.clearAll": "Clear all",
   "device.recents.empty": "No recent apps",
