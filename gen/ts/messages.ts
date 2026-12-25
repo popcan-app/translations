@@ -808,6 +808,9 @@ export type MessageKey =
   | "app.planned"
   | "app.todoExternal"
   | "app.unavailable"
+  | "app.when.day"
+  | "app.when.today"
+  | "app.when.yesterday"
   | "approvals.answer.ask"
   | "approvals.answer.never"
   | "approvals.answer.yes"
@@ -4250,20 +4253,38 @@ export type MessageKey =
   | "pages.ask.new"
   | "pages.ask.plain"
   | "pages.ask.question"
+  | "pages.ask.repair"
   | "pages.ask.send"
+  | "pages.ask.visitors"
   | "pages.ask.withRows"
-  | "pages.back"
   | "pages.capture.noCode"
   | "pages.capture.picture"
-  | "pages.card.drawn"
-  | "pages.card.failing"
-  | "pages.card.never"
   | "pages.empty.description"
+  | "pages.empty.idea.basket"
+  | "pages.empty.idea.parcels"
+  | "pages.empty.idea.prompt"
+  | "pages.empty.idea.spent"
   | "pages.empty.title"
   | "pages.gone"
+  | "pages.own.cover.new"
+  | "pages.own.error.ask"
+  | "pages.own.error.old"
+  | "pages.own.error.reason"
+  | "pages.own.error.skill"
+  | "pages.own.error.title"
+  | "pages.own.failed.about"
+  | "pages.own.failed.title"
+  | "pages.own.lead"
+  | "pages.own.state.failed"
+  | "pages.own.state.new"
+  | "pages.own.state.ok"
+  | "pages.own.state.paused"
+  | "pages.own.title"
+  | "pages.own.updated"
+  | "pages.own.waiting"
   | "pages.params.bad"
   | "pages.paused.description"
-  | "pages.paused.tag"
+  | "pages.paused.title"
   | "pages.pick.clear"
   | "pages.pick.count"
   | "pages.pick.first"
@@ -4278,68 +4299,211 @@ export type MessageKey =
   | "pages.pressed.lost"
   | "pages.pressed.started"
   | "pages.pressed.waiting"
-  | "pages.shared.cannotSend"
-  | "pages.shared.changed"
+  | "pages.shared.address.about"
+  | "pages.shared.address.later"
+  | "pages.shared.address.open"
+  | "pages.shared.address.title"
+  | "pages.shared.ask.hint"
+  | "pages.shared.ask.label"
+  | "pages.shared.ask.now.about"
+  | "pages.shared.ask.now.do"
+  | "pages.shared.ask.now.look"
+  | "pages.shared.ask.now.rights"
+  | "pages.shared.ask.now.title"
+  | "pages.shared.ask.off"
+  | "pages.shared.ask.on"
+  | "pages.shared.count"
+  | "pages.shared.done.asks"
   | "pages.shared.done.close"
-  | "pages.shared.done.link"
+  | "pages.shared.done.copied"
+  | "pages.shared.done.copy"
+  | "pages.shared.done.follows"
+  | "pages.shared.done.later"
+  | "pages.shared.done.once"
+  | "pages.shared.done.readable"
+  | "pages.shared.done.said"
+  | "pages.shared.done.secret"
+  | "pages.shared.done.status"
   | "pages.shared.done.title"
-  | "pages.shared.form.create"
+  | "pages.shared.empty.about"
+  | "pages.shared.empty.ask"
+  | "pages.shared.empty.title"
+  | "pages.shared.end.ask"
+  | "pages.shared.end.confirm"
+  | "pages.shared.end.last"
+  | "pages.shared.end.others"
+  | "pages.shared.failed.about"
+  | "pages.shared.failed.title"
+  | "pages.shared.flow.back"
+  | "pages.shared.flow.continue"
+  | "pages.shared.flow.short"
+  | "pages.shared.flow.step"
+  | "pages.shared.flow.stepName"
+  | "pages.shared.flow.title"
   | "pages.shared.form.days"
   | "pages.shared.form.forever"
-  | "pages.shared.form.kind"
   | "pages.shared.form.life"
   | "pages.shared.form.path"
-  | "pages.shared.form.pathHint"
+  | "pages.shared.form.pathBad"
   | "pages.shared.form.pathTaken"
+  | "pages.shared.form.readable"
+  | "pages.shared.form.secret"
+  | "pages.shared.form.until"
+  | "pages.shared.form.untilStopped"
+  | "pages.shared.form.who"
+  | "pages.shared.gone.about"
+  | "pages.shared.gone.back"
+  | "pages.shared.gone.title"
+  | "pages.shared.hosts.more"
+  | "pages.shared.intro"
+  | "pages.shared.lead.noLink"
+  | "pages.shared.lead.private"
+  | "pages.shared.lead.readable"
+  | "pages.shared.lead.secret"
+  | "pages.shared.limits"
   | "pages.shared.link.copy"
+  | "pages.shared.link.copyName"
   | "pages.shared.link.end"
-  | "pages.shared.link.endAsk"
+  | "pages.shared.link.endName"
+  | "pages.shared.link.endSecret"
   | "pages.shared.link.ended"
   | "pages.shared.link.endless"
+  | "pages.shared.link.endlessShort"
   | "pages.shared.link.ends"
-  | "pages.shared.link.once"
+  | "pages.shared.link.made"
+  | "pages.shared.link.madeEnded"
+  | "pages.shared.link.none"
+  | "pages.shared.link.question"
   | "pages.shared.link.readable"
-  | "pages.shared.link.readableHint"
   | "pages.shared.link.secret"
-  | "pages.shared.link.secretHint"
-  | "pages.shared.moved"
+  | "pages.shared.link.untilShort"
+  | "pages.shared.links.ended"
+  | "pages.shared.links.some"
+  | "pages.shared.look.about"
+  | "pages.shared.look.again"
+  | "pages.shared.look.blocked"
+  | "pages.shared.look.calls"
+  | "pages.shared.look.hint"
+  | "pages.shared.look.movedAbout"
+  | "pages.shared.look.movedTitle"
+  | "pages.shared.look.open"
+  | "pages.shared.look.opened"
+  | "pages.shared.look.seen"
+  | "pages.shared.look.title"
+  | "pages.shared.made.done"
+  | "pages.shared.made.readable"
+  | "pages.shared.made.secret"
+  | "pages.shared.made.title"
+  | "pages.shared.mail.about"
+  | "pages.shared.mail.title"
+  | "pages.shared.mail.warn"
+  | "pages.shared.mail.warnTitle"
+  | "pages.shared.new.about"
+  | "pages.shared.new.make"
+  | "pages.shared.new.title"
   | "pages.shared.newLink"
-  | "pages.shared.noAddress"
-  | "pages.shared.noTimes"
+  | "pages.shared.noTimes.full"
+  | "pages.shared.noTimes.title"
+  | "pages.shared.noTimes.unread"
+  | "pages.shared.nothing"
+  | "pages.shared.offline"
+  | "pages.shared.online"
   | "pages.shared.preview"
-  | "pages.shared.previewBlocked"
-  | "pages.shared.previewCalls"
-  | "pages.shared.previewFirst"
   | "pages.shared.publish"
-  | "pages.shared.publishAgain"
+  | "pages.shared.review.about"
+  | "pages.shared.review.allow"
+  | "pages.shared.review.first"
+  | "pages.shared.review.had"
+  | "pages.shared.review.later"
+  | "pages.shared.review.none"
+  | "pages.shared.review.noneAbout"
+  | "pages.shared.review.publish"
+  | "pages.shared.review.rights"
+  | "pages.shared.review.risk"
+  | "pages.shared.review.strangers"
+  | "pages.shared.review.update"
+  | "pages.shared.review.wait"
+  | "pages.shared.right.book"
+  | "pages.shared.right.bookAbout"
+  | "pages.shared.right.changes"
+  | "pages.shared.right.changesAbout"
+  | "pages.shared.right.dataAbout"
+  | "pages.shared.right.free"
+  | "pages.shared.right.freeAbout"
+  | "pages.shared.right.image"
+  | "pages.shared.right.keep"
+  | "pages.shared.right.mail"
+  | "pages.shared.right.mailAbout"
+  | "pages.shared.right.model"
+  | "pages.shared.right.modelAbout"
+  | "pages.shared.right.notify"
+  | "pages.shared.right.notifyAbout"
+  | "pages.shared.right.read"
+  | "pages.shared.right.secret"
+  | "pages.shared.right.secretAbout"
+  | "pages.shared.right.sites"
+  | "pages.shared.right.sitesAbout"
+  | "pages.shared.right.sms"
+  | "pages.shared.right.smsAbout"
+  | "pages.shared.right.starts"
+  | "pages.shared.right.startsAbout"
+  | "pages.shared.right.unasked"
+  | "pages.shared.right.unaskedAbout"
+  | "pages.shared.row.decide"
+  | "pages.shared.row.decideName"
+  | "pages.shared.row.see"
+  | "pages.shared.row.seeName"
+  | "pages.shared.row.share"
+  | "pages.shared.row.shareName"
+  | "pages.shared.row.update"
+  | "pages.shared.row.updateHint"
+  | "pages.shared.row.wants"
+  | "pages.shared.row.wantsHint"
+  | "pages.shared.section.allowed"
+  | "pages.shared.section.can"
+  | "pages.shared.section.limits"
+  | "pages.shared.section.links"
+  | "pages.shared.section.updates"
+  | "pages.shared.seen"
   | "pages.shared.state.noLink"
   | "pages.shared.state.private"
   | "pages.shared.state.public"
-  | "pages.shared.stop"
-  | "pages.shared.stopAsk"
-  | "pages.shared.subtitle"
-  | "pages.shared.title"
+  | "pages.shared.stop.about"
+  | "pages.shared.stop.ask"
+  | "pages.shared.stop.hint"
+  | "pages.shared.stop.hintData"
+  | "pages.shared.stop.keep"
+  | "pages.shared.stop.label"
   | "pages.shared.toAgents"
   | "pages.shared.toCalendar"
-  | "pages.shared.toSettings"
-  | "pages.shared.warning.about"
+  | "pages.shared.waiting.rights"
+  | "pages.shared.waiting.rightsAbout"
+  | "pages.shared.waiting.update"
+  | "pages.shared.waiting.updateAbout"
   | "pages.shared.warning.accept"
-  | "pages.shared.warning.again"
-  | "pages.shared.warning.both"
+  | "pages.shared.warning.can"
   | "pages.shared.warning.changes"
   | "pages.shared.warning.code"
-  | "pages.shared.warning.functions"
-  | "pages.shared.warning.may"
-  | "pages.shared.warning.risk"
+  | "pages.shared.warning.codeValues"
+  | "pages.shared.warning.opensReadable"
+  | "pages.shared.warning.opensSecret"
+  | "pages.shared.warning.riskRights"
+  | "pages.shared.warning.riskRightsLater"
+  | "pages.shared.warning.riskShows"
+  | "pages.shared.warning.riskShowsLater"
+  | "pages.shared.warning.secret"
+  | "pages.shared.warning.secretTitle"
   | "pages.shared.warning.sends"
   | "pages.shared.warning.server"
+  | "pages.shared.warning.serverTitle"
+  | "pages.shared.warning.shows"
+  | "pages.shared.warning.start"
   | "pages.shared.warning.title"
-  | "pages.shared.warning.unasked"
-  | "pages.shared.warning.version"
-  | "pages.status"
-  | "pages.subtitle"
   | "pages.table.label"
   | "pages.table.open"
+  | "pages.tabs.label"
+  | "pages.tabs.own"
+  | "pages.tabs.shared"
   | "pages.unknown"
   | "pages.waiting.description"
   | "pages.waiting.failed"
@@ -9409,6 +9573,9 @@ export interface MessageArgs {
   "agreements.dialog.lead": { version: string | number }
   "agreements.dialog.title": { name: string | number; version: string | number }
   "agreements.state.onVersion": { version: string | number }
+  "app.when.day": { date: string | number; time: string | number }
+  "app.when.today": { time: string | number }
+  "app.when.yesterday": { time: string | number }
   "approvals.expire.description": { minutes: number }
   "approvals.send.count": { count: number }
   "approvals.send.mail.alwaysTask": { name: string | number }
@@ -9992,10 +10159,17 @@ export interface MessageArgs {
   "overview.server.uptime": { duration: string | number }
   "overview.server.uptimeDays": { days: number }
   "overview.widget.label": { maker: string | number; title: string | number }
+  "pages.ask.repair": { skill: string | number; title: string | number }
   "pages.ask.withRows": { count: number }
-  "pages.card.drawn": { skill: string | number; time: string | number }
-  "pages.card.failing": { skill: string | number }
-  "pages.card.never": { skill: string | number }
+  "pages.empty.idea.prompt": { idea: string | number }
+  "pages.own.error.old": { time: string | number }
+  "pages.own.error.reason": { reason: string | number }
+  "pages.own.state.failed": { skill: string | number }
+  "pages.own.state.new": { skill: string | number }
+  "pages.own.state.ok": { skill: string | number; time: string | number }
+  "pages.own.state.paused": { skill: string | number }
+  "pages.own.updated": { time: string | number }
+  "pages.own.waiting": { count: number }
   "pages.pick.count": { count: number }
   "pages.pick.full": { count: string | number }
   "pages.pick.one": { name: string | number }
@@ -10003,19 +10177,44 @@ export interface MessageArgs {
   "pages.press.stale": { name: string | number }
   "pages.pressed.done": { time: string | number }
   "pages.pressed.failed": { time: string | number }
-  "pages.shared.changed": { time: string | number }
+  "pages.shared.ask.now.about": { time: string | number }
+  "pages.shared.count": { count: number }
+  "pages.shared.done.title": { title: string | number }
+  "pages.shared.flow.step": { step: string | number }
+  "pages.shared.flow.stepName": { step: string | number; title: string | number }
+  "pages.shared.flow.title": { title: string | number }
   "pages.shared.form.days": { count: number }
+  "pages.shared.form.until": { date: string | number }
+  "pages.shared.hosts.more": { count: number }
+  "pages.shared.link.copyName": { link: string | number }
+  "pages.shared.link.endName": { link: string | number }
+  "pages.shared.link.endSecret": { time: string | number }
+  "pages.shared.link.ended": { time: string | number }
+  "pages.shared.link.endlessShort": { kind: string | number }
   "pages.shared.link.ends": { time: string | number }
-  "pages.shared.stopAsk": { title: string | number }
-  "pages.shared.warning.about": { title: string | number }
-  "pages.shared.warning.again": { title: string | number }
-  "pages.shared.warning.both": { count: number }
+  "pages.shared.link.made": { life: string | number; time: string | number }
+  "pages.shared.link.madeEnded": { life: string | number; time: string | number }
+  "pages.shared.link.untilShort": { kind: string | number; time: string | number }
+  "pages.shared.links.ended": { time: string | number }
+  "pages.shared.links.some": { count: number }
+  "pages.shared.new.title": { title: string | number }
+  "pages.shared.review.about": { built: string | number; published: string | number }
+  "pages.shared.review.had": { rights: string | number }
+  "pages.shared.right.changesAbout": { names: string | number }
+  "pages.shared.right.startsAbout": { names: string | number }
+  "pages.shared.right.unaskedAbout": { names: string | number }
+  "pages.shared.row.decideName": { title: string | number }
+  "pages.shared.row.seeName": { title: string | number }
+  "pages.shared.row.shareName": { title: string | number }
+  "pages.shared.row.wants": { rights: string | number }
+  "pages.shared.seen": { time: string | number }
+  "pages.shared.stop.ask": { title: string | number }
+  "pages.shared.waiting.rightsAbout": { rights: string | number }
+  "pages.shared.waiting.updateAbout": { time: string | number }
   "pages.shared.warning.changes": { name: string | number }
-  "pages.shared.warning.functions": { count: number }
-  "pages.shared.warning.may": { count: number }
+  "pages.shared.warning.codeValues": { count: number; names: string | number }
+  "pages.shared.warning.opensReadable": { link: string | number }
   "pages.shared.warning.sends": { name: string | number }
-  "pages.shared.warning.unasked": { name: string | number }
-  "pages.status": { count: number }
   "requests.bell.seeCount": { count: number }
   "requests.bell.space": { free: string | number }
   "requests.bell.title": { count: number }
