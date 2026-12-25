@@ -1,0 +1,8 @@
+{
+  "app.onRequest": "A service of a compose file under profiles, dropped with the code only-on-request; {name} is its name.",
+  "one.hood.cores": "{kind} is Intel or AMD, or ARM.",
+  "phone.unnamed": "Stands for the name of a server at the start of a sentence, while its name is not known.",
+  "row.phone": "In a list after Popcan: Popcan, your phone and 4 apps.",
+  "state.tight": "Its memory or disk is nearly full.",
+  "way.panel": "There is no direct connection; everything goes through the address of the panel, which is slower."
+}
