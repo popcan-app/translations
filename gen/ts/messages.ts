@@ -3176,7 +3176,9 @@ export type MessageKey =
   | "linkid.error.unpinned"
   | "linkid.error.wordCount"
   | "linkid.forget.confirm"
+  | "linkid.forget.explain"
   | "linkid.forget.question"
+  | "linkid.group.hint"
   | "linkid.group.title"
   | "linkid.merge.consequence"
   | "linkid.merge.description"
@@ -3197,6 +3199,7 @@ export type MessageKey =
   | "linkid.row.forget.label"
   | "linkid.row.id.description"
   | "linkid.row.id.label"
+  | "linkid.row.id.short"
   | "linkid.row.merge.description"
   | "linkid.row.merge.label"
   | "linkid.row.none.description"
@@ -3545,6 +3548,7 @@ export type MessageKey =
   | "settings.about.licences.button"
   | "settings.about.licences.description"
   | "settings.about.licences.label"
+  | "settings.about.licences.parts"
   | "settings.about.support.button"
   | "settings.about.support.label"
   | "settings.about.tagline"
@@ -3778,6 +3782,14 @@ export type MessageKey =
   | "settings.action.goOn"
   | "settings.action.removeOf"
   | "settings.action.set"
+  | "settings.advanced.about"
+  | "settings.advanced.build"
+  | "settings.advanced.connections"
+  | "settings.advanced.data"
+  | "settings.advanced.eraseHint"
+  | "settings.advanced.intro"
+  | "settings.advanced.newApps"
+  | "settings.advanced.version"
   | "settings.appearance.blur"
   | "settings.appearance.controlCorners"
   | "settings.appearance.damping"
@@ -3836,6 +3848,8 @@ export type MessageKey =
   | "settings.danger.export.title"
   | "settings.danger.memory.button"
   | "settings.danger.memory.description"
+  | "settings.danger.memory.done"
+  | "settings.danger.memory.explain"
   | "settings.danger.memory.label"
   | "settings.danger.memory.question"
   | "settings.danger.memory.title"
@@ -3898,6 +3912,7 @@ export type MessageKey =
   | "settings.general.weekStart.label"
   | "settings.general.weekStart.monday"
   | "settings.general.weekStart.sunday"
+  | "settings.git.access"
   | "settings.git.add.action"
   | "settings.git.add.description"
   | "settings.git.add.error.exists"
@@ -3909,11 +3924,13 @@ export type MessageKey =
   | "settings.git.add.title"
   | "settings.git.clone.description"
   | "settings.git.clone.label"
+  | "settings.git.computers"
   | "settings.git.enable.description"
   | "settings.git.enable.label"
   | "settings.git.failed"
   | "settings.git.fingerprint.description"
   | "settings.git.fingerprint.label"
+  | "settings.git.key.explain"
   | "settings.git.key.lastUsed"
   | "settings.git.key.never"
   | "settings.git.key.question"
@@ -4165,6 +4182,7 @@ export type MessageKey =
   | "settings.panel.appearance.on"
   | "settings.panel.audit.empty"
   | "settings.panel.audit.more"
+  | "settings.panel.audit.refused"
   | "settings.panel.audit.you"
   | "settings.panel.cleanup.about"
   | "settings.panel.cleanup.artifacts.description"
@@ -4202,14 +4220,25 @@ export type MessageKey =
   | "settings.panel.general.serverZone"
   | "settings.panel.link.achievements.description"
   | "settings.panel.link.achievements.label"
+  | "settings.panel.link.intro"
   | "settings.panel.link.news.description"
   | "settings.panel.link.news.label"
   | "settings.panel.link.news.on"
   | "settings.panel.link.none"
   | "settings.panel.link.note"
+  | "settings.panel.link.receives.achievements.text"
+  | "settings.panel.link.receives.achievements.title"
+  | "settings.panel.link.receives.hint"
+  | "settings.panel.link.receives.news.text"
+  | "settings.panel.link.receives.news.title"
+  | "settings.panel.link.receives.off.text"
+  | "settings.panel.link.receives.off.title"
+  | "settings.panel.link.receives.title"
   | "settings.panel.link.state.how"
   | "settings.panel.link.state.label"
   | "settings.panel.link.state.off"
+  | "settings.panel.link.state.offHint"
+  | "settings.panel.link.state.offLabel"
   | "settings.panel.link.state.on"
   | "settings.panel.link.title"
   | "settings.panel.minutes"
@@ -4289,7 +4318,9 @@ export type MessageKey =
   | "settings.panel.storage.part.pictures"
   | "settings.panel.storage.part.skills"
   | "settings.panel.storage.part.traces"
+  | "settings.panel.webhooks.deleteHint"
   | "settings.panel.webhooks.deleteQuestion"
+  | "settings.panel.webhooks.deleteTitle"
   | "settings.panel.webhooks.edit"
   | "settings.panel.webhooks.enabled"
   | "settings.panel.webhooks.event.backup.failed"
@@ -4302,16 +4333,20 @@ export type MessageKey =
   | "settings.panel.webhooks.key"
   | "settings.panel.webhooks.keyOnce"
   | "settings.panel.webhooks.name"
+  | "settings.panel.webhooks.none"
   | "settings.panel.webhooks.test"
   | "settings.panel.webhooks.testFailed"
   | "settings.panel.webhooks.testOk"
+  | "settings.panel.webhooks.unused"
   | "settings.panel.webhooks.url"
   | "settings.panel.webhooks.urlBad"
   | "settings.panel.webhooks.urlHint"
   | "settings.panel.webhooks.urlKeep"
+  | "settings.panel.webhooks.works"
   | "settings.privacy.agentData.description"
   | "settings.privacy.agentData.label"
   | "settings.privacy.audit.description"
+  | "settings.privacy.audit.intro"
   | "settings.privacy.audit.label"
   | "settings.privacy.audit.open"
   | "settings.privacy.audit.title"
@@ -8177,6 +8212,7 @@ export interface MessageArgs {
   "linkid.restore.count": { count: string | number }
   "linkid.row.export.pending": { ago: string | number }
   "linkid.row.id.description": { short: string | number }
+  "linkid.row.id.short": { short: string | number }
   "mailp.account.edit.title": { name: string | number }
   "mailp.account.remove.confirm": { name: string | number }
   "mailp.account.synced": { when: string | number }
@@ -8266,6 +8302,8 @@ export interface MessageArgs {
   "settings.accessibility.profile.applied": { profile: string | number }
   "settings.action.deleteOf": { name: string | number }
   "settings.action.removeOf": { name: string | number }
+  "settings.advanced.build": { arch: string | number; go: string | number; os: string | number; schema: string | number }
+  "settings.advanced.version": { version: string | number }
   "settings.appearance.sidebarWidth.value": { width: string | number }
   "settings.appearance.unit.degrees": { value: string | number }
   "settings.appearance.unit.percent": { value: string | number }
@@ -8309,11 +8347,13 @@ export interface MessageArgs {
   "settings.panel.security.since": { time: string | number }
   "settings.panel.storage.disk.usage": { free: string | number; used: string | number }
   "settings.panel.webhooks.deleteQuestion": { name: string | number }
+  "settings.panel.webhooks.deleteTitle": { name: string | number }
   "settings.panel.webhooks.edit": { name: string | number }
   "settings.panel.webhooks.failures": { count: number }
   "settings.panel.webhooks.testFailed": { error: string | number }
   "settings.panel.webhooks.urlKeep": { host: string | number }
   "settings.privacy.audit.description": { count: number; period: string | number }
+  "settings.privacy.audit.intro": { count: number }
   "settings.privacy.traces.keep.days": { count: number }
   "settings.privacy.traces.size.value": { mib: number }
   "settings.revoke.question": { name: string | number }
