@@ -2,6 +2,8 @@
   "account.check": "Check for new numbers",
   "account.checkedAt": "Connected, checked at {time}",
   "account.connectedAt": "Connected since {time}",
+  "account.deaf.next": "The server did not say at which address it sees Popcan. It has to send calls over the connection Popcan signed in by. In Asterisk that is rewrite_contact=yes on the endpoint.",
+  "account.deaf.short": "Incoming calls may not arrive",
   "account.edit": "Edit the sign-in",
   "account.extension": "Add another extension",
   "account.fact.balance": "Balance",
