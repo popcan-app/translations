@@ -200,6 +200,7 @@
   "job.waits.owner": "Starts when you close the app",
   "job.waits.phoneOff": "Starts when the phone is on",
   "job.waits.source": "Waits for the store to answer",
+  "jobsFailed": "What is being installed now did not load",
   "level.allow": "Allowed",
   "level.ask": "Ask every time",
   "level.deny": "Not allowed",
