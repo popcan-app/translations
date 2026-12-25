@@ -7,6 +7,9 @@
   "madeBy.agent": "Stands in for the agent's name when it is unknown.",
   "new.kind": "Label for choosing between a script task and an AI agent task",
   "page.status": "Status bar counts; {active} is the number of enabled tasks, {running} of tasks running now",
+  "queue.title": "Heading of the runs that wait for a free place",
+  "recent.title": "Heading of the one list of agent chats and skill runs, newest first",
   "run.watch": "Watch a running task live",
-  "runs.column.took": "Column: how long the run took"
+  "runs.column.took": "Column: how long the run took",
+  "scheduled.title": "Heading of the tasks with a schedule or a trigger"
 }
