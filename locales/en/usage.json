@@ -97,6 +97,7 @@
   "where.column.task": "Task",
   "where.column.time": "Time",
   "where.column.tokens": "Tokens",
+  "where.deletedChat": "Deleted chat",
   "where.label": "{group, select, tasks {Spend by task} chats {Spend by chat} skills {Spend by skill} other {Spend by client}}",
   "where.notBilled": "Not billed here",
   "where.other": "Everything else",
