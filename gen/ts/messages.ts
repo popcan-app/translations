@@ -2608,6 +2608,7 @@ export type MessageKey =
   | "inbox.calls.messages.list.label"
   | "inbox.calls.messages.spamLikely"
   | "inbox.calls.messages.youPrefix"
+  | "inbox.calls.recent.view"
   | "inbox.calls.services.sip.description"
   | "inbox.calls.services.sip.name"
   | "inbox.calls.services.telnyx"
@@ -2632,8 +2633,9 @@ export type MessageKey =
   | "inbox.calls.subtitle"
   | "inbox.calls.tabs.calls"
   | "inbox.calls.tabs.label"
-  | "inbox.calls.tabs.lines"
   | "inbox.calls.tabs.messages"
+  | "inbox.calls.tabs.numbers"
+  | "inbox.calls.tabs.recent"
   | "inbox.calls.thread.addContact"
   | "inbox.calls.thread.block"
   | "inbox.calls.thread.call"
@@ -2643,7 +2645,6 @@ export type MessageKey =
   | "inbox.calls.thread.phishing.detail"
   | "inbox.calls.thread.phishing.title"
   | "inbox.calls.thread.they"
-  | "inbox.calls.title"
   | "inbox.changes"
   | "inbox.contacts.access.apps.empty"
   | "inbox.contacts.access.apps.title"
@@ -2702,10 +2703,8 @@ export type MessageKey =
   | "inbox.contacts.sync.title"
   | "inbox.contacts.sync.toggle"
   | "inbox.contacts.tabs.access"
-  | "inbox.contacts.tabs.calls"
   | "inbox.contacts.tabs.label"
   | "inbox.contacts.tabs.people"
-  | "inbox.contacts.title"
   | "inbox.day.earlier"
   | "inbox.day.today"
   | "inbox.day.yesterday"
@@ -4289,10 +4288,10 @@ export type MessageKey =
   | "shell.connection.since"
   | "shell.count.backups"
   | "shell.count.calendar"
+  | "shell.count.calls"
   | "shell.count.contacts"
   | "shell.count.inbox"
   | "shell.count.news"
-  | "shell.count.sip"
   | "shell.count.skills"
   | "shell.count.tasks"
   | "shell.count.wallet"
@@ -4318,6 +4317,7 @@ export type MessageKey =
   | "shell.section.apps"
   | "shell.section.backups"
   | "shell.section.calendar"
+  | "shell.section.calls"
   | "shell.section.contacts"
   | "shell.section.data"
   | "shell.section.files"
@@ -4330,7 +4330,6 @@ export type MessageKey =
   | "shell.section.pages"
   | "shell.section.phone"
   | "shell.section.settings"
-  | "shell.section.sip"
   | "shell.section.skills"
   | "shell.section.support"
   | "shell.section.tasks"
@@ -7709,7 +7708,7 @@ export interface MessageArgs {
   "inbox.contacts.calls.missedToday": { count: number }
   "inbox.contacts.people.recentCalls.label": { name: string | number }
   "inbox.contacts.people.search.placeholder": { count: number }
-  "inbox.contacts.status": { calls: number; contacts: number }
+  "inbox.contacts.status": { contacts: number }
   "inbox.contacts.sync.toggle": { device: string | number }
   "inbox.mail.account.passwordRejected": { days: number }
   "inbox.mail.account.synced": { minutes: number }
@@ -7921,10 +7920,10 @@ export interface MessageArgs {
   "shell.connection.since": { time: string | number }
   "shell.count.backups": { count: number }
   "shell.count.calendar": { count: number }
+  "shell.count.calls": { count: number }
   "shell.count.contacts": { count: number }
   "shell.count.inbox": { count: number }
   "shell.count.news": { count: number }
-  "shell.count.sip": { count: number }
   "shell.count.skills": { count: number }
   "shell.count.tasks": { count: number }
   "shell.count.wallet": { count: number }

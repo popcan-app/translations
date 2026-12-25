@@ -1,5 +1,5 @@
 {
   "count.tasks": "Number of tasks currently switched on.",
-  "section.sip": "Phone numbers (SMS and voice calls on your own lines), not a network address.",
+  "section.calls": "SMS conversations and voice calls on your own phone numbers.",
   "section.vault": "The password and secrets store."
 }
