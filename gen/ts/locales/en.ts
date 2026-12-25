@@ -3754,7 +3754,7 @@ const messages: Messages = {
   "settings.accessibility.profile.title": "How do you use your computer?",
   "settings.accessibility.profile.voice.description": "Large controls, Accessibility mode, and Popcan listed as an accessibility service on the phone. Install local voice under Voice.",
   "settings.accessibility.profile.voice.label": "Voice",
-  "settings.accessibility.reading.hidden.description": "Popcan can read the screen for you, your agents and your skills. It is not in Android's list of accessibility services, except for a short time while it reads a web page. Apps can still notice that accessibility is on, and some may refuse to work.",
+  "settings.accessibility.reading.hidden.description": "Popcan can read the screen for you, your agents and your skills. It is not in Android's list of accessibility services, except from the first web page it reads until reading pauses. Apps can still notice that accessibility is on, and some may refuse to work.",
   "settings.accessibility.reading.hidden.label": "Hidden",
   "settings.accessibility.reading.label": "Who reads the phone's screen",
   "settings.accessibility.reading.note": "Android lets a screen be read only while it tells apps that accessibility is on. Popcan never tells an app anything false about it.",
