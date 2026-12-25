@@ -120,7 +120,6 @@
   "other.mine": "Your call with {name}",
   "other.more": "and {count} more",
   "other.ring": "{name} is calling too",
-  "other.show": "Show the call: {name}",
   "other.voicemail": "{name} is leaving a voicemail",
   "other.wait": "{name} goes on",
   "record.fail": "Not recorded",

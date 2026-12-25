@@ -1,6 +1,7 @@
 {
   "account.check": "Check for new numbers",
   "account.checkedAt": "Connected, checked at {time}",
+  "account.connectedAt": "Connected since {time}",
   "account.edit": "Edit the sign-in",
   "account.extension": "Add another extension",
   "account.fact.balance": "Balance",
@@ -231,6 +232,7 @@
   "phrase.changeLanguage": "Change language",
   "phrase.changeLong": "Change the phrase",
   "phrase.denied": "The browser does not let Popcan use the microphone. Allow it for this site and try again.",
+  "phrase.insecure": "This page is open without https, so the browser keeps the microphone closed.",
   "phrase.kind": "Phrase",
   "phrase.language": "Language",
   "phrase.languageAbout": "Voicemail asks for a message in this language too",
