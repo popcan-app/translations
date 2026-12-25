@@ -22,7 +22,7 @@
   "levelName.level8": "Legend",
   "noIdentity": "Link a popcan.app ID to see progress and unlocks. Without one, Popcan only shows the catalog.",
   "off.action": "Open Settings",
-  "off.description": "Achievements come from popcan.app. Turn them on in Settings to see them.",
+  "off.description": "Achievements come from popcan.app, and it is off. Whoever runs the server can turn it on again in the server's configuration.",
   "off.title": "Achievements are off",
   "page.subtitle": "{points} of {max} points",
   "page.title": "Achievements",
