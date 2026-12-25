@@ -4530,7 +4530,7 @@ const messages: Messages = {
   "skillsp.need.calendarRead": "Read your calendar, with titles, places and notes",
   "skillsp.need.calls": "Read calls and what was said in them",
   "skillsp.need.camera": "Feed the device camera",
-  "skillsp.need.codes": "Wait for sign-in codes and links",
+  "skillsp.need.codes": "Wait for sign-in codes and links, and get an email address for a site",
   "skillsp.need.db": "Keep its own database",
   "skillsp.need.dbRead": "Read the database of {skill}",
   "skillsp.need.devices": "See the phone and its screens",

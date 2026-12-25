@@ -65,7 +65,7 @@
   "need.calendarRead": "Read your calendar, with titles, places and notes",
   "need.calls": "Read calls and what was said in them",
   "need.camera": "Feed the device camera",
-  "need.codes": "Wait for sign-in codes and links",
+  "need.codes": "Wait for sign-in codes and links, and get an email address for a site",
   "need.db": "Keep its own database",
   "need.dbRead": "Read the database of {skill}",
   "need.devices": "See the phone and its screens",
