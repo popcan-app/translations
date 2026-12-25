@@ -1184,7 +1184,7 @@ const messages: Messages = {
   "apps.phone.see": "What apps see",
   "apps.phone.services.accepted": "You accepted version {version} on {date}.",
   "apps.phone.services.leftover": "This phone still runs the microG you installed earlier",
-  "apps.phone.services.leftoverText": "They keep working as they are. Update the phone's software to get the built-in ones, which you switch here.",
+  "apps.phone.services.leftoverText": "It keeps working as it is. Update the phone's software to get the built-in one, which you switch here.",
   "apps.phone.services.line": "Notifications, Google sign-in and apps from Google Play",
   "apps.phone.services.notAccepted": "You have not accepted its agreement yet.",
   "apps.phone.services.oldImage": "The phone needs an update",
