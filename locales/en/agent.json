@@ -38,11 +38,12 @@
   "data.status": "{count, plural, one {# owner} other {# owners}} · {databases, plural, one {# database} other {# databases}}",
   "inspector.chat.agent": "Agent",
   "inspector.chat.title": "This chat",
-  "rules.popcan.subtitle": "Always first. Set by Popcan, can't be changed.",
-  "rules.popcan.title": "Popcan rules",
-  "rules.title": "Prompt rules",
-  "rules.yours.count": "{count, plural, one {# rule} other {# rules}} · one per line",
-  "rules.yours.resetQuestion": "Delete all your rules?",
-  "rules.yours.subtitle": "Added to every chat and AI task, after Popcan rules",
-  "rules.yours.title": "Your rules"
+  "rules.popcan.subtitle": "It cannot be changed.",
+  "rules.popcan.title": "What Popcan tells them first",
+  "rules.title": "Standing instructions",
+  "rules.yours.count": "{count, plural, one {# line} other {# lines}}",
+  "rules.yours.reset": "Delete them",
+  "rules.yours.resetQuestion": "Delete all your instructions?",
+  "rules.yours.subtitle": "Every agent reads this before it starts.",
+  "rules.yours.title": "Your instructions"
 }

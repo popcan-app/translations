@@ -23,6 +23,8 @@
   "lowSpace.text": "{free} of {total} free",
   "lowSpace.title": "Your server is running out of space",
   "nav.label": "Sections",
+  "paused.open": "Open Agents",
+  "paused.text": "Agents are paused. Nothing they do starts or goes on.",
   "phone.failed": "Not working",
   "phone.off": "Off",
   "phone.on": "On",

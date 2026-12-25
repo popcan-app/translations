@@ -376,6 +376,7 @@ export type MessageKey =
   | "agent.rules.popcan.title"
   | "agent.rules.title"
   | "agent.rules.yours.count"
+  | "agent.rules.yours.reset"
   | "agent.rules.yours.resetQuestion"
   | "agent.rules.yours.subtitle"
   | "agent.rules.yours.title"
@@ -734,19 +735,25 @@ export type MessageKey =
   | "approvals.link.description"
   | "approvals.link.label"
   | "approvals.narrow"
+  | "approvals.payCurrency.bad"
   | "approvals.payCurrency.description"
   | "approvals.payCurrency.label"
   | "approvals.payDayLimit.description"
   | "approvals.payDayLimit.label"
+  | "approvals.payLimit.bad"
   | "approvals.payLimit.description"
   | "approvals.payLimit.label"
   | "approvals.phone.description"
   | "approvals.phone.label"
   | "approvals.phone.look"
   | "approvals.preset.alone"
+  | "approvals.preset.aloneHint"
   | "approvals.preset.ask"
+  | "approvals.preset.askHint"
   | "approvals.preset.description"
   | "approvals.preset.label"
+  | "approvals.preset.own"
+  | "approvals.preset.paused"
   | "approvals.read.all"
   | "approvals.read.codes"
   | "approvals.read.description"
@@ -756,7 +763,11 @@ export type MessageKey =
   | "approvals.send.answerDescription"
   | "approvals.send.change"
   | "approvals.send.count"
+  | "approvals.send.dayError"
   | "approvals.send.error"
+  | "approvals.send.hint.ask"
+  | "approvals.send.hint.limit"
+  | "approvals.send.hint.never"
   | "approvals.send.label"
   | "approvals.send.limit"
   | "approvals.send.mail.always"
@@ -784,16 +795,24 @@ export type MessageKey =
   | "approvals.signIn.description"
   | "approvals.signIn.label"
   | "approvals.signIn.saved"
+  | "approvals.spend.changeLimits"
   | "approvals.spend.confirm.description"
   | "approvals.spend.confirm.submit"
   | "approvals.spend.confirm.title"
   | "approvals.spend.description"
+  | "approvals.spend.hint.ask"
+  | "approvals.spend.hint.limit"
+  | "approvals.spend.hint.never"
   | "approvals.spend.label"
   | "approvals.spend.limit"
+  | "approvals.spend.limits"
+  | "approvals.spend.now"
   | "approvals.tapping"
   | "approvals.title"
   | "approvals.work.description"
   | "approvals.work.label"
+  | "approvals.work.off"
+  | "approvals.work.on"
   | "apps.about.data"
   | "apps.about.dataText"
   | "apps.about.fromFile"
@@ -2783,12 +2802,14 @@ export type MessageKey =
   | "inbox.parcel.step.inTransit"
   | "inbox.parcel.step.labelMade"
   | "inbox.parcel.step.outForDelivery"
+  | "inbox.prefs.always.hint"
   | "inbox.prefs.always.none"
   | "inbox.prefs.always.title"
   | "inbox.prefs.muted.hint"
   | "inbox.prefs.muted.none"
   | "inbox.prefs.muted.title"
   | "inbox.prefs.revoke"
+  | "inbox.prefs.revokeOf"
   | "inbox.prefs.since"
   | "inbox.prefs.unmute"
   | "inbox.prefs.unmuteName"
@@ -4215,10 +4236,17 @@ export type MessageKey =
   | "settings.privacy.traces.keep.label"
   | "settings.privacy.traces.size.label"
   | "settings.privacy.traces.size.value"
+  | "settings.privacy.traces.title"
   | "settings.privacy.usage.description"
   | "settings.privacy.usage.label"
   | "settings.revoke.label"
   | "settings.revoke.question"
+  | "settings.rules.budgetBad"
+  | "settings.rules.intro"
+  | "settings.rules.none"
+  | "settings.rules.rare"
+  | "settings.rules.sourceBad"
+  | "settings.rules.work"
   | "settings.security.browserOn"
   | "settings.security.codes.about"
   | "settings.security.codes.confirm"
@@ -4492,6 +4520,8 @@ export type MessageKey =
   | "shell.lowSpace.text"
   | "shell.lowSpace.title"
   | "shell.nav.label"
+  | "shell.paused.open"
+  | "shell.paused.text"
   | "shell.phone.failed"
   | "shell.phone.off"
   | "shell.phone.on"
@@ -7581,6 +7611,7 @@ export interface MessageArgs {
   "agentp.tool.image": { count: string | number; number: string | number; tool: string | number }
   "agreements.dialog.title": { name: string | number; version: string | number }
   "agreements.state.onVersion": { version: string | number }
+  "approvals.expire.description": { minutes: number }
   "approvals.expire.value": { minutes: string | number }
   "approvals.send.count": { count: number }
   "approvals.send.mail.alwaysTask": { name: string | number }
@@ -7595,7 +7626,7 @@ export interface MessageArgs {
   "approvals.send.usedFree.day": { used: string | number }
   "approvals.send.usedFree.month": { used: string | number }
   "approvals.send.usedFree.week": { used: string | number }
-  "approvals.spend.confirm.description": { currency: string | number; day: string | number; payment: string | number }
+  "approvals.spend.now": { currency: string | number; day: string | number; payment: string | number }
   "apps.about.fromFile": { day: string | number }
   "apps.about.fromSource": { day: string | number; source: string | number }
   "apps.about.since": { day: string | number }
@@ -7904,6 +7935,7 @@ export interface MessageArgs {
   "inbox.mail.reader.code.detail": { sender: string | number }
   "inbox.mail.reader.shipment.detail": { when: string | number }
   "inbox.mail.status": { aliases: number; synced: number; total: number }
+  "inbox.prefs.revokeOf": { name: string | number }
   "inbox.prefs.since": { date: string | number }
   "inbox.prefs.unmuteName": { name: string | number }
   "inbox.reply.note": { device: string | number }
