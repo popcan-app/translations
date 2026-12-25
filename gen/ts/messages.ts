@@ -1098,7 +1098,10 @@ export type MessageKey =
   | "apps.phone.access.text"
   | "apps.phone.access.title"
   | "apps.phone.access.working"
-  | "apps.phone.all"
+  | "apps.phone.android.line"
+  | "apps.phone.android.title"
+  | "apps.phone.camera.line"
+  | "apps.phone.camera.title"
   | "apps.phone.cannot"
   | "apps.phone.cannotText"
   | "apps.phone.change"
@@ -1184,6 +1187,7 @@ export type MessageKey =
   | "apps.phone.notes.needsPhone"
   | "apps.phone.notes.title"
   | "apps.phone.off.text"
+  | "apps.phone.offSince"
   | "apps.phone.on"
   | "apps.phone.onUsed"
   | "apps.phone.place.bad"
@@ -1213,9 +1217,6 @@ export type MessageKey =
   | "apps.phone.profiles.title"
   | "apps.phone.reading.text"
   | "apps.phone.reading.title"
-  | "apps.phone.rest"
-  | "apps.phone.restart.label"
-  | "apps.phone.restart.line"
   | "apps.phone.restart.text"
   | "apps.phone.restart.title"
   | "apps.phone.screen.agent"
@@ -1228,7 +1229,10 @@ export type MessageKey =
   | "apps.phone.screen.removeTitle"
   | "apps.phone.screen.title"
   | "apps.phone.screen.web"
-  | "apps.phone.see"
+  | "apps.phone.screens.gone"
+  | "apps.phone.screens.large"
+  | "apps.phone.screens.own"
+  | "apps.phone.screens.title"
   | "apps.phone.services.accepted"
   | "apps.phone.services.leftover"
   | "apps.phone.services.leftoverText"
@@ -1241,6 +1245,19 @@ export type MessageKey =
   | "apps.phone.services.text"
   | "apps.phone.services.title"
   | "apps.phone.services.toUpdate"
+  | "apps.phone.setup.android.free"
+  | "apps.phone.setup.backups.failed"
+  | "apps.phone.setup.backups.key"
+  | "apps.phone.setup.backups.none"
+  | "apps.phone.setup.backups.off"
+  | "apps.phone.setup.failed"
+  | "apps.phone.setup.internet.down"
+  | "apps.phone.setup.internet.rules"
+  | "apps.phone.setup.more"
+  | "apps.phone.setup.permissions.ask"
+  | "apps.phone.setup.permissions.give"
+  | "apps.phone.setup.permissions.title"
+  | "apps.phone.setup.title"
   | "apps.phone.silent"
   | "apps.phone.silentText"
   | "apps.phone.space.apps"
@@ -1273,14 +1290,14 @@ export type MessageKey =
   | "apps.phone.start"
   | "apps.phone.starting"
   | "apps.phone.startingText"
-  | "apps.phone.stop.label"
-  | "apps.phone.stop.line"
+  | "apps.phone.stop.action"
   | "apps.phone.stop.text"
   | "apps.phone.stop.title"
   | "apps.phone.stopped"
   | "apps.phone.stoppedText"
   | "apps.phone.title"
   | "apps.phone.toPhone"
+  | "apps.phone.turnOn"
   | "apps.profile.all"
   | "apps.profile.item"
   | "apps.reading.label"
@@ -7607,12 +7624,17 @@ export interface MessageArgs {
   "apps.phone.google.added": { email: string | number }
   "apps.phone.google.removeTitle": { email: string | number }
   "apps.phone.live.fps": { count: number }
+  "apps.phone.offSince": { time: string | number }
   "apps.phone.onUsed": { total: string | number; used: string | number }
   "apps.phone.profiles.apps": { count: number }
   "apps.phone.profiles.deleteTitle": { name: string | number }
   "apps.phone.profiles.noStorage": { name: string | number }
   "apps.phone.screen.removeTitle": { name: string | number }
   "apps.phone.services.accepted": { date: string | number; version: string | number }
+  "apps.phone.setup.android.free": { size: string | number }
+  "apps.phone.setup.internet.down": { count: number }
+  "apps.phone.setup.internet.rules": { count: number }
+  "apps.phone.setup.more": { count: number }
   "apps.phone.space.image.agents": { size: string | number }
   "apps.phone.space.image.device": { size: string | number }
   "apps.phone.space.image.server": { size: string | number }
