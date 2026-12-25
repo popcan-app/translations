@@ -175,6 +175,10 @@
   "list.calls": "{count, plural, one {# call today} other {# calls today}}",
   "list.label": "Your services",
   "list.risk": "Reads {reads}, sends {sends}",
+  "may.deletes": "Delete things",
+  "may.pays": "Pay",
+  "may.sends": "Send messages",
+  "may.signsIn": "Sign in to apps and sites",
   "new": "New service",
   "one.again": "Popcan asks you again before this tool may use anything more.",
   "one.asks": "Asks you",
@@ -312,11 +316,11 @@
   "wait.keep": "Keep the old version",
   "wait.kept": "The version you allowed before stays in use.",
   "wait.meanwhile": "Until you decide, tools that wait tell programs so. The others go on working.",
-  "wait.new": "A tool may now do more than you accepted here: {names}. Take it out of the service, or ask an agent to use less.",
   "wait.nothing": "It wants nothing new from you.",
   "wait.skill": "A tool here comes from a skill that changed. It waits until you allow the skill.",
   "wait.skillOpen": "Open the skill",
   "wait.taken": "Taken over. Popcan asks you once more before programs get it.",
   "wait.title": "A new version waits for you",
+  "wait.tool": "The tool {name} may now do more than you accepted here:",
   "wait.wants": "It wants to use something new:"
 }

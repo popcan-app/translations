@@ -190,6 +190,7 @@
   "listening.says.key": "{model}, by key",
   "listening.says.off": "Only you",
   "listening.says.stopped": "Stopped, no model to send to",
+  "listening.since": "You allowed this on {date}.",
   "listening.title": "Who listens",
   "listening.who.home.about": "The sound stays on your own machines.",
   "listening.who.home.label": "A model on your network",

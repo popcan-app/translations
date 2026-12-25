@@ -2008,6 +2008,9 @@ export type MessageKey =
   | "calendar.delete.text"
   | "calendar.delete.title"
   | "calendar.deleteSeries"
+  | "calendar.edit.booked"
+  | "calendar.edit.series"
+  | "calendar.edit.title"
   | "calendar.empty.description"
   | "calendar.empty.title"
   | "calendar.export.button"
@@ -2411,8 +2414,10 @@ export type MessageKey =
   | "callsp.talk.note.blocked"
   | "callsp.talk.note.cancelled"
   | "callsp.talk.note.declined"
+  | "callsp.talk.note.hungUp"
   | "callsp.talk.note.now"
   | "callsp.talk.note.number"
+  | "callsp.talk.note.rangOut"
   | "callsp.talk.note.spam"
   | "callsp.talk.note.task"
   | "callsp.talk.note.taskLink"
@@ -2517,6 +2522,8 @@ export type MessageKey =
   | "callsp.wait.next.number"
   | "callsp.wait.next.unknown"
   | "callsp.wait.next.voice"
+  | "callsp.wait.number.maybeOwn"
+  | "callsp.wait.number.maybeTask"
   | "callsp.wait.number.none"
   | "callsp.wait.number.own"
   | "callsp.wait.number.task"
@@ -2546,6 +2553,7 @@ export type MessageKey =
   | "callsp.wait.view.hidden"
   | "callsp.wait.view.in"
   | "callsp.wait.view.listening"
+  | "callsp.wait.view.maybe"
   | "callsp.wait.view.none"
   | "callsp.wait.view.number"
   | "callsp.wait.view.over"
@@ -4073,6 +4081,7 @@ export type MessageKey =
   | "numbers.listening.says.key"
   | "numbers.listening.says.off"
   | "numbers.listening.says.stopped"
+  | "numbers.listening.since"
   | "numbers.listening.title"
   | "numbers.listening.who.home.about"
   | "numbers.listening.who.home.label"
@@ -4851,6 +4860,10 @@ export type MessageKey =
   | "services.list.calls"
   | "services.list.label"
   | "services.list.risk"
+  | "services.may.deletes"
+  | "services.may.pays"
+  | "services.may.sends"
+  | "services.may.signsIn"
   | "services.new"
   | "services.one.again"
   | "services.one.asks"
@@ -4988,12 +5001,12 @@ export type MessageKey =
   | "services.wait.keep"
   | "services.wait.kept"
   | "services.wait.meanwhile"
-  | "services.wait.new"
   | "services.wait.nothing"
   | "services.wait.skill"
   | "services.wait.skillOpen"
   | "services.wait.taken"
   | "services.wait.title"
+  | "services.wait.tool"
   | "services.wait.wants"
   | "settings.about.licences.label"
   | "settings.about.licences.parts"
@@ -10500,6 +10513,7 @@ export interface MessageArgs {
   "numbers.listening.captions.away": { address: string | number }
   "numbers.listening.home": { address: string | number; model: string | number }
   "numbers.listening.says.key": { model: string | number }
+  "numbers.listening.since": { date: string | number }
   "numbers.month.balance": { amount: string | number }
   "numbers.month.limit": { date: string | number }
   "numbers.month.note.limit": { date: string | number }
@@ -10686,7 +10700,7 @@ export interface MessageArgs {
   "services.upkeep.self": { every: string | number }
   "services.upkeep.slow": { time: string | number; tool: string | number }
   "services.upkeep.start": { time: string | number; tool: string | number }
-  "services.wait.new": { names: string | number }
+  "services.wait.tool": { name: string | number }
   "settings.access.count": { count: number }
   "settings.access.ends": { date: string | number }
   "settings.access.endsUnused": { date: string | number }
