@@ -2040,10 +2040,6 @@ export type MessageKey =
   | "calendar.truncated"
   | "calendar.view"
   | "callsp.anonymous"
-  | "callsp.call.line"
-  | "callsp.call.note"
-  | "callsp.call.number"
-  | "callsp.call.when"
   | "callsp.delete.all"
   | "callsp.delete.allText"
   | "callsp.delete.busy"
@@ -2059,8 +2055,6 @@ export type MessageKey =
   | "callsp.delete.talk"
   | "callsp.delete.voicemail"
   | "callsp.delete.what"
-  | "callsp.dial.action"
-  | "callsp.dial.title"
   | "callsp.dock.agent"
   | "callsp.dock.agentSite"
   | "callsp.dock.captions.consent"
@@ -2128,7 +2122,6 @@ export type MessageKey =
   | "callsp.dock.useHere"
   | "callsp.dock.voicemail"
   | "callsp.dock.waitCall"
-  | "callsp.error"
   | "callsp.foot.blocked.text"
   | "callsp.foot.blocked.title"
   | "callsp.foot.blocking"
@@ -2151,7 +2144,6 @@ export type MessageKey =
   | "callsp.foot.send"
   | "callsp.foot.unblock"
   | "callsp.history.noticeFailed"
-  | "callsp.history.recording"
   | "callsp.history.side.label"
   | "callsp.history.startMissed"
   | "callsp.keep.days"
@@ -2191,11 +2183,6 @@ export type MessageKey =
   | "callsp.new.title"
   | "callsp.new.to"
   | "callsp.noVoice"
-  | "callsp.note.agent"
-  | "callsp.note.blocked"
-  | "callsp.note.recording"
-  | "callsp.note.spam"
-  | "callsp.note.voicemail"
   | "callsp.notice.change"
   | "callsp.notice.dialog.accept"
   | "callsp.notice.dialog.allowed.automations"
@@ -2280,9 +2267,6 @@ export type MessageKey =
   | "callsp.record.position"
   | "callsp.record.positionText"
   | "callsp.record.waits"
-  | "callsp.search.empty"
-  | "callsp.search.label"
-  | "callsp.search.placeholder"
   | "callsp.sip.check.action"
   | "callsp.sip.check.failed"
   | "callsp.sip.check.hint"
@@ -2433,37 +2417,27 @@ export type MessageKey =
   | "callsp.voicemail.description"
   | "callsp.wait.action"
   | "callsp.wait.again"
-  | "callsp.wait.answered"
-  | "callsp.wait.call"
   | "callsp.wait.calls.notAnswered"
   | "callsp.wait.calls.notRecorded"
   | "callsp.wait.calls.pause"
   | "callsp.wait.calls.play"
   | "callsp.wait.callsTitle"
-  | "callsp.wait.cancel"
   | "callsp.wait.code.another"
-  | "callsp.wait.code.copy"
   | "callsp.wait.code.for"
   | "callsp.wait.code.forTask"
-  | "callsp.wait.code.label"
   | "callsp.wait.code.over"
   | "callsp.wait.code.send"
-  | "callsp.wait.code.sent"
   | "callsp.wait.copyNumber"
   | "callsp.wait.copyOwn"
   | "callsp.wait.done"
   | "callsp.wait.ended.text"
   | "callsp.wait.extension"
-  | "callsp.wait.from.hint"
   | "callsp.wait.from.invalid"
-  | "callsp.wait.from.label"
   | "callsp.wait.full"
   | "callsp.wait.give"
   | "callsp.wait.gone.description"
   | "callsp.wait.gone.title"
-  | "callsp.wait.hidden"
   | "callsp.wait.hiddenNumber"
-  | "callsp.wait.hint"
   | "callsp.wait.left"
   | "callsp.wait.live.answered"
   | "callsp.wait.live.listening"
@@ -2488,7 +2462,6 @@ export type MessageKey =
   | "callsp.wait.number.none"
   | "callsp.wait.number.own"
   | "callsp.wait.number.task"
-  | "callsp.wait.open"
   | "callsp.wait.over.again"
   | "callsp.wait.over.refuse"
   | "callsp.wait.over.waited"
@@ -2498,7 +2471,6 @@ export type MessageKey =
   | "callsp.wait.place.task"
   | "callsp.wait.ring.answers"
   | "callsp.wait.ring.inNumber"
-  | "callsp.wait.ring.silent"
   | "callsp.wait.row.site"
   | "callsp.wait.row.task"
   | "callsp.wait.row.you"
@@ -2514,7 +2486,6 @@ export type MessageKey =
   | "callsp.wait.task"
   | "callsp.wait.taskSite"
   | "callsp.wait.timeLeft"
-  | "callsp.wait.title"
   | "callsp.wait.view.ended"
   | "callsp.wait.view.hidden"
   | "callsp.wait.view.in"
@@ -2744,7 +2715,6 @@ export type MessageKey =
   | "contacts.detail.label"
   | "contacts.dup.failed"
   | "contacts.dup.merged"
-  | "contacts.dup.notice"
   | "contacts.edit.error"
   | "contacts.edit.title"
   | "contacts.empty.description"
@@ -3171,19 +3141,11 @@ export type MessageKey =
   | "inbox.calendar.view.month"
   | "inbox.calendar.view.week"
   | "inbox.calendar.view.year"
-  | "inbox.calls.agents.answer.all"
   | "inbox.calls.agents.signUp.aria"
   | "inbox.calls.agents.signUp.description"
   | "inbox.calls.agents.signUp.label"
   | "inbox.calls.agents.title"
-  | "inbox.calls.composer.from"
-  | "inbox.calls.composer.label"
-  | "inbox.calls.composer.noSms"
-  | "inbox.calls.composer.noSmsReason"
-  | "inbox.calls.composer.placeholder"
   | "inbox.calls.history.callBack"
-  | "inbox.calls.history.label"
-  | "inbox.calls.history.voicemail"
   | "inbox.calls.line.calls"
   | "inbox.calls.line.capability.sms"
   | "inbox.calls.line.capability.voice"
@@ -3193,15 +3155,6 @@ export type MessageKey =
   | "inbox.calls.lineSettings.title"
   | "inbox.calls.lines.add"
   | "inbox.calls.lines.title"
-  | "inbox.calls.messages.code"
-  | "inbox.calls.messages.empty.description"
-  | "inbox.calls.messages.empty.title"
-  | "inbox.calls.messages.line.all"
-  | "inbox.calls.messages.line.label"
-  | "inbox.calls.messages.list.label"
-  | "inbox.calls.messages.spamLikely"
-  | "inbox.calls.messages.youPrefix"
-  | "inbox.calls.recent.view"
   | "inbox.calls.services.sip.description"
   | "inbox.calls.services.sip.name"
   | "inbox.calls.services.telnyx"
@@ -3224,20 +3177,9 @@ export type MessageKey =
   | "inbox.calls.spending.title"
   | "inbox.calls.status"
   | "inbox.calls.subtitle"
-  | "inbox.calls.tabs.calls"
   | "inbox.calls.tabs.label"
-  | "inbox.calls.tabs.messages"
   | "inbox.calls.tabs.numbers"
   | "inbox.calls.tabs.recent"
-  | "inbox.calls.thread.addContact"
-  | "inbox.calls.thread.block"
-  | "inbox.calls.thread.call"
-  | "inbox.calls.thread.codeSource"
-  | "inbox.calls.thread.label"
-  | "inbox.calls.thread.markUnread"
-  | "inbox.calls.thread.phishing.detail"
-  | "inbox.calls.thread.phishing.title"
-  | "inbox.calls.thread.they"
   | "inbox.changes"
   | "inbox.contacts.access.apps.empty"
   | "inbox.contacts.access.apps.title"
@@ -3261,12 +3203,7 @@ export type MessageKey =
   | "inbox.contacts.access.who"
   | "inbox.contacts.calls.empty.description"
   | "inbox.contacts.calls.empty.title"
-  | "inbox.contacts.calls.filter.agent"
-  | "inbox.contacts.calls.filter.blocked"
-  | "inbox.contacts.calls.filter.label"
-  | "inbox.contacts.calls.filter.missed"
   | "inbox.contacts.calls.list.label"
-  | "inbox.contacts.calls.missedToday"
   | "inbox.contacts.log.description"
   | "inbox.contacts.log.label"
   | "inbox.contacts.log.open"
@@ -3278,9 +3215,6 @@ export type MessageKey =
   | "inbox.contacts.people.list.label"
   | "inbox.contacts.people.merge"
   | "inbox.contacts.people.new"
-  | "inbox.contacts.people.recentCalls.empty"
-  | "inbox.contacts.people.recentCalls.label"
-  | "inbox.contacts.people.recentCalls.title"
   | "inbox.contacts.people.search.label"
   | "inbox.contacts.people.search.placeholder"
   | "inbox.contacts.screening.spam"
@@ -3862,11 +3796,6 @@ export type MessageKey =
   | "numbersp.account.remove.confirm"
   | "numbersp.accounts.title"
   | "numbersp.agents.signUp.none"
-  | "numbersp.blocked.unblock"
-  | "numbersp.calls.empty.description"
-  | "numbersp.calls.empty.title"
-  | "numbersp.calls.history.description"
-  | "numbersp.composer.paused"
   | "numbersp.error"
   | "numbersp.line.none"
   | "numbersp.line.sms.off"
@@ -3876,11 +3805,6 @@ export type MessageKey =
   | "numbersp.lineSettings.save"
   | "numbersp.lines.empty.description"
   | "numbersp.lines.empty.title"
-  | "numbersp.new.line"
-  | "numbersp.new.title"
-  | "numbersp.new.to.invalid"
-  | "numbersp.new.to.label"
-  | "numbersp.new.write"
   | "numbersp.provider.plivo"
   | "numbersp.provider.telnyx"
   | "numbersp.provider.twilio"
@@ -3892,7 +3816,6 @@ export type MessageKey =
   | "numbersp.release.provider"
   | "numbersp.release.title"
   | "numbersp.release.unlink"
-  | "numbersp.send.error"
   | "numbersp.service.plivo"
   | "numbersp.service.zadarma"
   | "numbersp.spam.description"
@@ -3910,14 +3833,6 @@ export type MessageKey =
   | "numbersp.spending.unknown"
   | "numbersp.status"
   | "numbersp.statusSpend"
-  | "numbersp.thread.blockedNote"
-  | "numbersp.thread.empty.description"
-  | "numbersp.thread.empty.title"
-  | "numbersp.thread.failedNote"
-  | "numbersp.thread.label"
-  | "numbersp.thread.partialNote"
-  | "numbersp.thread.refusedNote"
-  | "numbersp.thread.unsureNote"
   | "numbersp.usage.balance"
   | "numbersp.usage.cost"
   | "numbersp.usage.monthSpend"
@@ -9012,7 +8927,6 @@ export interface MessageArgs {
   "callsp.dock.elsewhereName": { device: string | number }
   "callsp.foot.from": { line: string | number }
   "callsp.foot.message": { name: string | number }
-  "callsp.history.recording": { name: string | number }
   "callsp.keep.days": { count: number }
   "callsp.notice.on": { phrase: string | number }
   "callsp.preview.failed": { text: string | number }
@@ -9037,11 +8951,9 @@ export interface MessageArgs {
   "callsp.trunk.extension.title": { server: string | number }
   "callsp.trunk.removeConfirm": { name: string | number }
   "callsp.trunk.since": { when: string | number }
-  "callsp.wait.call": { time: string | number }
   "callsp.wait.calls.play": { time: string | number }
   "callsp.wait.code.for": { site: string | number }
   "callsp.wait.left": { time: string | number }
-  "callsp.wait.open": { line: string | number; time: string | number }
   "callsp.wait.over.waited": { line: string | number }
   "callsp.wait.place.from": { number: string | number }
   "callsp.wait.place.line": { line: string | number }
@@ -9103,7 +9015,6 @@ export interface MessageArgs {
   "contacts.count": { count: number }
   "contacts.deleteQuestion": { name: string | number }
   "contacts.dup.merged": { name: string | number }
-  "contacts.dup.notice": { name: string | number }
   "contacts.files.imported": { added: string | number; updated: string | number }
   "contacts.person.callValue": { number: string | number }
   "contacts.person.copy": { value: string | number }
@@ -9194,19 +9105,11 @@ export interface MessageArgs {
   "inbox.action.sent": { action: string | number; device: string | number }
   "inbox.action.unavailable": { device: string | number }
   "inbox.calendar.status": { calendars: number; events: number }
-  "inbox.calls.composer.from": { number: string | number }
   "inbox.calls.history.callBack": { name: string | number }
-  "inbox.calls.history.voicemail": { name: string | number }
   "inbox.calls.lineSettings.title": { label: string | number }
-  "inbox.calls.messages.youPrefix": { text: string | number }
   "inbox.calls.status": { conversations: number; lines: number; spend: string | number }
-  "inbox.calls.thread.call": { name: string | number }
-  "inbox.calls.thread.codeSource": { name: string | number }
-  "inbox.calls.thread.label": { name: string | number }
   "inbox.contacts.access.client.token": { name: string | number }
   "inbox.contacts.access.levelLabel": { label: string | number; level: string | number }
-  "inbox.contacts.calls.missedToday": { count: number }
-  "inbox.contacts.people.recentCalls.label": { name: string | number }
   "inbox.contacts.people.search.placeholder": { count: number }
   "inbox.contacts.status": { contacts: number }
   "inbox.contacts.sync.toggle": { device: string | number }
