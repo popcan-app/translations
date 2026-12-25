@@ -3520,7 +3520,7 @@ const messages: Messages = {
   "internetp.vpn.status.setup": "Down · the tunnel could not be set up, check the config",
   "internetp.vpn.turnOff": "Turn off {name}",
   "internetp.warn.blocklistUnavailable": "A block list could not be read, so this device runs without it until the next update.",
-  "internetp.warn.exitNoDns": "A VPN this device can use has no DNS server it can reach, so apps that go through it can't find addresses. Turn on \"Use the VPN's DNS\" if the VPN's config names a DNS server, or ask the resolver over Plain or TLS.",
+  "internetp.warn.exitNoDns": "A VPN this device can use has no DNS server it can reach, so apps that go through it can't find addresses. Turn on \"Use the VPN's DNS\" if the VPN's config names a DNS server, or have the name service asked openly or over TLS.",
   "internetp.warn.noDnsSteering": "This device can't send app lookups to Popcan, so DNS blocking does not apply to it.",
   "internetp.warn.routedLookupsDirect": "Lookups of apps that use a VPN leave directly on this device, because its image is too old.",
   "internetp.warn.udpBlockedForRouted": "Some apps on this device can use a VPN, so they have no UDP other than DNS.",
