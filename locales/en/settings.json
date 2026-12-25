@@ -554,7 +554,7 @@
   "panel.scope.widgets.write": "Change widgets",
   "panel.security.codes.once": "Each code signs you in once when you lose every passkey. The old codes stop working now. Keep these offline; Popcan does not show them again.",
   "panel.security.passkeyName": "Passkey",
-  "panel.security.password.done": "Password changed",
+  "panel.security.password.done": "Password changed. Other browsers were signed out",
   "panel.security.password.title": "Password",
   "panel.security.password.wrong": "The current password is wrong or the new one is too short",
   "panel.security.reveal.description": "How long after signing in Stash values can be revealed and backups downloaded or restored",
