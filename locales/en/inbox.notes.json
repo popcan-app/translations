@@ -1,12 +1,5 @@
 {
-  "calendar.grid.week": "Accessible name of the week grid.",
-  "calendar.nowAndNext.title": "Heading of a list showing the current and upcoming events.",
   "calls.line.calls": "Label of how incoming calls on this line are routed.",
-  "contacts.access.client.token": "{name} is the name of an access token.",
-  "contacts.access.level.ask": "The agent must ask the user for each action.",
-  "contacts.access.level.yes": "Permission granted without asking.",
-  "contacts.access.levelLabel": "Accessible name of a permission picker: {label} is who and what, {level} the current permission.",
-  "contacts.access.who": "Column header: who gets the permission (agent or app).",
   "contacts.sync.own": "Description of a device whose contacts are not merged with the others.",
   "open.app": "Button: starts the device if needed and opens the app that posted a notification that is gone.",
   "openChat": "Button that opens the agent chat in which this request was made.",

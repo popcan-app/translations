@@ -21,7 +21,6 @@
   "account.problem.secret": "Enter the secret",
   "account.problem.signatureSecret": "Paste the signature secret from Vonage",
   "account.remove.action": "Disconnect",
-  "error": "Something went wrong. Try again.",
   "lineSettings.save": "Save name",
   "provider.plivo": "Plivo",
   "provider.telnyx": "Telnyx",
@@ -31,7 +30,6 @@
   "release.action": "Release",
   "release.confirm": "Type the number to confirm",
   "release.title": "Release {number}?",
-  "spending.balance": "Balance · {name}",
   "spending.limit.none": "No limit",
   "spending.unknown": "Not reported"
 }

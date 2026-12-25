@@ -64,3 +64,11 @@ not the portal.
 Supersedes 12. The maintainer, sole author and rights holder, relicensed translations under the PolyForm Shield License 1.0.0 (formula DECISIONS.md 29). The strings, the `strings` tool and the generated outputs are source available: free to use, at home and at work, to change and to share, but not for providing a product that competes with Popcan. Versions published under Apache-2.0 before this commit stay available under it.
 
 `NOTICE` now exists for the `Required Notice:` and `Licensor Line of Business:` lines. The only third-party text is `CLA.md`, adapted from the Apache agreement; `LICENSES/Apache-2.0.txt` is there for it. popcan and device vendor `gen/` and are under the same licence from the same rights holder, so vendored copies carry no separate notice. Outside contributors accept `CLA.md` (formula DECISIONS.md 30); translators are contributors like everyone else.
+
+## 15. Only what is used stays (2026-12-25)
+
+Supersedes the part of 10 that seeds English from label's pages: those pages are gone, and the words of a screen are written with the screen, in popcan. 944 messages that neither popcan, label nor device uses are removed: words of the first drawings and the `ui` words of kit components that no longer exist. A key counts as used when it stands in popcan's code as a literal, when a template there can produce it, or when `kit.gen.ts` or the device app names it. Templates were read one by one where their prefix is wide.
+
+A key under `ui.` belongs to a component of the kit that exists. A page that needs the same word has a key of its own.
+
+`common.action.manage` and `common.action.search` stay for now although nothing uses them: they are part of the resources device vendors, and leave with its next update.

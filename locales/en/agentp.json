@@ -165,7 +165,6 @@
   "mcpServers.oauth.client.setLabel": "Set the app ID at the provider",
   "mcpServers.oauth.client.title": "App ID at the provider",
   "mcpServers.oauth.client.withSecret": "{id}, with an app secret",
-  "mcpServers.oauth.confirm.action": "Go on",
   "mcpServers.oauth.confirm.text": "{server} sends you to {provider} to sign in. Go on only if you know this provider and expect it here.",
   "mcpServers.oauth.confirm.title": "Sign in at this provider?",
   "mcpServers.oauth.confirm.withSecret": "{server} sends you to {provider} to sign in, and your client secret goes there too. Go on only if this is the provider you got it from.",

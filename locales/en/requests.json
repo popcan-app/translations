@@ -78,6 +78,7 @@
   "inbox.muteLoss": "New messages from it no longer come here.",
   "inbox.status": "{needs, number} waiting, {unread, number} unread",
   "inbox.statusQuiet": "{unread, number} unread",
+  "inbox.unread": "Unread",
   "letter.from": "From",
   "letter.line": "To {to}, from {from}",
   "letter.to": "To",

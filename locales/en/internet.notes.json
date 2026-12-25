@@ -7,9 +7,5 @@
   "page.status": "Screen-reader status line. {resolver} is the DNS resolver name.",
   "routing.exit.block": "Exit that drops the traffic.",
   "routing.fallback.label": "Default rule applied when no other rule matches.",
-  "routing.share.item": "Legend entry; {label} is a route name.",
-  "routing.test.matchedRule": "{number} is the rule's position in the list.",
-  "routing.when.country": "Country the request is going to, not where the device is.",
-  "vpn.add.service.description": "Mullvad and Proton VPN are VPN provider names.",
   "vpn.safety.killSwitch.label": "Stops traffic instead of leaking it outside the VPN."
 }

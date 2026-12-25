@@ -37,7 +37,6 @@
   "open.asleep": "{device} is not running. Start it to open the event.",
   "open.failed": "{device} could not open the event.",
   "open.noApp": "{device} has no calendar app. Install one from Apps to open events there.",
-  "page.subtitle": "Your calendars and your phone's in one view",
   "page.title": "Calendar",
   "phone.empty": "The phone has no calendars yet.",
   "phone.gap.events": "It has an event whose times Popcan cannot tell.",

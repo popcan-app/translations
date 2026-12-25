@@ -149,6 +149,8 @@
   "record.every": "Every call",
   "record.label": "{kind} at {time}",
   "record.manual": "When I press Record",
+  "record.pause": "Pause",
+  "record.play": "Play",
   "record.playFrom": "Play from {time}",
   "record.position": "Position in {label}",
   "record.positionText": "{position} of {duration}",

@@ -9,9 +9,6 @@
   "cta.support": "{frequency, select, month {Support with {amount} a month} other {Support with {amount}}}",
   "empty.description": "Support amounts come with the next update from popcan.app.",
   "empty.title": "Nothing to show yet",
-  "goal.meta": "{supporters, plural, one {# supporter} other {# supporters}} · {days, plural, one {# day left} other {# days left}}",
-  "goal.reached": "Goal reached",
-  "goal.title": "Goal for {month}",
   "help.bug.detail": "Inbox → Support",
   "help.bug.label": "Report a bug",
   "help.star.detail": "Takes a second",
@@ -24,15 +21,9 @@
   "how.monthly": "Monthly",
   "how.once": "One time",
   "how.title": "How often",
-  "money.devices": "Test devices and SIMs",
-  "money.domains": "Domains and email",
-  "money.servers": "Build and image servers",
-  "money.time": "Time for new features",
-  "money.title": "Where the money goes",
   "off.action": "Open Settings",
   "off.description": "Support goes through popcan.app, and it is off. Whoever runs the server can turn popcan.app on again in the server's configuration.",
   "off.title": "popcan.app is off",
-  "page.subtitle": "Free, open and ad-free",
   "page.title": "Support Popcan",
   "status.active": "Active",
   "status.months": "Months supported",
@@ -40,6 +31,5 @@
   "status.none": "None",
   "status.oneTime": "Last one-time gift",
   "status.subscription": "Monthly support",
-  "status.title": "Your support",
-  "story.title": "The story so far"
+  "status.title": "Your support"
 }
