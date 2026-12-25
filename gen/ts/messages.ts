@@ -261,7 +261,6 @@ export type MessageKey =
   | "a11y.voice.confirm.allowed"
   | "a11y.voice.confirm.denied"
   | "a11y.voice.confirm.failed"
-  | "a11y.voice.confirm.hint"
   | "a11y.voice.confirm.many"
   | "a11y.voice.confirm.none"
   | "a11y.voice.error.busy"
@@ -531,19 +530,11 @@ export type MessageKey =
   | "agentp.file.uploading"
   | "agentp.group.may"
   | "agentp.group.model"
-  | "agentp.group.packages"
   | "agentp.leaves.hint"
   | "agentp.leaves.off"
   | "agentp.leaves.title"
-  | "agentp.mcp.create"
   | "agentp.mcp.endpoint"
   | "agentp.mcp.endpointHint"
-  | "agentp.mcp.newToken"
-  | "agentp.mcp.scopes"
-  | "agentp.mcp.scopesHint"
-  | "agentp.mcp.scopesHintLite"
-  | "agentp.mcp.tokenName"
-  | "agentp.mcp.tokenOnce"
   | "agentp.mcpServers.about"
   | "agentp.mcpServers.add"
   | "agentp.mcpServers.auth.bearer"
@@ -644,13 +635,6 @@ export type MessageKey =
   | "agentp.mcpServers.waits.title"
   | "agentp.mcpServers.who"
   | "agentp.mcpServers.whoHint"
-  | "agentp.part.back"
-  | "agentp.part.clients.about"
-  | "agentp.part.connections.about"
-  | "agentp.part.list"
-  | "agentp.part.models.about"
-  | "agentp.part.rules.about"
-  | "agentp.part.servers.about"
   | "agentp.problem.budget"
   | "agentp.problem.consent"
   | "agentp.problem.disabled"
@@ -2331,7 +2315,6 @@ export type MessageKey =
   | "callsp.notice.dialog.waits"
   | "callsp.notice.label"
   | "callsp.notice.own.saved"
-  | "callsp.outgoing.label"
   | "callsp.preview.code"
   | "callsp.preview.failed"
   | "callsp.preview.lure"
@@ -2550,8 +2533,6 @@ export type MessageKey =
   | "callsp.wait.stopAction"
   | "callsp.wait.take"
   | "callsp.wait.takeNote"
-  | "callsp.wait.task"
-  | "callsp.wait.taskSite"
   | "callsp.wait.timeLeft"
   | "callsp.wait.view.ended"
   | "callsp.wait.view.hidden"
@@ -2829,7 +2810,6 @@ export type MessageKey =
   | "contacts.person.callValue"
   | "contacts.person.copy"
   | "contacts.person.delete"
-  | "contacts.person.deleteText"
   | "contacts.person.edit"
   | "contacts.person.email"
   | "contacts.person.from"
@@ -3239,9 +3219,6 @@ export type MessageKey =
   | "inbox.contacts.access.level.yes"
   | "inbox.contacts.access.levelLabel"
   | "inbox.contacts.access.who"
-  | "inbox.contacts.calls.empty.description"
-  | "inbox.contacts.calls.empty.title"
-  | "inbox.contacts.calls.list.label"
   | "inbox.contacts.log.description"
   | "inbox.contacts.log.label"
   | "inbox.contacts.log.open"
@@ -3255,8 +3232,6 @@ export type MessageKey =
   | "inbox.contacts.people.new"
   | "inbox.contacts.people.search.label"
   | "inbox.contacts.people.search.placeholder"
-  | "inbox.contacts.screening.spam"
-  | "inbox.contacts.screening.title"
   | "inbox.contacts.status"
   | "inbox.contacts.subtitle"
   | "inbox.contacts.sync.conflict.aria"
@@ -3274,7 +3249,6 @@ export type MessageKey =
   | "inbox.day.today"
   | "inbox.day.yesterday"
   | "inbox.detail.label"
-  | "inbox.error"
   | "inbox.filter.agents"
   | "inbox.filter.apps"
   | "inbox.filter.label"
@@ -5895,7 +5869,6 @@ export type MessageKey =
   | "settings.panel.link.state.label"
   | "settings.panel.link.state.offHint"
   | "settings.panel.link.state.offLabel"
-  | "settings.panel.link.state.on"
   | "settings.panel.link.title"
   | "settings.panel.minutes"
   | "settings.panel.network.routing"
@@ -9845,7 +9818,6 @@ export interface MessageArgs {
   "a11y.voice.code.filled": { from: "none" | (string & {}) }
   "a11y.voice.confirm.allowed": { title: string | number }
   "a11y.voice.confirm.denied": { title: string | number }
-  "a11y.voice.confirm.hint": { code: string | number }
   "a11y.voice.confirm.many": { code: string | number }
   "a11y.voice.confirm.none": { code: string | number }
   "a11y.voice.intent.choose": { options: string | number }
@@ -10212,7 +10184,6 @@ export interface MessageArgs {
   "callsp.wait.row.task": { line: string | number }
   "callsp.wait.row.you": { line: string | number }
   "callsp.wait.sent.site": { site: string | number }
-  "callsp.wait.taskSite": { site: string | number }
   "cards.asOf": { time: string | number }
   "cards.ask.asks": { who: string | number }
   "cards.ask.confirms": { who: string | number }

@@ -77,7 +77,6 @@
   "person.callValue": "Call {number}",
   "person.copy": "Copy {value}",
   "person.delete": "Delete contact",
-  "person.deleteText": "The contact goes from your contact book. Calls and messages stay and show the number.",
   "person.edit": "Edit",
   "person.email": "Email",
   "person.from": "Call and write from",

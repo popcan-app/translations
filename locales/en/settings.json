@@ -886,7 +886,6 @@
   "panel.link.state.label": "popcan.app",
   "panel.link.state.offHint": "Whoever runs the server turned popcan.app off in its configuration (POPCAN_APP_LINK). No news and no achievements come.",
   "panel.link.state.offLabel": "Off",
-  "panel.link.state.on": "On",
   "panel.link.title": "Exchange with popcan.app",
   "panel.minutes": "{count, plural, one {# minute} other {# minutes}}",
   "panel.network.routing": "On the Internet page",

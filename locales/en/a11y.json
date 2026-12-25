@@ -242,7 +242,6 @@
   "voice.confirm.allowed": "Allowed: {title}",
   "voice.confirm.denied": "Refused: {title}",
   "voice.confirm.failed": "The answer could not be given. Try the buttons.",
-  "voice.confirm.hint": "Say “confirm {code}” to allow",
   "voice.confirm.many": "More than one request has the code {code}. Use the buttons.",
   "voice.confirm.none": "No request with the code {code} waits.",
   "voice.error.busy": "The speech model is busy with another phrase.",
