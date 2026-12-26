@@ -250,7 +250,7 @@
   "restore.minutes": "about {count, plural, one {# minute} other {# minutes}} left",
   "restore.noneText": "Popcan can open this place, but there is no backup in it. Perhaps it is one folder deeper.",
   "restore.noneTitle": "There is no backup here",
-  "restore.offCommand": "On the old server, run",
+  "restore.offCommand": "On the old server, run this as root. It stops Popcan and the phone there for good.",
   "restore.offRestart": "It is off, restart",
   "restore.offText": "Your backup is ready. Turn the old server off for good now. Otherwise both answer your calls and write to the same backups.",
   "restore.offTitle": "Is the old server off?",
