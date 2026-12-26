@@ -103,6 +103,7 @@
   "route.problem.other": "This rule cannot be used as it is. Edit it.",
   "route.test.appChoice": "the app's own choice",
   "route.test.missing": "the chosen VPN is gone, so the kill switch decides",
+  "route.test.phone": "the phone's own app, which goes directly whatever the rules say",
   "route.test.strictest": "It fetches for all apps, so the strictest of their rules counts",
   "route.test.uid": "unknown app, blocked until Popcan knows it",
   "route.testText": "See which rule decides",
