@@ -602,6 +602,8 @@
   "erase.goes.title": "Goes for good",
   "erase.noBackup": "The last backup did not finish, or there is none yet. Make one first if you may want anything back.",
   "erase.openAddress": "Open Address",
+  "erase.openServers": "Open Servers",
+  "erase.servers": "{names} still {count, plural, one {belongs} other {belong}} to this Popcan. Remove {count, plural, one {it} other {them}} under Servers first. Otherwise a phone or an app there runs on, and no Popcan can reach it.",
   "erase.stays.backups": "Your backups in every place, and their key",
   "erase.stays.downloads": "Everything you downloaded",
   "erase.stays.elsewhere": "Your accounts at other companies",

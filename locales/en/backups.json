@@ -327,6 +327,8 @@
   "restore.missing": "{count, plural, one {# thing is not in this backup} other {# things are not in this backup}}",
   "restore.phone": "The phone",
   "restore.phoneText": "It comes back only from its own copies",
+  "restore.servers": "Your servers",
+  "restore.serversText": "Those that belong to Popcan now, and the place of your phone. Logins there ask you again.",
   "restore.sound": "Recordings of calls that the backup does not know go away.",
   "restore.stays": "Stays as it is",
   "restore.text": "Popcan goes back to that time. What changed since then is replaced. Popcan makes a backup of now first, if there is room.",

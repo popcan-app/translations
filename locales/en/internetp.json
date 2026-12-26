@@ -70,6 +70,7 @@
   "error.dns": "The server refused these DNS settings. Check the servers and domains.",
   "error.duplicateKey": "Another VPN connection already uses this config's private key.",
   "error.exitUnavailable": "This VPN connection is not up.",
+  "error.exitsFull": "There cannot be more VPN connections. Remove one first. Servers that share their internet count too.",
   "error.generic": "Something went wrong. Try again.",
   "error.limit": "The limit is reached. Remove something first.",
   "error.name": "This name is empty or too long.",
