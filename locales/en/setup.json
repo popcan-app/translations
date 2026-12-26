@@ -213,6 +213,7 @@
   "restore.cutText": "The end of the file is missing. That happens when a download stopped halfway. Download it once more on your old server, and wait until it is finished.",
   "restore.cutTitle": "Part of the file is missing",
   "restore.day": "Backup",
+  "restore.dayPartly": "Some backups there are damaged and are not in this list. The newest may be among them.",
   "restore.dayText": "All of these open with your key. Nothing has changed yet.",
   "restore.dayTitle": "Which day?",
   "restore.do": "Restore",

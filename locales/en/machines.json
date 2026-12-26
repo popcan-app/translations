@@ -114,7 +114,7 @@
   "error.outdated": "This server needs the new Popcan first.",
   "error.phone": "There is a phone already, and it cannot be moved yet. Delete it first to make a new one elsewhere.",
   "error.state": "Not possible while the server is being updated or removed.",
-  "error.used": "Something still runs there.",
+  "error.used": "Something still runs there. If it is a phone from before, delete it with a new command that ends with --delete-phone.",
   "exit.ask.confirm": "Turn on",
   "exit.ask.text": "You can then pick {name} for an app of your phone. Websites see the address of that place. Some shops and banks turn away addresses of rented servers. What an app does there counts as done by you.",
   "exit.ask.title": "Use the internet from {name}?",
