@@ -1,8 +1,13 @@
 {
   "app.onRequest": "A service of a compose file under profiles, dropped with the code only-on-request; {name} is its name.",
+  "lasting.minutes": "A rounded length of time, for the copy or for how long something is off.",
   "one.hood.cores": "{kind} is Intel or AMD, or ARM.",
+  "phone.back.confirmLost": "Button of a warning: the owner says that the lost server is off for good, and the phone starts from its older data.",
   "phone.unnamed": "Stands for the name of a server at the start of a sentence, while its name is not known.",
+  "progress.done": "Read out after the name of a finished step.",
+  "progress.now": "Read out after the name of the step that runs now.",
   "row.phone": "In a list after Popcan: Popcan, your phone and 4 apps.",
   "state.tight": "Its memory or disk is nearly full.",
+  "unnamed": "Stands in sentences for the name of a server that is not known, as in “It runs on the other server now”.",
   "way.panel": "There is no direct connection; everything goes through the address of the panel, which is slower."
 }

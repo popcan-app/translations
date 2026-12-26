@@ -5,10 +5,11 @@
   "asks.row": "State of an app in the list: it waits until the owner allows its plan.",
   "change.less": "Shown after a change that takes rights or memory away.",
   "change.more": "Shown after a change that gives the app more rights or more memory.",
-  "job.stepDone": "Read out after the name of a finished step.",
-  "job.stepNow": "Read out after the name of the step that runs now.",
+  "copies.trigger.schedule": "Why a copy of an app was made: the plan did it.",
   "line.movingTag": "The name of a program without a fixed version, such as latest.",
+  "phase.again": "A step of a move or an update: the address of the app opens again.",
   "review.refuse": "Button beside Apply the change, and the confirmation of it: the app keeps the file it runs from.",
   "state.running": "State of an app: it is running.",
-  "state.starting": "State of an app: it was started and its page does not answer yet."
+  "state.starting": "State of an app: it was started and its page does not answer yet.",
+  "version.same": "A new build under the version number that already runs."
 }
