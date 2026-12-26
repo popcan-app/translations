@@ -385,6 +385,7 @@
   "trouble.hostKey": "The server shows another key than the one you accepted. Find out why before you accept a new one.",
   "trouble.interrupted": "Popcan stopped while it was at work.",
   "trouble.key": "The backup key does not open the backups there.",
+  "trouble.locked": "Something else works on these backups now, or was cut off there. Try again later. If it stays so, choose another folder.",
   "trouble.newer": "It was made by a newer Popcan. Update Popcan first.",
   "trouble.noSftp": "The server offers no SFTP.",
   "trouble.noSpace": "There is not enough room.",

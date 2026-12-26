@@ -1644,6 +1644,7 @@ export type MessageKey =
   | "auth.action.continue"
   | "auth.action.copyCommand"
   | "auth.action.home"
+  | "auth.aside.asked.text"
   | "auth.aside.late.back"
   | "auth.aside.late.look"
   | "auth.aside.late.text"
@@ -1665,6 +1666,9 @@ export type MessageKey =
   | "auth.aside.replaced.other"
   | "auth.aside.replaced.text"
   | "auth.aside.replaced.title"
+  | "auth.aside.silent.back"
+  | "auth.aside.silent.text"
+  | "auth.aside.silent.title"
   | "auth.aside.starting.text"
   | "auth.aside.waits.text"
   | "auth.aside.waits.title"
@@ -2156,6 +2160,7 @@ export type MessageKey =
   | "backups.trouble.hostKey"
   | "backups.trouble.interrupted"
   | "backups.trouble.key"
+  | "backups.trouble.locked"
   | "backups.trouble.newer"
   | "backups.trouble.noSftp"
   | "backups.trouble.noSpace"
@@ -4283,6 +4288,7 @@ export type MessageKey =
   | "machines.problem.outdated"
   | "machines.problem.processor"
   | "machines.problem.shared"
+  | "machines.problem.starting"
   | "machines.problem.taken"
   | "machines.progress.done"
   | "machines.progress.now"
@@ -10974,6 +10980,7 @@ export interface MessageArgs {
   "auth.aside.moved.point": { address: string | number }
   "auth.aside.open": { address: string | number }
   "auth.aside.point.text": { address: string | number }
+  "auth.aside.silent.back": { minutes: number }
   "auth.back.left": { count: number }
   "auth.confirm.paused": { minutes: number }
   "auth.confirm.pausedPasskey": { minutes: number }
