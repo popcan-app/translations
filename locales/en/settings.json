@@ -245,6 +245,8 @@
   "address.apps.problem.failed": "The names could not be brought up to date. Popcan tries again by itself.",
   "address.apps.problem.panel": "Popcan has no address of its own yet, so nobody can sign in when they open an app. Set one under Address.",
   "address.apps.problem.port": "The port for apps is closed on your server. Set APPS_PORT=8082 in /etc/conf.d/popcan there and run popcan-server.",
+  "address.apps.problem.ports": "The ports for apps, 8100 to 8163, are closed on your server.",
+  "address.apps.problem.public": "Apps stay closed here, because others could read your passwords on the way.",
   "address.apps.problem.rights": "The token Popcan kept lacks a right. It needs Cloudflare Tunnel: Edit, DNS: Edit and Zone: Read.",
   "address.apps.problem.token": "Cloudflare no longer accepts the token Popcan kept. Without a new one it cannot make or delete names.",
   "address.apps.problem.tunnel": "The tunnel is not connected, so no app opens from outside. The page Address says why.",
