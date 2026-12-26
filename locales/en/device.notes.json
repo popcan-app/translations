@@ -1,4 +1,5 @@
 {
+  "autofill.notFilled": "Short message on the phone after the owner picked a saved login and no field took it.",
   "compose.email": "Label of the share target that writes an email.",
   "compose.messages": "Label of the share target that sends a text message.",
   "compose.phone": "Label of the dial target.",

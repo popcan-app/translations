@@ -1,4 +1,5 @@
 {
+  "autofill.notFilled": "This login was not filled in. Copy it from Stash and paste it here.",
   "compose.email": "Email",
   "compose.messages": "Messages",
   "compose.phone": "Phone",
