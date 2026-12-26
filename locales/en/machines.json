@@ -519,7 +519,7 @@
   "remove.busy.text": "Move or delete these first. Then this server can go.",
   "remove.busy.title": "{name} is still in use",
   "remove.done.rented": "Do you still rent it? Cancel it at the company, or it goes on costing money.",
-  "remove.done.text": "Popcan's data there is deleted, and it cannot come back without a new command.",
+  "remove.done.text": "Popcan's data there is deleted, and it cannot come back without a new command. If Popcan itself ran there before, data of that time and backups may stay on its disk.",
   "remove.done.title": "The server is removed",
   "remove.kept.copies": "{count, plural, one {# copy of your phone beside it goes too} other {# copies of your phone beside it go too}}",
   "remove.kept.copiesUnknown": "Copies of your phone may lie beside it and go too",
