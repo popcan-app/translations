@@ -1730,6 +1730,7 @@ export type MessageKey =
   | "auth.session.stay"
   | "auth.signIn.forgot"
   | "auth.signIn.insecure"
+  | "auth.signIn.invited"
   | "auth.signIn.passkey"
   | "auth.signIn.passkeyText"
   | "auth.signIn.passwordText"
@@ -4244,6 +4245,92 @@ export type MessageKey =
   | "mailp.tabs.label"
   | "mailp.tabs.mail"
   | "mailp.tabs.setup"
+  | "member.account.about"
+  | "member.account.browsers"
+  | "member.account.here"
+  | "member.account.keysAbout"
+  | "member.account.keysHere"
+  | "member.account.out"
+  | "member.account.outOthers"
+  | "member.account.outOthersHint"
+  | "member.account.outOthersQuestion"
+  | "member.account.passkeys"
+  | "member.account.removeHint"
+  | "member.account.sees"
+  | "member.account.seesHint"
+  | "member.account.since"
+  | "member.account.title"
+  | "member.add.again"
+  | "member.add.confirm"
+  | "member.add.confirmText"
+  | "member.add.stopped"
+  | "member.app.login"
+  | "member.app.loginHint"
+  | "member.app.loginName"
+  | "member.app.loginPassword"
+  | "member.app.loginShow"
+  | "member.app.noAddress"
+  | "member.app.open"
+  | "member.app.stopped"
+  | "member.error.generic"
+  | "member.error.refused"
+  | "member.error.stopped"
+  | "member.home.hello"
+  | "member.home.none"
+  | "member.home.noneText"
+  | "member.home.text"
+  | "member.home.title"
+  | "member.in.again"
+  | "member.in.againTitle"
+  | "member.in.apps"
+  | "member.in.cannot"
+  | "member.in.cannotTitle"
+  | "member.in.make"
+  | "member.in.noApps"
+  | "member.in.ready"
+  | "member.in.readyGo"
+  | "member.in.readyTitle"
+  | "member.in.stopped"
+  | "member.in.stranger"
+  | "member.in.title"
+  | "member.in.waiting"
+  | "member.in.waitingTitle"
+  | "member.link.checking"
+  | "member.link.gone"
+  | "member.link.goneTitle"
+  | "member.link.late"
+  | "member.link.lateTitle"
+  | "member.link.used"
+  | "member.link.usedTitle"
+  | "member.off.text"
+  | "member.off.title"
+  | "member.open.address"
+  | "member.open.addressTitle"
+  | "member.open.apps"
+  | "member.open.closed"
+  | "member.open.closedTitle"
+  | "member.open.gone"
+  | "member.open.goneTitle"
+  | "member.open.member"
+  | "member.open.opening"
+  | "member.open.owner"
+  | "member.open.stale"
+  | "member.open.staleTitle"
+  | "member.open.who"
+  | "member.open.whoTitle"
+  | "member.other.text"
+  | "member.other.title"
+  | "member.sign.again"
+  | "member.sign.againTitle"
+  | "member.sign.lost"
+  | "member.sign.lostTitle"
+  | "member.sign.noKey"
+  | "member.sign.out"
+  | "member.sign.outTitle"
+  | "member.sign.text"
+  | "member.sign.title"
+  | "member.unreachable.text"
+  | "member.unreachable.title"
   | "news.article.truncated"
   | "news.filter.images"
   | "news.filter.label"
@@ -4922,6 +5009,86 @@ export type MessageKey =
   | "pages.waiting.failed"
   | "pages.waiting.params"
   | "pages.waiting.title"
+  | "people.about"
+  | "people.address.missing"
+  | "people.address.missingHint"
+  | "people.address.open"
+  | "people.app.gone"
+  | "people.app.may"
+  | "people.apps.hint"
+  | "people.apps.none"
+  | "people.apps.onlyYou"
+  | "people.apps.title"
+  | "people.apps.who"
+  | "people.apps.youAnd"
+  | "people.empty"
+  | "people.field.email"
+  | "people.field.emailBad"
+  | "people.field.emailHint"
+  | "people.field.name"
+  | "people.field.nameHint"
+  | "people.field.nameMissing"
+  | "people.gone.back"
+  | "people.gone.text"
+  | "people.invite.about"
+  | "people.invite.apps"
+  | "people.invite.submit"
+  | "people.invite.title"
+  | "people.link.address"
+  | "people.link.addressHint"
+  | "people.link.copied"
+  | "people.link.copy"
+  | "people.link.label"
+  | "people.link.once"
+  | "people.link.onceHint"
+  | "people.link.shown"
+  | "people.link.shownHint"
+  | "people.link.text"
+  | "people.link.title"
+  | "people.list.title"
+  | "people.login.about"
+  | "people.login.change"
+  | "people.login.changeOf"
+  | "people.login.forget"
+  | "people.login.forgetHint"
+  | "people.login.forgetOf"
+  | "people.login.give"
+  | "people.login.giveOf"
+  | "people.login.given"
+  | "people.login.name"
+  | "people.login.none"
+  | "people.login.password"
+  | "people.login.title"
+  | "people.one.about"
+  | "people.one.apps"
+  | "people.one.appsHint"
+  | "people.one.change"
+  | "people.one.edit"
+  | "people.one.nameAndEmail"
+  | "people.one.noEmail"
+  | "people.one.passkeys"
+  | "people.one.passkeysHint"
+  | "people.one.remove"
+  | "people.one.removeHint"
+  | "people.one.removeQuestion"
+  | "people.one.signOut"
+  | "people.one.signOutConfirm"
+  | "people.one.signOutHint"
+  | "people.one.signOutQuestion"
+  | "people.one.withdraw"
+  | "people.one.withdrawConfirm"
+  | "people.one.withdrawHint"
+  | "people.one.withdrawQuestion"
+  | "people.relink.ask"
+  | "people.relink.hint"
+  | "people.relink.question"
+  | "people.state.ended"
+  | "people.state.endedHint"
+  | "people.state.here"
+  | "people.state.invited"
+  | "people.state.invitedHint"
+  | "people.state.may"
+  | "people.state.mayNone"
   | "requests.about.calendar.free"
   | "requests.about.calendar.unread"
   | "requests.about.deletes"
@@ -6148,6 +6315,14 @@ export type MessageKey =
   | "settings.map.notifications.about"
   | "settings.map.notifications.label"
   | "settings.map.paused"
+  | "settings.map.people.about"
+  | "settings.map.people.label"
+  | "settings.map.personApp.about"
+  | "settings.map.personApp.label"
+  | "settings.map.personInvite.about"
+  | "settings.map.personInvite.label"
+  | "settings.map.personOne.about"
+  | "settings.map.personOne.label"
   | "settings.map.popcan.about"
   | "settings.map.popcan.label"
   | "settings.map.rules.about"
@@ -10171,6 +10346,23 @@ export interface MessageArgs {
   "mailp.people.more": { count: number }
   "mailp.remove.title": { name: string | number }
   "mailp.search.none.title": { text: string | number }
+  "member.account.about": { host: string | number }
+  "member.account.sees": { host: string | number }
+  "member.account.seesHint": { host: string | number }
+  "member.account.since": { time: string | number }
+  "member.app.login": { app: string | number }
+  "member.app.loginHint": { app: string | number; host: string | number }
+  "member.app.noAddress": { host: string | number }
+  "member.app.stopped": { host: string | number }
+  "member.home.hello": { name: string | number }
+  "member.home.noneText": { host: string | number }
+  "member.home.text": { count: number; host: string | number }
+  "member.in.againTitle": { name: string | number }
+  "member.in.apps": { apps: string | number; host: string | number }
+  "member.in.noApps": { host: string | number }
+  "member.in.readyTitle": { name: string | number }
+  "member.in.stranger": { host: string | number }
+  "member.in.title": { host: string | number; name: string | number }
   "news.status.on": { ago: string | number; count: number }
   "numbers.account.checkedAt": { time: string | number }
   "numbers.account.connectedAt": { time: string | number }
@@ -10303,6 +10495,40 @@ export interface MessageArgs {
   "pages.shared.warning.codeValues": { count: number; names: string | number }
   "pages.shared.warning.opensReadable": { link: string | number }
   "pages.shared.warning.sends": { name: string | number }
+  "people.app.may": { app: string | number; name: string | number }
+  "people.apps.who": { names: string | number }
+  "people.apps.youAnd": { name: string | number }
+  "people.link.addressHint": { host: string | number }
+  "people.link.label": { name: string | number }
+  "people.link.once": { date: string | number }
+  "people.link.onceHint": { name: string | number }
+  "people.link.text": { name: string | number }
+  "people.link.title": { name: string | number }
+  "people.login.about": { name: string | number }
+  "people.login.changeOf": { app: string | number }
+  "people.login.forget": { app: string | number }
+  "people.login.forgetHint": { app: string | number; name: string | number }
+  "people.login.forgetOf": { app: string | number }
+  "people.login.giveOf": { app: string | number }
+  "people.login.given": { name: string | number }
+  "people.login.name": { app: string | number }
+  "people.login.password": { app: string | number }
+  "people.one.about": { name: string | number }
+  "people.one.apps": { name: string | number }
+  "people.one.passkeys": { count: number }
+  "people.one.passkeysHint": { name: string | number }
+  "people.one.remove": { name: string | number }
+  "people.one.removeHint": { name: string | number }
+  "people.one.removeQuestion": { name: string | number }
+  "people.one.signOutHint": { name: string | number }
+  "people.one.signOutQuestion": { name: string | number }
+  "people.one.withdrawHint": { name: string | number }
+  "people.one.withdrawQuestion": { name: string | number }
+  "people.relink.hint": { name: string | number }
+  "people.relink.question": { name: string | number }
+  "people.state.here": { last: string | number; since: string | number }
+  "people.state.invitedHint": { date: string | number }
+  "people.state.may": { apps: string | number }
   "requests.bell.seeCount": { count: number }
   "requests.bell.space": { free: string | number }
   "requests.bell.title": { count: number }
