@@ -382,6 +382,7 @@
   "trouble.none": "There is no backup here.",
   "trouble.older": "It was made by an older Popcan, which this one cannot read.",
   "trouble.other": "This file has something else in it.",
+  "trouble.phoneAway": "The phone's server does not answer. The phone was not changed. Try again once that server is back.",
   "trouble.places": "Popcan cannot read its list of places.",
   "trouble.protocol": "Something else answers at this address.",
   "trouble.refused": "The place does not allow this. Check the access key and what it may do.",
