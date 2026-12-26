@@ -258,6 +258,7 @@
   "phone.change": "Change",
   "phone.copies.about": "A copy holds the whole phone: every app and its data, encrypted with your backup key. Popcan makes them in the hours for service, while nobody uses the phone.",
   "phone.copies.again": "Popcan tries again on one of the next nights.",
+  "phone.copies.anew": "The copies on this server are damaged and cannot be mended. Popcan makes a new one as soon as nobody uses the phone, which is off for a moment then.",
   "phone.copies.arriving": "The phone of your other server comes here as soon as its Android is downloaded. Do not use this one until then: it is replaced.",
   "phone.copies.bringing": "Bringing back the copy",
   "phone.copies.brokenHint": "These were not saved. Popcan clears them after 30 days.",

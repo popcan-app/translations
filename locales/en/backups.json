@@ -65,6 +65,7 @@
   "contents.where": "Where it is",
   "delete.title": "Delete this backup?",
   "empty.title": "No backups yet",
+  "hero.anyRestart": "This also happens at any other restart, for example after an update or when the server was off. If you do not want that, cancel the restore.",
   "hero.busy.backup": "A backup is running. Restart when it is finished.",
   "hero.busy.phone": "Popcan is working on the phone. Restart when it is finished.",
   "hero.byHandText": "Popcan cannot restart itself here. Run this command on the server, then open this page again.",
