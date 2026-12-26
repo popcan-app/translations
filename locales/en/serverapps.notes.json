@@ -1,0 +1,11 @@
+{
+  "action.again": "Button on a stopped or broken app: opens the review of its file, from which it is installed anew.",
+  "app.part.healthy": "State of one part of an app: it is running.",
+  "asks.row": "State of an app in the list: it waits until the owner allows its plan.",
+  "change.less": "Shown after a change that takes rights or memory away.",
+  "change.more": "Shown after a change that gives the app more rights or more memory.",
+  "job.stepDone": "Read out after the name of a finished step.",
+  "job.stepNow": "Read out after the name of the step that runs now.",
+  "line.movingTag": "The name of a program without a fixed version, such as latest.",
+  "state.running": "State of an app: it is running."
+}
