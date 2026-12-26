@@ -228,7 +228,7 @@
   "problem.budget": "Today's token budget is used up. The agent starts again tomorrow.",
   "problem.consent": "Allow sending data to the model provider before the agent can run.",
   "problem.disabled": "The agent is off.",
-  "problem.external": "{name} is not ready. Check its card in Connections.",
+  "problem.external": "{name} is not ready. Look at it in Settings, under Agents, models and tools.",
   "problem.fix": "Fix it",
   "problem.key": "Connect a model or an external agent before the agent can run.",
   "problem.other": "The agent cannot reach its model provider.",

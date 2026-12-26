@@ -91,7 +91,7 @@
   "need.wallet": "Add, update and remove its own Wallet cards and offers",
   "need.walletRead": "Read every Wallet card, order, ticket and pass, with their numbers",
   "need.web": "Read pages in device browsers",
-  "need.widgets": "Show widgets on the Overview",
+  "need.widgets": "Show widgets on Home",
   "new.message": "Create the skill",
   "new.slug": "Folder name",
   "new.slugHint": "Lowercase letters, digits and dashes, starting with a letter",

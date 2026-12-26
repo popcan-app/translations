@@ -1,8 +1,8 @@
 {
   "arrange.done": "Done",
   "arrange.reset": "Show all and reset",
-  "ask.change": "Change my Overview widget “{title}”:",
-  "ask.new": "Make me a widget for my Overview that shows",
+  "ask.change": "Change my Home widget “{title}”:",
+  "ask.new": "Make me a widget for my Home page that shows",
   "builtin.backups.last.failed": "Last backup failed",
   "builtin.backups.last.kept": "{count} kept",
   "builtin.backups.last.none": "No backup yet",
