@@ -167,7 +167,7 @@
   "lost.cancel": "Keep waiting",
   "lost.confirm": "It is gone, remove it",
   "lost.done": "{name} is removed for good. Popcan's data is still on its disk.",
-  "lost.later": "If it still runs somewhere, a phone on it stops by itself after 30 days without Popcan. To use the computer again, type a new command on it.",
+  "lost.later": "If it runs again and reaches Popcan, it turns its apps and its phone off and keeps their data. If it cannot reach Popcan, its apps go on there, so turn it off if you can. To use the computer again, type a new command on it.",
   "lost.next.app": "See whether it can start on another server",
   "lost.next.phone": "See whether it can start on another server",
   "lost.next.title": "What ran there",
