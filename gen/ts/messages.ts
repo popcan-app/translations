@@ -5605,6 +5605,7 @@ export type MessageKey =
   | "requests.voice"
   | "requests.writes"
   | "serverapps.action.address"
+  | "serverapps.action.bringBack"
   | "serverapps.action.continue"
   | "serverapps.action.enterPassword"
   | "serverapps.action.limits"
@@ -5616,6 +5617,7 @@ export type MessageKey =
   | "serverapps.action.secure"
   | "serverapps.action.start"
   | "serverapps.action.startAgain"
+  | "serverapps.action.startEmpty"
   | "serverapps.action.stop"
   | "serverapps.add.check"
   | "serverapps.add.checking"
@@ -5787,6 +5789,7 @@ export type MessageKey =
   | "serverapps.error.copy"
   | "serverapps.error.fit"
   | "serverapps.error.lost"
+  | "serverapps.error.noData"
   | "serverapps.error.notBuilt"
   | "serverapps.error.off"
   | "serverapps.error.registry"
@@ -5933,6 +5936,11 @@ export type MessageKey =
   | "serverapps.log.error"
   | "serverapps.log.part"
   | "serverapps.log.title"
+  | "serverapps.missing.copy"
+  | "serverapps.missing.emptyText"
+  | "serverapps.missing.emptyTitle"
+  | "serverapps.missing.none"
+  | "serverapps.missing.title"
   | "serverapps.move.bytes"
   | "serverapps.move.closed.text"
   | "serverapps.move.closed.title"
@@ -6190,6 +6198,7 @@ export type MessageKey =
   | "serverapps.why.memory"
   | "serverapps.why.memoryLimit"
   | "serverapps.why.memoryMissing"
+  | "serverapps.why.noData"
   | "serverapps.why.notBuilt"
   | "serverapps.why.other"
   | "serverapps.why.otherPlan"
@@ -11774,6 +11783,8 @@ export interface MessageArgs {
   "serverapps.line.unknownTag": { name: string | number }
   "serverapps.line.unknownVariable": { name: string | number }
   "serverapps.list.status": { count: number }
+  "serverapps.missing.copy": { when: string | number }
+  "serverapps.missing.emptyTitle": { title: string | number }
   "serverapps.move.closed.text": { time: string | number }
   "serverapps.move.keep": { name: string | number }
   "serverapps.move.none": { name: string | number }
