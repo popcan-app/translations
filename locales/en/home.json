@@ -34,6 +34,8 @@
   "needs.places.detail": "The server you moved from backed up there. Nothing goes there until you say so",
   "needs.places.open": "Look at them",
   "needs.places.title": "Back up to the same places as before?",
+  "needs.servers.detail": "They worked for the old Popcan and wait for your word.",
+  "needs.servers.open": "Look at them",
   "needs.space.action": "Free up space",
   "needs.space.detail": "{size, number} GB free on the server",
   "phone.notYet": "Your phone is not on yet. Agents can use it once it runs.",
