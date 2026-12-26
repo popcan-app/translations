@@ -887,6 +887,7 @@
   "panel.doctor.memory": "Memory",
   "panel.doctor.nftTproxy": "Transparent proxy",
   "panel.doctor.phone": "Phone",
+  "panel.doctor.phoneBackup": "Backup of the phone",
   "panel.doctor.status.fail": "Failing",
   "panel.doctor.status.ok": "OK",
   "panel.doctor.status.warn": "Check",
