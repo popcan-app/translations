@@ -247,6 +247,7 @@
   "trace.lease": "{event, select, queued {Waiting for the app} granted {Got the app} requeued {Let go and queued again} lost {Lost the app} ended {Let the app go} atomic {Atomic section} other {Lease}}",
   "trace.open": "Trace",
   "trace.other": "{kind}",
+  "trace.session": "{for, select, page {Opened a page} other {Sent a request}} in the browser session {session}",
   "trace.signal": "{kind, select, code {Code} link {Link} other {Message}} from {channel}",
   "trace.signalClaimed": "Code taken by this run",
   "trace.step": "Step {name}",

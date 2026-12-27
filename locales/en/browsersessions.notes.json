@@ -1,0 +1,5 @@
+{
+  "keep.run": "The session is deleted when the run, task or chat turn that made it is over.",
+  "madeBy.client": "A program linked with a key of the owner, by the name of that key.",
+  "madeBy.skill": "The name is the short name of the skill, as in its address."
+}
