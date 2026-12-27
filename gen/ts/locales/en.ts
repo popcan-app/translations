@@ -7496,6 +7496,7 @@ const messages: Messages = {
   "settings.panel.doctor.docker": "Podman",
   "settings.panel.doctor.memory": "Memory",
   "settings.panel.doctor.nftTproxy": "Transparent proxy",
+  "settings.panel.doctor.noBackup": "First backup",
   "settings.panel.doctor.phone": "Phone",
   "settings.panel.doctor.phoneBackup": "Backup of the phone",
   "settings.panel.doctor.status.fail": "Failing",

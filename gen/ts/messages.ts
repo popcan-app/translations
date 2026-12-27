@@ -7511,6 +7511,7 @@ export type MessageKey =
   | "settings.panel.doctor.docker"
   | "settings.panel.doctor.memory"
   | "settings.panel.doctor.nftTproxy"
+  | "settings.panel.doctor.noBackup"
   | "settings.panel.doctor.phone"
   | "settings.panel.doctor.phoneBackup"
   | "settings.panel.doctor.status.fail"

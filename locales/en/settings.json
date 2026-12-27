@@ -887,6 +887,7 @@
   "panel.doctor.docker": "Podman",
   "panel.doctor.memory": "Memory",
   "panel.doctor.nftTproxy": "Transparent proxy",
+  "panel.doctor.noBackup": "First backup",
   "panel.doctor.phone": "Phone",
   "panel.doctor.phoneBackup": "Backup of the phone",
   "panel.doctor.status.fail": "Failing",
