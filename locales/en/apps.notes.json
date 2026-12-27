@@ -1,5 +1,6 @@
 {
   "device.label": "Accessible label of the device switcher.",
+  "extras.capture.browserChoice": "Option in the capture picker of the browser: follow its default, which is off whatever other apps do.",
   "extras.capture.defaultOffChoice": "Option in the capture picker: follow the default, which is off (Settings › Network).",
   "extras.capture.restart": "The device trusts Popcan's certificate only after it restarts once.",
   "extras.contacts.favourites": "Only contacts marked as favourites.",

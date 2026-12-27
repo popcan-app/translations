@@ -71,6 +71,8 @@
   "event.used": "Used the app",
   "event.version": "version {version}",
   "extras.capture.always": "Always",
+  "extras.capture.browser": "Not read by default, so that sites see an ordinary browser. Agents read its pages instead",
+  "extras.capture.browserChoice": "Default for the browser (off)",
   "extras.capture.defaultOff": "Not read, as for every app where you chose nothing (Settings › Advanced)",
   "extras.capture.defaultOffChoice": "Same as others (off)",
   "extras.capture.defaultOn": "Same as others (on)",
