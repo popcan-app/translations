@@ -896,7 +896,7 @@
   "panel.egress.allow": "Allowed",
   "panel.egress.any": "Any",
   "panel.egress.deny": "Blocked",
-  "panel.egress.help": "One name in each line. A star alone allows every site, *.example.com covers all names below it. Blocked names win.",
+  "panel.egress.help": "One name in each line. A star alone allows every site, *.example.com covers all names below it. Blocked names win, for skills too.",
   "panel.egress.hosts": "{count, plural, one {# site} other {# sites}}",
   "panel.egress.invalid": "Not a site name: {hosts}",
   "panel.general.languageNote": "More languages come with translations",

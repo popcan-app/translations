@@ -44,7 +44,7 @@
   "remove.text": "Its pages are closed and its sign-ins are deleted. This cannot be undone.",
   "removeUnused.label": "Remove unused",
   "removeUnused.question": "{count, plural, one {Remove # unused session?} other {Remove # unused sessions?}}",
-  "removeUnused.text": "These sessions are deleted with their sign-ins: {names}. Nothing uses them, no page is open in them, and none is kept until you remove it.",
+  "removeUnused.text": "These sessions are deleted with their sign-ins and pages: {names}. No run or chat uses them, and none is kept until you remove it.",
   "removing": "Removed when the phone is on",
   "separate": "Separate sessions",
   "shared.clear.question": "Sign out of every site in the phone's browser?",
