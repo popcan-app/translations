@@ -4334,8 +4334,6 @@ export type MessageKey =
   | "machines.take.all.text"
   | "machines.take.all.title"
   | "machines.take.all.working"
-  | "machines.take.alone.text"
-  | "machines.take.alone.title"
   | "machines.take.answerFor"
   | "machines.take.app"
   | "machines.take.ask.text"
@@ -4377,6 +4375,7 @@ export type MessageKey =
   | "machines.take.off.text"
   | "machines.take.older.at"
   | "machines.take.older.do"
+  | "machines.take.older.somewhen"
   | "machines.take.older.used"
   | "machines.take.place"
   | "machines.take.refuses.outdated"
@@ -11487,6 +11486,7 @@ export interface MessageArgs {
   "machines.take.may.title": { name: string | number }
   "machines.take.older.at": { name: string | number; when: string | number }
   "machines.take.older.do": { name: string | number }
+  "machines.take.older.somewhen": { name: string | number }
   "machines.take.older.used": { name: string | number }
   "machines.take.place": { name: string | number; what: string | number }
   "machines.take.same": { count: number }
