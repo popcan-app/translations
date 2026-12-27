@@ -313,6 +313,8 @@
   "phone.copies.slow": "The copy is good. The phone took longer than usual to start after it, so check that it is on.",
   "phone.copies.slowOpen": "Open the phone",
   "phone.copies.title": "Copies of the phone",
+  "phone.copies.waits": "Waiting for its turn",
+  "phone.copies.waitsText": "Other work on the backups goes on. The copy begins by itself after it, and the phone stays on until then.",
   "phone.copies.way.hint": "Made {time}. It goes on {date}.",
   "phone.copies.way.label": "Back to the phone from before the update",
   "phone.copies.way.title": "Before the update of the phone's system",
