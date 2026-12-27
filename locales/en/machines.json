@@ -601,7 +601,6 @@
   "take.older.at": "Another one lies on {name}, from {when}",
   "take.older.do": "Use the one on {name}",
   "take.older.somewhen": "Another one lies on {name}",
-  "take.older.used": "The one on {name} is used",
   "take.place": "On {name}. {what}",
   "take.refuses.outdated": "It needs the new Popcan first. You can update it after you took over.",
   "take.refuses.removed": "It was removed after the backup. Let it join again with a new command.",
