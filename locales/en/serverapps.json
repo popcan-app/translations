@@ -180,6 +180,7 @@
   "copies.trigger.manual": "Made when asked",
   "copies.trigger.schedule": "Made by itself",
   "copies.until": "Kept until {date}",
+  "copies.waiting": "On its way to {names}",
   "error.away": "The part of the server that runs apps does not answer. Try again in a minute.",
   "error.broken": "This app does not work at the moment, so it cannot be installed.",
   "error.busy": "Popcan is still working on this app. Wait until it is done.",

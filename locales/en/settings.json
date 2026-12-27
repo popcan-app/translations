@@ -880,6 +880,7 @@
   "panel.copied": "Copied",
   "panel.danger.export.description": "Settings, Inbox, Wallet, contacts and calendars. Without passwords and keys, so it is no backup.",
   "panel.danger.reset.description": "Popcan becomes empty. The phone with its apps and your backups on this server stay.",
+  "panel.doctor.appCopies": "Copies of apps",
   "panel.doctor.binder": "Binder",
   "panel.doctor.cgroupV2": "cgroup v2",
   "panel.doctor.dmaHeap": "DMA heap",
