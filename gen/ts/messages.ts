@@ -6369,6 +6369,9 @@ export type MessageKey =
   | "serverapps.files.gitSettings"
   | "serverapps.files.make"
   | "serverapps.files.more"
+  | "serverapps.files.moved"
+  | "serverapps.files.movedEnv"
+  | "serverapps.files.movedText"
   | "serverapps.files.name.empty"
   | "serverapps.files.name.kept"
   | "serverapps.files.name.letters"
@@ -6514,6 +6517,7 @@ export type MessageKey =
   | "serverapps.line.keyTwice"
   | "serverapps.line.knownPassword"
   | "serverapps.line.later"
+  | "serverapps.line.looksSecret"
   | "serverapps.line.machineAddress"
   | "serverapps.line.machinePart"
   | "serverapps.line.machinePath"
@@ -6546,6 +6550,8 @@ export type MessageKey =
   | "serverapps.line.outside"
   | "serverapps.line.outsideFiles"
   | "serverapps.line.ownApp"
+  | "serverapps.line.ownBeside"
+  | "serverapps.line.ownFileMissing"
   | "serverapps.line.ownNetwork"
   | "serverapps.line.ownRules"
   | "serverapps.line.pathUp"
@@ -6782,6 +6788,8 @@ export type MessageKey =
   | "serverapps.review.changes"
   | "serverapps.review.discard"
   | "serverapps.review.disk"
+  | "serverapps.review.files"
+  | "serverapps.review.filesNew"
   | "serverapps.review.install"
   | "serverapps.review.keep"
   | "serverapps.review.keepText"
@@ -13045,6 +13053,7 @@ export interface MessageArgs {
   "serverapps.files.full": { count: number; size: string | number }
   "serverapps.files.git": { folder: string | number }
   "serverapps.files.more": { name: string | number }
+  "serverapps.files.moved": { count: number }
   "serverapps.files.removeFolder": { name: string | number }
   "serverapps.files.removeFolderText": { count: number }
   "serverapps.files.tooLarge": { name: string | number; size: string | number }
@@ -13077,6 +13086,7 @@ export interface MessageArgs {
   "serverapps.line.kernelRight": { name: string | number }
   "serverapps.line.keyTwice": { name: string | number }
   "serverapps.line.later": { name: string | number }
+  "serverapps.line.looksSecret": { name: string | number }
   "serverapps.line.machinePath": { name: string | number }
   "serverapps.line.missing": { name: string | number }
   "serverapps.line.mountOption": { name: string | number }
@@ -13096,6 +13106,8 @@ export interface MessageArgs {
   "serverapps.line.otherName": { name: string | number }
   "serverapps.line.outsideFiles": { name: string | number }
   "serverapps.line.ownApp": { name: string | number }
+  "serverapps.line.ownBeside": { name: string | number }
+  "serverapps.line.ownFileMissing": { name: string | number }
   "serverapps.line.pathUp": { name: string | number }
   "serverapps.line.placeKept": { name: string | number }
   "serverapps.line.placeholder": { name: string | number }
