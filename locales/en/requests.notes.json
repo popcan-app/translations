@@ -1,8 +1,11 @@
 {
+  "answer.best": "Muted mark beside the option the agent recommends; it is never chosen by itself.",
   "book.no": "Button that declines a booking somebody asks for.",
   "book.yes": "Button that confirms a booking somebody asks for.",
   "change.kept": "Heading of a folded list of rights a skill already has.",
   "chat.hide": "Button that hides an answered request from the chat.",
+  "chat.own": "Placeholder of the chat's box while a question card of the agent is open above it.",
+  "done.again": "Outcome of an older question that a newer one of the same task replaced.",
   "done.elsewhere": "{outcome} is a sentence such as 'You allowed it'; the owner answered in another window.",
   "group.needs": "Heading of the messages that wait for the owner.",
   "letter.line": "One line above a short message: {to} is the recipient, {from} the sender.",
