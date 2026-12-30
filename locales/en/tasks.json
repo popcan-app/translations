@@ -91,6 +91,7 @@
   "hook.text.from": "{what} from {from}",
   "hook.text.named": "{what} named {words}",
   "hook.text.notification": "Notification of {app}",
+  "hook.text.typed": "{what} of type {type}",
   "hook.text.words": "{what} with {words}",
   "hook.type.any": "Any type",
   "hook.type.audio": "Sound",

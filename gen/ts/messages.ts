@@ -10274,6 +10274,7 @@ export type MessageKey =
   | "tasks.hook.text.from"
   | "tasks.hook.text.named"
   | "tasks.hook.text.notification"
+  | "tasks.hook.text.typed"
   | "tasks.hook.text.words"
   | "tasks.hook.type.any"
   | "tasks.hook.type.audio"
@@ -13841,6 +13842,7 @@ export interface MessageArgs {
   "tasks.hook.text.from": { from: string | number; what: string | number }
   "tasks.hook.text.named": { what: string | number; words: string | number }
   "tasks.hook.text.notification": { app: string | number }
+  "tasks.hook.text.typed": { type: string | number; what: string | number }
   "tasks.hook.text.words": { what: string | number; words: string | number }
   "tasks.list.scheduleBy": { name: string | number; schedule: string | number }
   "tasks.page.status": { active: string | number; running: string | number }

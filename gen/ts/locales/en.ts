@@ -10259,6 +10259,7 @@ const messages: Messages = {
   "tasks.hook.text.from": "{what} from {from}",
   "tasks.hook.text.named": "{what} named {words}",
   "tasks.hook.text.notification": "Notification of {app}",
+  "tasks.hook.text.typed": "{what} of type {type}",
   "tasks.hook.text.words": "{what} with {words}",
   "tasks.hook.type.any": "Any type",
   "tasks.hook.type.audio": "Sound",
