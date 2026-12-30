@@ -1,0 +1,12 @@
+{
+  "job.trial": "After the download: the new language or version is tried before it is used.",
+  "language.addHere": "Button when everything the language needs is on the server already, so there is no size to name.",
+  "languages.nameVoice": "{language} is the name of the language in the language of the panel; its own name stands above.",
+  "terms.accept": "Accepts the terms and starts the download at once.",
+  "thanks.asr": "Below the name tinyasr.",
+  "thanks.espeak": "Below the name eSpeak NG.",
+  "thanks.vad": "Below the name Silero VAD.",
+  "update.backText": "{version} is the version that works again.",
+  "voice.facts": "{region} is the name of a country, such as Brazil.",
+  "voice.shared": "In place of a size: the voice shares its download with one that is on the server."
+}

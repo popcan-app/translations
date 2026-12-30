@@ -4,7 +4,7 @@ Read [docs/RULES.md](docs/RULES.md) first: the rules of every popcan-app reposit
 
 translations holds every user-visible string of Popcan: the web panel (`popcan`) and the device image's system app (`device`). label never depends on it (docs/DECISIONS.md 10). The portal (`portal`, private) keeps its own strings in its own repository, English only for now; translations has no portal namespace. It validates every locale against English and generates typed outputs consumers vendor at a pinned commit: a TypeScript module for the web and Android `strings.xml` resources for the device. It never formats messages at runtime, never reads a consumer's code and never publishes anything.
 
-Status: English only (`en`, 58 namespaces, about 10,900 messages: the kit's `<component>Labels`, the panel and the device app). The `strings` tool (`check`, `gen`, `fmt`, `keys`), the generated `gen/ts` and `gen/android`, the vendoring script and its test exist. No second locale, no translation review tooling beyond pull requests, popcan (`ts`) and device (`android`) vendor it. Run `make check` before considering a change done.
+Status: English only (`en`, 59 namespaces, about 11,000 messages: the kit's `<component>Labels`, the panel and the device app). The `strings` tool (`check`, `gen`, `fmt`, `keys`), the generated `gen/ts` and `gen/android`, the vendoring script and its test exist. No second locale, no translation review tooling beyond pull requests, popcan (`ts`) and device (`android`) vendor it. Run `make check` before considering a change done.
 
 ## Layout
 
