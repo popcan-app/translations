@@ -1888,6 +1888,10 @@ export type MessageKey =
   | "backups.contents.stashText"
   | "backups.contents.title"
   | "backups.contents.where"
+  | "backups.copied.all"
+  | "backups.copied.late"
+  | "backups.copied.shared"
+  | "backups.copied.some"
   | "backups.delete.title"
   | "backups.empty.title"
   | "backups.hero.anyRestart"
@@ -1930,7 +1934,9 @@ export type MessageKey =
   | "backups.hero.restartingText"
   | "backups.hero.restoreFailed"
   | "backups.hero.restored"
+  | "backups.hero.restoredCopy"
   | "backups.hero.restoredPhone"
+  | "backups.hero.restoredReadable"
   | "backups.hero.restoredWeek"
   | "backups.hero.running"
   | "backups.hero.runningText"
@@ -12363,6 +12369,10 @@ export interface MessageArgs {
   "backups.contents.left": { why: string | number }
   "backups.contents.of": { time: string | number }
   "backups.contents.size": { size: string | number }
+  "backups.copied.all": { count: number; time: string | number }
+  "backups.copied.late": { names: string | number }
+  "backups.copied.shared": { server: string | number }
+  "backups.copied.some": { copied: string | number; count: string | number; time: string | number }
   "backups.hero.empty.other": { time: string | number }
   "backups.hero.empty.today": { time: string | number }
   "backups.hero.empty.tomorrow": { time: string | number }
@@ -12381,6 +12391,7 @@ export interface MessageArgs {
   "backups.hero.preparingText": { time: string | number }
   "backups.hero.readyText": { time: string | number }
   "backups.hero.restored": { time: string | number }
+  "backups.hero.restoredReadable": { time: string | number }
   "backups.key.name": { date: string | number }
   "backups.list.hint": { count: number; size: string | number }
   "backups.list.moreOf": { when: string | number }
