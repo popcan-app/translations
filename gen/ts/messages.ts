@@ -6002,15 +6002,8 @@ export type MessageKey =
   | "serverapps.action.stop"
   | "serverapps.add.check"
   | "serverapps.add.checking"
-  | "serverapps.add.choose"
-  | "serverapps.add.drop"
-  | "serverapps.add.file"
-  | "serverapps.add.hint"
-  | "serverapps.add.lead"
-  | "serverapps.add.notText"
   | "serverapps.add.placeholder"
   | "serverapps.add.title"
-  | "serverapps.add.tooLarge"
   | "serverapps.answers.hint"
   | "serverapps.answers.title"
   | "serverapps.app.care"
@@ -6761,7 +6754,6 @@ export type MessageKey =
   | "serverapps.reach.write"
   | "serverapps.refuse.text"
   | "serverapps.refuse.title"
-  | "serverapps.refused.hint"
   | "serverapps.refused.list"
   | "serverapps.refused.title"
   | "serverapps.remove.choice"
@@ -12999,7 +12991,6 @@ export interface MessageArgs {
   "serverapps.about.versionChecked": { version: string | number }
   "serverapps.account.kept": { login: string | number }
   "serverapps.account.title": { title: string | number }
-  "serverapps.add.tooLarge": { size: string | number }
   "serverapps.app.partMemory": { memory: string | number }
   "serverapps.app.password": { name: string | number }
   "serverapps.app.qrOf": { title: string | number }
