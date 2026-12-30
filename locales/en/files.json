@@ -36,7 +36,6 @@
   "send.again": "Try again",
   "send.failed": "{app} did not get {name}",
   "send.menu": "Send to…",
-  "send.off": "{app} is off",
   "send.open": "Open {app}",
   "send.sending": "Sending {name} to {app}",
   "send.sent": "{name} was sent to {app}",

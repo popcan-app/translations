@@ -3391,7 +3391,6 @@ export type MessageKey =
   | "files.send.again"
   | "files.send.failed"
   | "files.send.menu"
-  | "files.send.off"
   | "files.send.open"
   | "files.send.sending"
   | "files.send.sent"
@@ -12566,7 +12565,6 @@ export interface MessageArgs {
   "files.newFolder.location": { where: string | number }
   "files.page.status": { count: number; total: string | number; used: string | number }
   "files.send.failed": { app: string | number; name: string | number }
-  "files.send.off": { app: string | number }
   "files.send.open": { app: string | number }
   "files.send.sending": { app: string | number; name: string | number }
   "files.send.sent": { app: string | number; name: string | number }

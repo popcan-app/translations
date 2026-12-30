@@ -3376,7 +3376,6 @@ const messages: Messages = {
   "files.send.again": "Try again",
   "files.send.failed": "{app} did not get {name}",
   "files.send.menu": "Send to…",
-  "files.send.off": "{app} is off",
   "files.send.open": "Open {app}",
   "files.send.sending": "Sending {name} to {app}",
   "files.send.sent": "{name} was sent to {app}",
