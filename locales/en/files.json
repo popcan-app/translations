@@ -40,7 +40,7 @@
   "send.off": "{app} is off",
   "send.open": "Open {app}",
   "send.sending": "Sending {name} to {app}",
-  "send.sent": "{name} is in {app}",
+  "send.sent": "{name} was sent to {app}",
   "send.to": "Send to {app}",
   "toolbar.newFolder": "New folder",
   "toolbar.search.label": "Find in folder",
