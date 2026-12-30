@@ -10254,6 +10254,7 @@ export type MessageKey =
   | "tasks.hook.file.byDownload"
   | "tasks.hook.file.byPrint"
   | "tasks.hook.file.bySaved"
+  | "tasks.hook.file.narrow"
   | "tasks.hook.from.hint"
   | "tasks.hook.from.label"
   | "tasks.hook.from.mailHint"

@@ -10239,6 +10239,7 @@ const messages: Messages = {
   "tasks.hook.file.byDownload": "Downloaded",
   "tasks.hook.file.byPrint": "Printed",
   "tasks.hook.file.bySaved": "Saved by the app",
+  "tasks.hook.file.narrow": "Choose an app or a type, or say a word of the name.",
   "tasks.hook.from.hint": "Numbers or names. Separate them with commas.",
   "tasks.hook.from.label": "From",
   "tasks.hook.from.mailHint": "Addresses, or @domain for everybody there. Separate them with commas.",
