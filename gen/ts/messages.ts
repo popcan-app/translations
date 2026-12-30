@@ -9446,6 +9446,7 @@ export type MessageKey =
   | "skillsp.review.gate.anyway"
   | "skillsp.review.gate.title"
   | "skillsp.review.hidden"
+  | "skillsp.review.hook"
   | "skillsp.review.latest"
   | "skillsp.review.missed"
   | "skillsp.review.mixed"
@@ -13634,6 +13635,7 @@ export interface MessageArgs {
   "skillsp.review.by": { author: string | number; time: string | number }
   "skillsp.review.first": { count: number }
   "skillsp.review.for": { functions: string | number }
+  "skillsp.review.hook": { run: string | number; when: string | number }
   "skillsp.review.mixed": { count: number }
   "skillsp.review.rejectTo": { functions: string | number; time: string | number }
   "skillsp.review.since": { count: number }

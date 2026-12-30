@@ -9431,6 +9431,7 @@ const messages: Messages = {
   "skillsp.review.gate.anyway": "Approve anyway",
   "skillsp.review.gate.title": "The checks did not pass, so the change was not approved",
   "skillsp.review.hidden": "This version has hidden characters that can make code look like something else. Remove them before approving.",
+  "skillsp.review.hook": "{when}, it runs {run}",
   "skillsp.review.latest": "Show the new version",
   "skillsp.review.missed": "These have no effect yet: they need a newer device image",
   "skillsp.review.mixed": "{count, plural, one {# file} other {# files}} to review; some functions were never approved, so their code is shown whole",
