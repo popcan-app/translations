@@ -79,7 +79,7 @@
   "status.off": "Waiting",
   "status.ok": "Ready",
   "status.warn": "Due",
-  "summary.disk.title": "Storage",
+  "summary.disk.title": "Disk space",
   "tap.confirm": "{name} pays. Confirm it in Inbox first.",
   "tap.goesTo": "These go to the skill {skill}.",
   "tap.lost": "The server did not answer, so it is not known whether {name} was done. Check before you press again.",
