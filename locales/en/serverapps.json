@@ -473,6 +473,7 @@
   "history.back": "Go back to this",
   "history.backTo": "Go back to the files of {when}",
   "history.cut": "There is more than is shown here.",
+  "history.download": "Download the newest version",
   "history.hide": "Hide",
   "history.look": "What changed",
   "history.lookOf": "What changed: {when}",
