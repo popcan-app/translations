@@ -8,6 +8,7 @@
   "cloud.ownHint": "{cloud} is Google, Dropbox or Microsoft.",
   "cloud.ownNeeded": "{cloud} is Google, Dropbox or Microsoft.",
   "cloud.pasteHint": "{cloud} is Google, Dropbox or Microsoft.",
+  "cloud.revoke": "{cloud} is Google or Microsoft.",
   "cloud.sealed": "{cloud} is Google, Dropbox or Microsoft.",
   "cloud.signIn": "{cloud} is Google, Dropbox or Microsoft.",
   "cloud.until": "{time} is a clock time.",

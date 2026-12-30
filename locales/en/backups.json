@@ -49,7 +49,7 @@
   "cloud.pasteHint": "{cloud} shows it once you have allowed Popcan.",
   "cloud.pasteWrong": "This is not the code. Copy it again.",
   "cloud.ready": "Signed in as {account}",
-  "cloud.revoke": "Popcan forgets the sign-in. To end it at Microsoft too, remove Popcan from the apps of your account there.",
+  "cloud.revoke": "Popcan forgets the sign-in. To end it at {cloud} too, remove Popcan from the apps of your account there.",
   "cloud.rights": "Popcan sees only its own files there, nothing else of yours.",
   "cloud.saving": "Popcan checks that the backups are there",
   "cloud.sealed": "Everything is encrypted before it leaves this server. {cloud} sees sizes and times, but no names.",
