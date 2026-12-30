@@ -6353,6 +6353,7 @@ const messages: Messages = {
   "serverapps.field.xPopcanStart": "Files below ./files that are copied into the app's own folder while nothing is there. The app can change the copy.",
   "serverapps.field.xPopcanStartFrom": "A file below ./files, or a folder of them.",
   "serverapps.field.xPopcanStartTo": "The place in a folder of the app that a program sees.",
+  "serverapps.field.xPopcanTakes": "The app's own folder where it picks up new files. Files of the phone can be sent there.",
   "serverapps.field.xPopcanVersion": "The form of this block, always 1.",
   "serverapps.field.xPopcanWeb": "The page of the app.",
   "serverapps.field.xPopcanWebForwarded": "false is for an app that refuses the X-Forwarded heads of a proxy.",

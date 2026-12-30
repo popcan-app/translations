@@ -6368,6 +6368,7 @@ export type MessageKey =
   | "serverapps.field.xPopcanStart"
   | "serverapps.field.xPopcanStartFrom"
   | "serverapps.field.xPopcanStartTo"
+  | "serverapps.field.xPopcanTakes"
   | "serverapps.field.xPopcanVersion"
   | "serverapps.field.xPopcanWeb"
   | "serverapps.field.xPopcanWebForwarded"
