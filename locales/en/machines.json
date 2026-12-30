@@ -528,6 +528,7 @@
   "progress.now": "now",
   "progress.size": "{done} of {total}",
   "progress.steps": "What Popcan does",
+  "remove.ask.backups": "This server keeps backups for Popcan. They stay on its disk, but Popcan can no longer reach them or add new ones. Choose another place for backups first.",
   "remove.ask.offline": "{apps} then {count, plural, one {has} other {have}} no internet until you choose another place.",
   "remove.ask.text": "Popcan deletes what it put there and never lets it in again. The computer itself stays yours. A rented one goes on costing money until you cancel it at the company.",
   "remove.ask.title": "Remove {name}?",
