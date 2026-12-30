@@ -72,6 +72,8 @@
   "need.devices": "See the phone and its screens",
   "need.devicesControl": "Tap, type and launch apps",
   "need.devicesShell": "Run device commands",
+  "need.filesRead": "Read the files on the phone",
+  "need.filesWrite": "Rename, move and delete files on the phone",
   "need.host": "Connect to {host}",
   "need.image": "Work with images",
   "need.keyboard": "Use the device keyboard",

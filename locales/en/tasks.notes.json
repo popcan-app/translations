@@ -2,6 +2,8 @@
   "detail.madeBy": "Tag on a task an agent scheduled through its tools. {name} is the agent's name, such as Claude Code.",
   "edit.agentNote": "Note in the editor of a task an agent scheduled. {name} is the agent's name, such as Claude Code. Saving a change to the instructions, function or parameters makes the task the user's own.",
   "filter.agents": "Tasks run by an AI agent, as opposed to scripts",
+  "hook.text.file": "When a task starts, for example: When Chrome prints a PDF.",
+  "hook.text.named": "{what} is a sentence such as: When Chrome prints a PDF; {words} are words in the name of the file.",
   "list.scheduleBy": "A task's schedule in the list, followed by the agent that scheduled it. {schedule} is the schedule text, {name} the agent's name.",
   "madeBy.agent": "Stands in for the agent's name when it is unknown.",
   "new.kind": "Label for choosing between a script task and an AI agent task",

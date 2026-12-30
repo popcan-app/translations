@@ -1,7 +1,10 @@
 {
+  "by.print": "Label of a row whose value is the app that printed the file; the same for by.download and by.saved.",
   "list.asleep.title": "Shown when the phone container is stopped or offline.",
   "newFolder.location": "{where} is a storage location path.",
   "page.status": "Screen-reader status line; {used} and {total} are numbers in GB.",
+  "send.failed": "{app} is an app on the owner's server, such as Paperless; {name} is a file name.",
+  "send.menu": "Button that opens a list of apps on the server.",
   "toolbar.view.label": "Accessible label of the list/grid switcher.",
   "transfer.moreItems": "Lists the first item names, then how many more; {names} is a comma-separated list."
 }
