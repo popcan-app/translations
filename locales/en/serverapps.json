@@ -617,6 +617,7 @@
   "setup.facts": "Checked by Popcan",
   "setup.further": "Set up further with an agent",
   "setup.goOn": "Go on",
+  "setup.guide": "Notes for the next agent",
   "setup.is.fails": "Does not work",
   "setup.is.likely": "Probably, see when you open it",
   "setup.is.off": "Not needed",
