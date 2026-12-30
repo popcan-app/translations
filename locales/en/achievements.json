@@ -20,12 +20,13 @@
   "levelName.level6": "Engineer",
   "levelName.level7": "Architect",
   "levelName.level8": "Legend",
-  "noIdentity": "Link a popcan.app ID to see progress and unlocks. Without one, Popcan only shows the catalog.",
+  "noIdentity": "This server has no popcan.app ID, so Popcan only shows what there is to earn.",
   "off.action": "Open Settings",
   "off.description": "Achievements come from popcan.app, and it is off. Whoever runs the server can turn it on again in the server's configuration.",
   "off.title": "Achievements are off",
   "page.subtitle": "{points} of {max} points",
   "page.title": "Achievements",
   "refresh": "Refresh",
-  "refreshFailed": "popcan.app could not be reached or sent something Popcan refused. The last good copy stays."
+  "refreshFailed": "popcan.app could not be reached or sent something Popcan refused. The last good copy stays.",
+  "statsOff": "Statistics are off on this server, so use brings no new achievements. What you earned stays."
 }
