@@ -129,6 +129,7 @@
   "languages.later": "Popcan cannot show its languages now. You can choose later in Settings, Components.",
   "languages.more": "{count, plural, one {# language and other voices are} other {# languages and other voices are}} in Settings, Components.",
   "languages.none": "Without a language, calls stay sound only. You can choose later in Settings, Components.",
+  "languages.notNow": "Not now",
   "languages.note": "We took these from your browser. {size}, downloaded while you go on.",
   "languages.noteOwn": "{size}, downloaded while you go on.",
   "languages.remove": "Remove {language}",
