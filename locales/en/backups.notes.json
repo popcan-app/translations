@@ -1,9 +1,16 @@
 {
+  "cloud.another": "{account} is an e-mail address or a name.",
+  "cloud.check": "{host} is an address such as google.com/device.",
+  "cloud.free": "Both are sizes of the whole account.",
+  "cloud.open": "{cloud} is Google, Dropbox or Microsoft.",
+  "cloud.signIn": "{cloud} is Google, Dropbox or Microsoft.",
   "key.name": "{date} is the day the key was made.",
   "own.added": "{size} is what the backups grew by, since only changes are stored.",
+  "part.done": "{name} is an app, a skill or a page.",
   "places.count": "{size} is how much they take together.",
   "places.folderDisk": "{path} is a folder on the server.",
   "plan.on": "{preset} is Light, Full or In detail, {time} a clock time.",
   "preset.keep": "Followed by numbers of days, weeks and months.",
+  "sound.hint": "{size} is what all recordings take.",
   "work.copy": "{place} is the name the owner gave a place for backups."
 }
