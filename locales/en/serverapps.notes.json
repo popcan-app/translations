@@ -1,4 +1,5 @@
 {
+  "account.give": "A button. It is the account the owner has in the app.",
   "app.disk": "Label before the size of all data and containers of an app.",
   "app.part.healthy": "State of one part of an app: it is running.",
   "app.qr": "Label beside a QR code with the address of the app.",
@@ -7,6 +8,8 @@
   "change.less": "Shown after a change that takes rights or memory away.",
   "change.more": "Shown after a change that gives the app more rights or more memory.",
   "copies.trigger.schedule": "Why a copy of an app was made: the plan did it.",
+  "known.both": "A warning beside an app: its first name and password are printed in public. {login} and {password} are shown as they are.",
+  "known.text": "Follows known.both or known.password in the same paragraph.",
   "line.movingTag": "The name of a program without a fixed version, such as latest.",
   "offer.asks": "Heading above the questions an app has before it is installed.",
   "offer.kept": "Beside an app that was removed while its data was kept: it can be brought back.",
