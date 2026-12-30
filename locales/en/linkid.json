@@ -38,6 +38,7 @@
   "forget.question": "Forget the ID on this server?",
   "group.hint": "popcan.app knows this server only by this ID. It holds your achievements and support.",
   "group.title": "Your ID",
+  "lettersLost": "{count, plural, one {# letter to support is still on its way and will not arrive.} other {# letters to support are still on their way and will not arrive.}}",
   "merge.consequence": "Its 12 words are sent once for this and are not kept here.",
   "merge.description": "The other ID ends for good. What it earned moves to this one.",
   "merge.field": "12 words of the other ID",

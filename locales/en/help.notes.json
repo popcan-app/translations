@@ -1,0 +1,9 @@
+{
+  "about.legend": "Heading of the list of everything that is sent to support beside the text. Most lines have a checkbox to leave them out.",
+  "about.sent": "Opens the list of what was sent along with a message.",
+  "end.reopen": "{date} is a formatted date.",
+  "entry.again": "Button at a text that was not accepted: puts it into the draft again.",
+  "main.notHere": "Button under the topics. It leads straight to writing.",
+  "safety": "Stands under every ticket. The 12 words are the words of the popcan.app ID.",
+  "state.waitsYou": "State of a ticket: support has answered."
+}

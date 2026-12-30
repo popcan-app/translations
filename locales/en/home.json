@@ -23,6 +23,8 @@
   "idea.code": "Show my gym code",
   "idea.parcels": "Where are my parcels",
   "idea.spent": "What did I spend this week",
+  "needs.help.action": "Read",
+  "needs.help.title": "Support answered",
   "needs.key.broken": "The backup key cannot be read",
   "needs.key.brokenDetail": "No backups are made until you put your saved key back",
   "needs.key.detail": "Without it nobody can open your backups, Popcan included",

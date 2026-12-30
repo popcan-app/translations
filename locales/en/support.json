@@ -9,7 +9,6 @@
   "cta.support": "{frequency, select, month {Support with {amount} a month} other {Support with {amount}}}",
   "empty.description": "Support amounts come with the next update from popcan.app.",
   "empty.title": "Nothing to show yet",
-  "help.bug.detail": "Inbox → Support",
   "help.bug.label": "Report a bug",
   "help.star.detail": "Takes a second",
   "help.star.label": "Star the project",
@@ -31,5 +30,8 @@
   "status.none": "None",
   "status.oneTime": "Last one-time gift",
   "status.subscription": "Monthly support",
-  "status.title": "Your support"
+  "status.title": "Your support",
+  "trouble.payment": "Problem with a payment",
+  "trouble.security": "Report a security problem",
+  "trouble.title": "Something wrong?"
 }
