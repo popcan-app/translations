@@ -188,6 +188,7 @@
   "power.onText": "Android is running on your server.",
   "power.onTitle": "Your phone is on",
   "power.percent": "{percent}%",
+  "power.signatureText": "The Android that was offered was not signed by Popcan, so it was not downloaded. Popcan tries again by itself.",
   "power.size": "{done} of {total}",
   "power.sizeUnknown": "{done} so far",
   "power.slowText": "The connection is slow now. You can go on, or close this page. Popcan keeps downloading.",

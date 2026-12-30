@@ -1194,6 +1194,7 @@
   "upkeep.result.phoneImage": "Updated",
   "upkeep.result.phoneOff": "The phone was off",
   "upkeep.result.rolledBack": "The new one did not come up, so the phone went back to the old one",
+  "upkeep.result.signature": "The new one was not signed by Popcan, so the phone keeps the old one",
   "upkeep.result.slowStart": "Saved, but the phone was slow to start again",
   "upkeep.result.timeout": "Ran out of time",
   "upkeep.result.unsupported": "Not available on this phone",
