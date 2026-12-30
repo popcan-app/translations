@@ -1040,6 +1040,8 @@
   "panel.scope.net.fetch": "Fetch web pages",
   "panel.scope.network.read": "Read internet rules",
   "panel.scope.network.write": "Change internet rules",
+  "panel.scope.packs.read": "See packs and where they come from",
+  "panel.scope.packs.write": "Suggest a pack to you. Only you can add it.",
   "panel.scope.settings.read": "Read settings",
   "panel.scope.settings.write": "Change settings",
   "panel.scope.shell.read": "Read what the panel shows",
