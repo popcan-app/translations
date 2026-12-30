@@ -3264,6 +3264,7 @@ const messages: Messages = {
   "device.passkeys.passkey": "Passkey",
   "device.permission.fakeSignature.description": "Lets the Google services built into this phone show other apps the certificate those apps expect. No other app can use it.",
   "device.permission.fakeSignature.label": "report a different package signature",
+  "device.print.saved": "Saved to Download: {name}",
   "device.recents.clearAll": "Clear all",
   "device.recents.empty": "No recent apps",
   "devices.browser.close": "Close window",

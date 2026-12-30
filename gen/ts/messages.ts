@@ -3279,6 +3279,7 @@ export type MessageKey =
   | "device.passkeys.passkey"
   | "device.permission.fakeSignature.description"
   | "device.permission.fakeSignature.label"
+  | "device.print.saved"
   | "device.recents.clearAll"
   | "device.recents.empty"
   | "devices.browser.close"
@@ -12495,6 +12496,7 @@ export interface MessageArgs {
   "data.group.files": { count: number }
   "data.page.status": { count: number; databases: number }
   "data.profile.item": { id: string | number }
+  "device.print.saved": { name: string | number }
   "devices.details.resourcesValue": { cpu: string | number; memory: string | number }
   "devices.display.popcan": { id: string | number }
   "devices.logs.label": { name: string | number }

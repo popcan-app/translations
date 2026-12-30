@@ -8,6 +8,7 @@
   "passkeys.passkey": "Passkey",
   "permission.fakeSignature.description": "Lets the Google services built into this phone show other apps the certificate those apps expect. No other app can use it.",
   "permission.fakeSignature.label": "report a different package signature",
+  "print.saved": "Saved to Download: {name}",
   "recents.clearAll": "Clear all",
   "recents.empty": "No recent apps"
 }

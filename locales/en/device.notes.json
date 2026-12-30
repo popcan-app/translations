@@ -4,5 +4,6 @@
   "compose.messages": "Label of the share target that sends a text message.",
   "compose.phone": "Label of the dial target.",
   "passkeys.passkey": "Kind of credential shown in the Android credential picker.",
-  "permission.fakeSignature.label": "Android permission label; Android shows it lowercase after 'This app can'."
+  "permission.fakeSignature.label": "Android permission label; Android shows it lowercase after 'This app can'.",
+  "print.saved": "Short notice after an app printed; {name} is the name of the PDF."
 }
