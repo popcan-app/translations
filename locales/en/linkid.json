@@ -65,5 +65,17 @@
   "row.replace.label": "Use another ID",
   "show.description": "These words are the ID. Whoever has them can act as this server on popcan.app. Popcan shows them only now.",
   "show.next": "Next",
-  "show.title": "Your 12 words"
+  "show.title": "Your 12 words",
+  "words.failed": "The ID could not be made. You can make it later in Settings.",
+  "words.kept": "I kept them",
+  "words.later": "Later",
+  "words.laterText": "You find them in Settings, under popcan.app.",
+  "words.restore": "I have an ID already",
+  "words.row.hint": "With them you get this ID back on another server",
+  "words.row.label": "12 words",
+  "words.row.open": "You have not said yet that you kept them",
+  "words.show": "Show the 12 words",
+  "words.text": "Your achievements and support belong to these 12 words. Write them down: with them you get the ID back on another server.",
+  "words.title": "Your popcan.app ID",
+  "words.warning": "Whoever has these words can act as this server on popcan.app."
 }
