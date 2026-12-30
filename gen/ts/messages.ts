@@ -9783,6 +9783,9 @@ export type MessageKey =
   | "stash.done.created"
   | "stash.done.deleted"
   | "stash.done.duplicated"
+  | "stash.done.earlierBack"
+  | "stash.done.earlierGone"
+  | "stash.done.earlierShown"
   | "stash.done.edited"
   | "stash.done.exported"
   | "stash.done.imported"
@@ -9796,6 +9799,10 @@ export type MessageKey =
   | "stash.done.usedOn"
   | "stash.done.value"
   | "stash.duplicate.action"
+  | "stash.earlier.backName"
+  | "stash.earlier.forget"
+  | "stash.earlier.title"
+  | "stash.earlier.when"
   | "stash.export.accept"
   | "stash.export.deleteFile"
   | "stash.export.failed"
@@ -10015,6 +10022,8 @@ export type MessageKey =
   | "stash.said.cleared"
   | "stash.said.deleted"
   | "stash.said.duplicated"
+  | "stash.said.earlierBack"
+  | "stash.said.earlierGone"
   | "stash.said.passkey"
   | "stash.said.purged"
   | "stash.said.saved"
@@ -13788,6 +13797,9 @@ export interface MessageArgs {
   "stash.done.used": { what: string | number }
   "stash.done.usedIn": { place: string | number; what: string | number }
   "stash.done.usedOn": { place: string | number; what: string | number }
+  "stash.earlier.backName": { label: string | number }
+  "stash.earlier.forget": { label: string | number }
+  "stash.earlier.when": { when: string | number; who: string | number }
   "stash.export.failed": { count: number }
   "stash.export.leftText": { count: number; names: string | number }
   "stash.export.outText": { count: number }

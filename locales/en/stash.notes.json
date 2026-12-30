@@ -2,6 +2,8 @@
   "access.sinceAsk": "{name} is a login that was joined into this one",
   "deleted.when": "{when} is a short date, or today or yesterday with a time",
   "done.used": "{what} is one of the stash.used words, such as Password",
+  "earlier.backName": "{label} is the name of one or more fields, such as Password",
+  "earlier.when": "Stands under a hidden value that an item had before; {when} is a short date, or today or yesterday with a time",
   "join.different": "{label} is the name of a row where the two logins differ",
   "names.and": "Joins a list of names; {first} may hold several, parted by commas",
   "passkey.usedLast": "{saved} is stash.passkey.saved",
