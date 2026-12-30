@@ -274,6 +274,7 @@
   "main.why.data": "The data did not arrive whole on the other server.",
   "main.why.image": "The two servers did not have the same Popcan.",
   "main.why.root": "The other server could not get ready for it.",
+  "main.why.shelf": "Backups of this server lie on the other one, and the main server could delete them. If you want it anyway, run popcan shelf allow there, then try again.",
   "main.why.state": "The other server was not free for it. An update, another move or its removal may have been going on.",
   "main.working": "Popcan moves to {name}",
   "main.workingNew": "It runs there now and tells your other servers.",
