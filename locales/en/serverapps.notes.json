@@ -12,6 +12,10 @@
   "offer.kept": "Beside an app that was removed while its data was kept: it can be brought back.",
   "phase.again": "A step of a move or an update: the address of the app opens again.",
   "review.refuse": "Button beside Apply the change, and the confirmation of it: the app keeps the file it runs from.",
+  "setup.is.off": "State of a check of an app: it has no accounts, for example, so there is nothing to sign in to.",
+  "setup.reportBy": "Heading above the words of the agent that set an app up. agent is its name.",
+  "setup.strip": "Line above a chat with an agent: this chat sets the app up. title is the name of the app.",
+  "setup.task.widget": "Written into the box of a new chat, in the words of the owner.",
   "state.running": "State of an app: it is running.",
   "state.starting": "State of an app: it was started and its page does not answer yet.",
   "version.same": "A new build under the version number that already runs."
