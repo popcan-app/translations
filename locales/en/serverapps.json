@@ -825,6 +825,8 @@
   "review.discard": "Do not install",
   "review.disk": "Free on the disk",
   "review.install": "Install",
+  "review.keep": "Keep the files",
+  "review.keepText": "The app goes on as it is. Popcan keeps your files as their newest version.",
   "review.memory": "Memory",
   "review.memoryFull": "There is not enough memory for it",
   "review.memoryFullText": "Popcan needs {need} for it, but only {have} is left. Give it less, or stop another app first.",
