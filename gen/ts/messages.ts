@@ -3464,7 +3464,6 @@ export type MessageKey =
   | "help.ticket.gone"
   | "help.ticket.messages"
   | "help.ticket.missing"
-  | "help.ticket.more"
   | "help.ticket.new"
   | "help.ticket.newTicket"
   | "help.ticket.reply"

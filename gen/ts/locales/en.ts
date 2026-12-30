@@ -3449,7 +3449,6 @@ const messages: Messages = {
   "help.ticket.gone": "This ticket is not here",
   "help.ticket.messages": "Messages",
   "help.ticket.missing": "Older messages are missing here. The copy of what popcan.app holds has them.",
-  "help.ticket.more": "More for this ticket",
   "help.ticket.new": "{count, plural, one {# new answer} other {# new answers}}",
   "help.ticket.newTicket": "Write a new ticket",
   "help.ticket.reply": "Your message",

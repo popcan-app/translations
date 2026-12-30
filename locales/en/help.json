@@ -71,7 +71,6 @@
   "ticket.gone": "This ticket is not here",
   "ticket.messages": "Messages",
   "ticket.missing": "Older messages are missing here. The copy of what popcan.app holds has them.",
-  "ticket.more": "More for this ticket",
   "ticket.new": "{count, plural, one {# new answer} other {# new answers}}",
   "ticket.newTicket": "Write a new ticket",
   "ticket.reply": "Your message",
