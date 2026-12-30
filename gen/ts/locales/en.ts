@@ -3343,7 +3343,6 @@ const messages: Messages = {
   "files.app.empty": "No files of {app}",
   "files.app.filter": "App",
   "files.app.label": "Files of {app}",
-  "files.app.title": "Files of {app}",
   "files.by.download": "Downloaded by",
   "files.by.print": "Printed by",
   "files.by.saved": "Saved by",

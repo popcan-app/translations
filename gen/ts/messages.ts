@@ -3358,7 +3358,6 @@ export type MessageKey =
   | "files.app.empty"
   | "files.app.filter"
   | "files.app.label"
-  | "files.app.title"
   | "files.by.download"
   | "files.by.print"
   | "files.by.saved"
@@ -12562,7 +12561,6 @@ export interface MessageArgs {
   "devices.profiles.user": { id: string | number }
   "files.app.empty": { app: string | number }
   "files.app.label": { app: string | number }
-  "files.app.title": { app: string | number }
   "files.newFolder.location": { where: string | number }
   "files.page.status": { count: number; total: string | number; used: string | number }
   "files.send.failed": { app: string | number; name: string | number }
