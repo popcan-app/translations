@@ -6754,7 +6754,7 @@ const messages: Messages = {
   "serverapps.copies.deleteTitle": "Delete this copy?",
   "serverapps.copies.failed": "This copy was not made, so there is nothing to bring back. You can delete it.",
   "serverapps.copies.files": "Bring its stored files back too",
-  "serverapps.copies.filesHint": "They go back to how they were {when}. Files saved since then are lost, except in the copy Popcan makes first.",
+  "serverapps.copies.filesHint": "They go back to how they were {when}. Files saved since then are lost, unless a copy is made first.",
   "serverapps.copies.filesMoving": "The files it keeps in Storage stay as they are: one of its buckets is moving, or was moved a few days ago.",
   "serverapps.copies.filesNone": "There is no backup yet of the files it keeps in Storage. They stay as they are.",
   "serverapps.copies.filesOutside": "The files it keeps at a provider are in no backup. They stay as they are.",
