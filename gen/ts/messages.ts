@@ -3396,6 +3396,7 @@ export type MessageKey =
   | "files.send.sending"
   | "files.send.sent"
   | "files.send.to"
+  | "files.send.waits"
   | "files.toolbar.newFolder"
   | "files.toolbar.search.label"
   | "files.toolbar.search.placeholder"
@@ -12570,6 +12571,7 @@ export interface MessageArgs {
   "files.send.sending": { app: string | number; name: string | number }
   "files.send.sent": { app: string | number; name: string | number }
   "files.send.to": { app: string | number }
+  "files.send.waits": { app: string | number; name: string | number }
   "files.transfer.failed": { count: number }
   "files.transfer.moreItems": { count: number; names: string | number }
   "files.upload.destination": { where: string | number }

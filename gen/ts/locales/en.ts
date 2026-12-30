@@ -3381,6 +3381,7 @@ const messages: Messages = {
   "files.send.sending": "Sending {name} to {app}",
   "files.send.sent": "{name} was sent to {app}",
   "files.send.to": "Send to {app}",
+  "files.send.waits": "{app} is off. It gets {name} once it runs.",
   "files.toolbar.newFolder": "New folder",
   "files.toolbar.search.label": "Find in folder",
   "files.toolbar.search.placeholder": "Find in folder",

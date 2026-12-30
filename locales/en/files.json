@@ -41,6 +41,7 @@
   "send.sending": "Sending {name} to {app}",
   "send.sent": "{name} was sent to {app}",
   "send.to": "Send to {app}",
+  "send.waits": "{app} is off. It gets {name} once it runs.",
   "toolbar.newFolder": "New folder",
   "toolbar.search.label": "Find in folder",
   "toolbar.search.placeholder": "Find in folder",
