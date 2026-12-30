@@ -6854,8 +6854,6 @@ const messages: Messages = {
   "serverapps.remove.choice": "What happens to its data",
   "serverapps.remove.confirm": "Remove",
   "serverapps.remove.dataHint": "Its files, its passwords and all its copies are gone for good. Files in shared folders stay.",
-  "serverapps.remove.dataOnly": "Delete its data",
-  "serverapps.remove.dataOnlyTitle": "Delete the data of {title}?",
   "serverapps.remove.draft": "Throw the file away?",
   "serverapps.remove.draftText": "Nothing was installed, so nothing else changes.",
   "serverapps.remove.further": "Go on",

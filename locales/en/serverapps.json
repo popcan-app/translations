@@ -884,8 +884,6 @@
   "remove.choice": "What happens to its data",
   "remove.confirm": "Remove",
   "remove.dataHint": "Its files, its passwords and all its copies are gone for good. Files in shared folders stay.",
-  "remove.dataOnly": "Delete its data",
-  "remove.dataOnlyTitle": "Delete the data of {title}?",
   "remove.draft": "Throw the file away?",
   "remove.draftText": "Nothing was installed, so nothing else changes.",
   "remove.further": "Go on",

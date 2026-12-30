@@ -6869,8 +6869,6 @@ export type MessageKey =
   | "serverapps.remove.choice"
   | "serverapps.remove.confirm"
   | "serverapps.remove.dataHint"
-  | "serverapps.remove.dataOnly"
-  | "serverapps.remove.dataOnlyTitle"
   | "serverapps.remove.draft"
   | "serverapps.remove.draftText"
   | "serverapps.remove.further"
@@ -13573,7 +13571,6 @@ export interface MessageArgs {
   "serverapps.reach.shared": { name: string | number }
   "serverapps.refuse.title": { title: string | number }
   "serverapps.refused.title": { count: number }
-  "serverapps.remove.dataOnlyTitle": { title: string | number }
   "serverapps.remove.goneText": { count: number }
   "serverapps.remove.title": { title: string | number }
   "serverapps.review.changeTitle": { title: string | number }
