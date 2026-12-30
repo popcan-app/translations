@@ -8108,6 +8108,7 @@ export type MessageKey =
   | "settings.erase.giveAway"
   | "settings.erase.goes.account"
   | "settings.erase.goes.agents"
+  | "settings.erase.goes.apps"
   | "settings.erase.goes.personal"
   | "settings.erase.goes.settings"
   | "settings.erase.goes.stash"
