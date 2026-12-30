@@ -29,5 +29,8 @@
   "upkeep.status.nothing": "Status tag of a job in the log of service time: it ran and found nothing to do.",
   "voice.endOfSpeech.value": "Milliseconds of silence",
   "voice.leaves.audio": "{host} is a host name or address, for example api.example.com",
+  "voice.place.now.language": "{languages} is a list of language names, for example Lithuanian and Latvian",
+  "voice.place.now.model": "{host} is a host name or the name of a model connection, for example api.example.com",
+  "voice.place.use": "{size} is a file size with its unit, for example 46 MB",
   "voice.side.uses": "{model} is a model name, {connection} the name of a model connection"
 }
