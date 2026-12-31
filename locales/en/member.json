@@ -27,6 +27,8 @@
   "app.loginShow": "Show your sign-in",
   "app.noAddress": "Has no address yet. Only {host} can change that",
   "app.open": "Opens in a new tab",
+  "app.pageDown": "Does not answer now",
+  "app.pages": "Pages of {app}",
   "app.stopped": "Not running now. Only {host} can start it",
   "error.generic": "That did not work. Try again.",
   "error.refused": "This passkey does not open anything here. Try another one, or ask the person who invited you.",
