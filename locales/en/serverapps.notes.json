@@ -8,6 +8,7 @@
   "change.less": "Shown after a change that takes rights or memory away.",
   "change.more": "Shown after a change that gives the app more rights or more memory.",
   "copies.restoreOff": "Before an older copy comes back. {names} are parts of the app that can be switched on and off.",
+  "copies.restoreOn": "Before an older copy comes back, beside copies.restoreOff. {names} are parts of the app that can be switched on and off.",
   "copies.trigger.schedule": "Why a copy of an app was made: the plan did it.",
   "first.close": "Button that hides the first steps after the installation.",
   "goes.have": "Beside another app that this one goes well with: it is installed.",
@@ -29,5 +30,6 @@
   "setup.task.widget": "Written into the box of a new chat, in the words of the owner.",
   "state.running": "State of an app: it is running.",
   "state.starting": "State of an app: it was started and its page does not answer yet.",
-  "version.same": "A new build under the version number that already runs."
+  "version.same": "A new build under the version number that already runs.",
+  "why.pages": "{names} are titles of pages of an app that has several, such as Series."
 }
