@@ -522,6 +522,7 @@
   "problem.outdated": "It needs the new Popcan first",
   "problem.processor": "Its processor is too old for Android",
   "problem.shared": "The shared folder “{name}” is used by an app on another server",
+  "problem.signin": "This app signs people in with Popcan, which works only on Popcan's own server for now",
   "problem.starting": "It still gets ready. Try again in a minute",
   "problem.storage": "Files of the app go into a storage, which works only on the server Popcan runs on",
   "problem.taken": "Another phone lies there. Use it or delete it first",
