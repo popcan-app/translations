@@ -276,7 +276,7 @@
   "going.stopTitle": "Stop the move?",
   "going.stopped": "The move was stopped",
   "going.stoppedBack": "Everything is in {name}, as before.",
-  "going.stoppedText": "All files are in {name}, as before. The copy is deleted.",
+  "going.stoppedText": "All files are in {name}, as before. What the move copied is deleted. A file that somebody changed, or that may not be from the move, stays.",
   "going.switch": "Switching now",
   "going.switchText": "For up to 20 seconds {app} waits when it saves something. Reading goes on.",
   "going.toCopy": "{size} to copy",
