@@ -158,6 +158,7 @@
   "box.sms.failed": "Not read",
   "box.sms.none": "None, there is no SIM card in the box",
   "box.sms.open": "Not checked yet",
+  "box.sms.plain": "SMS are not encrypted between the box and Popcan, so other devices in your home network could read them.",
   "box.state.held": "SMS and new telephones wait until {time}. Two confirmations failed, and at the third the box would lock.",
   "box.state.loading": "Asking for the state of the box",
   "box.state.off": "The box sends no SMS, because its additional confirmation is off. Turn it on in the box under System, FRITZ!Box Users, Additional Confirmation. SMS still arrive.",
