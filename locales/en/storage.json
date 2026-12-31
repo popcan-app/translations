@@ -137,6 +137,7 @@
   "card.asOf": "As it was {when}",
   "card.at": "{name}, at a provider",
   "card.away": "No answer since {when}",
+  "card.backup": "Last backup {when}",
   "card.disk": "On {name}, disk {disk}",
   "card.empty": "Nothing in it yet",
   "card.failed": "Could not be made",
