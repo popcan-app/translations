@@ -1,11 +1,13 @@
 {
   "autofill.notFilled": "This login was not filled in. Copy it from Stash and paste it here.",
+  "autofill.notSaved": "This login was not saved. Add it in Stash.",
   "compose.email": "Email",
   "compose.messages": "Messages",
   "compose.phone": "Phone",
   "keyboard.name": "Popcan keyboard",
   "passkeys.name": "Popcan passkeys",
   "passkeys.passkey": "Passkey",
+  "passwords.password": "Password",
   "permission.fakeSignature.description": "Lets the Google services built into this phone show other apps the certificate those apps expect. No other app can use it.",
   "permission.fakeSignature.label": "report a different package signature",
   "print.saved": "Saved to Download: {name}",
