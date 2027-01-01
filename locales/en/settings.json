@@ -1283,6 +1283,7 @@
   "system.updates.busy.backup": "a backup",
   "system.updates.busy.call": "a call",
   "system.updates.busy.chats": "a chat with an agent",
+  "system.updates.busy.disks": "work on a disk",
   "system.updates.busy.move": "a move to another server",
   "system.updates.busy.phone": "work on the phone's system",
   "system.updates.busy.phoneInUse": "the use of the phone",
