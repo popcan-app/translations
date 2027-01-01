@@ -505,6 +505,8 @@
   "field.xPopcanNetworkExit": "direct is the internet through the server, none is no internet.",
   "field.xPopcanPack": "What a pack adds to the file of its app when it is installed.",
   "field.xPopcanPackSetup": "What Popcan does in the app after the start.",
+  "field.xPopcanPackSetupMail": "How Popcan has the app send its mail to Popcan. A list for an app of several programs.",
+  "field.xPopcanPackSetupMessages": "How Popcan has the app write its messages to Popcan. A list for an app of several programs.",
   "field.xPopcanPackSetupSettings": "First settings Popcan makes once, each a list of requests to a page of the app.",
   "field.xPopcanPackSetupSignin": "How everybody the owner lets in gets an account of their own in the app.",
   "field.xPopcanPackTitle": "The name people read.",
