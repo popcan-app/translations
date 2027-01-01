@@ -28,6 +28,7 @@
   "setup.reportBy": "Heading above the words of the agent that set an app up. agent is its name.",
   "setup.strip": "Line above a chat with an agent: this chat sets the app up. title is the name of the app.",
   "setup.task.widget": "Written into the box of a new chat, in the words of the owner.",
+  "state.diskAway": "State of an app in the list.",
   "state.running": "State of an app: it is running.",
   "state.starting": "State of an app: it was started and its page does not answer yet.",
   "version.same": "A new build under the version number that already runs.",

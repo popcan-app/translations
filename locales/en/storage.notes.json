@@ -2,10 +2,13 @@
   "about.moment": "A rounded length of time, in the middle of a sentence or alone.",
   "bucket.waitsNew": "Button under Which files count: the storage the files had moved to before the backup was restored.",
   "card.backup": "On the card of a storage; {when} is a day and a time, such as: today, 14:02.",
+  "card.coming": "State of a storage that takes over the files of another one. {done} and {all} are numbers.",
   "going.copied": "Under the name of a storage in a picture of both sides of a move.",
   "going.inUse": "Under the name of the storage the app works with at this moment.",
   "line.own": "After the word Files on the page of an app; {name} is the owner's name of a storage.",
   "plan.marks": "The mark is the ETag, a fingerprint of a file that some programs keep.",
+  "shift.do": "A button.",
+  "shift.title": "Title of a dialog. {name} is a storage of the owner.",
   "test.says.half": "The storage notices that an upload was cut off.",
   "test.says.tags": "Object tags of S3."
 }

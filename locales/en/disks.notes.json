@@ -7,6 +7,8 @@
   "history.with": "{what} is one of the history.* messages, {name} the name of the disk.",
   "out.anyway": "Stops what is on the disk, then takes the disk out.",
   "reason.more": "{what} is one of the reason.* messages, as in “24 damaged places, 16 more than a week ago”.",
+  "room.free": "Under the name of a disk, in a list to choose from.",
+  "room.why.trouble": "Under the name of a disk that cannot be chosen.",
   "said.away.title": "{name} is the name the owner gave the disk, or “Main disk”. The same holds for all said.* messages.",
   "state.resting": "The owner plugs this disk in only now and then, so there is nothing to worry about."
 }
