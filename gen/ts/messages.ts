@@ -3912,23 +3912,63 @@ export type MessageKey =
   | "disks.work.check"
   | "disks.work.checkText"
   | "disks.work.percent"
+  | "files.agents.ask"
+  | "files.agents.change"
+  | "files.agents.hint"
+  | "files.agents.nothing"
+  | "files.agents.own"
+  | "files.agents.read"
+  | "files.agents.rules"
   | "files.app.all"
   | "files.app.empty"
   | "files.app.filter"
   | "files.app.label"
+  | "files.away.off"
+  | "files.away.silent"
+  | "files.away.unplugged"
   | "files.by.download"
   | "files.by.print"
   | "files.by.saved"
+  | "files.changed.colours"
+  | "files.changed.compare"
+  | "files.changed.compareOf"
   | "files.changed.keep"
   | "files.changed.replace"
+  | "files.changed.take"
   | "files.changed.text"
+  | "files.changed.textAt"
   | "files.changed.title"
+  | "files.disk.also"
+  | "files.disk.folders"
+  | "files.disk.main"
+  | "files.disk.none"
+  | "files.disk.noneText"
+  | "files.drop.confirm"
+  | "files.drop.new"
+  | "files.drop.text"
+  | "files.drop.title"
+  | "files.elsewhere.name"
+  | "files.elsewhere.text"
+  | "files.elsewhere.where"
+  | "files.error.away"
   | "files.error.busy"
+  | "files.error.changed"
   | "files.error.conflict"
+  | "files.error.full"
+  | "files.error.large"
+  | "files.error.name"
+  | "files.error.notBuilt"
   | "files.error.notFound"
+  | "files.error.readOnly"
   | "files.error.rejected"
   | "files.error.storage"
   | "files.error.tooLarge"
+  | "files.error.working"
+  | "files.find.begins"
+  | "files.find.deep"
+  | "files.gone.save"
+  | "files.gone.text"
+  | "files.gone.title"
   | "files.kind.download"
   | "files.kind.print"
   | "files.kind.saved"
@@ -3940,9 +3980,51 @@ export type MessageKey =
   | "files.list.label"
   | "files.list.noMatches.description"
   | "files.list.noMatches.title"
+  | "files.name.invalid"
+  | "files.new.add"
+  | "files.new.folder"
+  | "files.new.new"
+  | "files.new.text"
+  | "files.new.textExample"
+  | "files.new.textTitle"
   | "files.newFolder.location"
+  | "files.open.after"
+  | "files.open.before"
+  | "files.open.changed"
+  | "files.open.delete"
+  | "files.open.download"
+  | "files.open.full"
+  | "files.open.noConvert"
+  | "files.open.noFilm"
+  | "files.open.noPicture"
+  | "files.open.noSound"
+  | "files.open.noSubtitles"
+  | "files.open.none"
+  | "files.open.position"
+  | "files.open.positionOf"
+  | "files.open.rename"
+  | "files.open.subtitles"
+  | "files.open.subtitlesFailed"
+  | "files.open.where"
   | "files.page.back"
+  | "files.page.byName"
+  | "files.page.hidden"
+  | "files.page.later"
+  | "files.page.more"
+  | "files.page.places"
+  | "files.page.showMore"
   | "files.page.status"
+  | "files.place.at"
+  | "files.place.free"
+  | "files.place.freeOf"
+  | "files.place.freeOn"
+  | "files.place.gone"
+  | "files.place.menu"
+  | "files.place.ofApp"
+  | "files.place.on"
+  | "files.place.settings"
+  | "files.place.usedBy"
+  | "files.place.users"
   | "files.preview.empty.description"
   | "files.preview.empty.title"
   | "files.preview.label"
@@ -3954,6 +4036,54 @@ export type MessageKey =
   | "files.send.sent"
   | "files.send.to"
   | "files.send.waits"
+  | "files.settings.bucket"
+  | "files.settings.deleteText"
+  | "files.settings.deleteTitle"
+  | "files.settings.held"
+  | "files.settings.lies"
+  | "files.settings.more"
+  | "files.settings.nobody"
+  | "files.settings.notEmpty"
+  | "files.settings.phone"
+  | "files.settings.shared"
+  | "files.settings.size"
+  | "files.settings.title"
+  | "files.settings.users"
+  | "files.shared.text"
+  | "files.shared.title"
+  | "files.sort.changed"
+  | "files.sort.name"
+  | "files.sort.size"
+  | "files.text.also"
+  | "files.text.cancel"
+  | "files.text.cold"
+  | "files.text.edit"
+  | "files.text.elsewhere"
+  | "files.text.encoding"
+  | "files.text.find"
+  | "files.text.keeps"
+  | "files.text.kept"
+  | "files.text.large"
+  | "files.text.lines"
+  | "files.text.next"
+  | "files.text.part"
+  | "files.text.readOnly"
+  | "files.text.save"
+  | "files.text.saved"
+  | "files.text.settings"
+  | "files.text.start"
+  | "files.text.toEnd"
+  | "files.text.toStart"
+  | "files.text.unsaved"
+  | "files.thing.app"
+  | "files.thing.appWhy"
+  | "files.thing.backups"
+  | "files.thing.backupsWhy"
+  | "files.thing.phone"
+  | "files.thing.phoneWhy"
+  | "files.thing.popcanWhy"
+  | "files.thing.storage"
+  | "files.thing.storageWhy"
   | "files.toolbar.newFolder"
   | "files.toolbar.search.label"
   | "files.toolbar.search.placeholder"
@@ -3965,10 +4095,37 @@ export type MessageKey =
   | "files.toolbar.view.list"
   | "files.transfer.failed"
   | "files.transfer.moreItems"
+  | "files.tree.buckets"
   | "files.tree.label"
+  | "files.tree.onServer"
+  | "files.tree.server"
+  | "files.trouble.closed"
+  | "files.trouble.closedText"
+  | "files.trouble.disk"
+  | "files.trouble.diskText"
+  | "files.trouble.full"
+  | "files.trouble.fullText"
+  | "files.trouble.lookDisks"
+  | "files.trouble.moving"
+  | "files.trouble.oldPhone"
+  | "files.trouble.oldPhoneText"
+  | "files.trouble.restoring"
+  | "files.trouble.silent"
+  | "files.trouble.silentSince"
+  | "files.trouble.silentText"
+  | "files.trouble.start"
+  | "files.trouble.waitText"
   | "files.upload.destination"
   | "files.volume.internal"
   | "files.volume.internalAsleep"
+  | "files.waits.apps"
+  | "files.waits.title"
+  | "files.why.cold"
+  | "files.why.damaged"
+  | "files.why.hidden"
+  | "files.why.link"
+  | "files.why.linkShort"
+  | "files.why.title"
   | "help.about.article"
   | "help.about.check"
   | "help.about.id"
@@ -15124,17 +15281,55 @@ export interface MessageArgs {
   "disks.work.percent": { percent: string | number }
   "files.app.empty": { app: string | number }
   "files.app.label": { app: string | number }
+  "files.changed.compareOf": { name: string | number }
+  "files.changed.textAt": { time: string | number }
+  "files.drop.new": { name: string | number }
+  "files.drop.text": { name: string | number }
+  "files.gone.text": { name: string | number }
   "files.newFolder.location": { where: string | number }
+  "files.open.changed": { when: string | number }
+  "files.open.position": { at: number }
+  "files.open.positionOf": { at: number; of: number }
+  "files.open.where": { size: string | number; where: string | number }
+  "files.page.hidden": { count: number }
+  "files.page.more": { count: number }
   "files.page.status": { count: number; total: string | number; used: string | number }
+  "files.place.at": { name: string | number }
+  "files.place.free": { size: string | number }
+  "files.place.freeOf": { free: string | number; total: string | number }
+  "files.place.freeOn": { free: string | number; name: string | number }
+  "files.place.gone": { name: string | number }
+  "files.place.menu": { name: string | number }
+  "files.place.ofApp": { app: string | number }
+  "files.place.on": { name: string | number }
+  "files.place.usedBy": { apps: string | number }
+  "files.place.users": { apps: string | number; count: number }
   "files.send.failed": { app: string | number; name: string | number }
   "files.send.open": { app: string | number }
   "files.send.sending": { app: string | number; name: string | number }
   "files.send.sent": { app: string | number; name: string | number }
   "files.send.to": { app: string | number }
   "files.send.waits": { app: string | number; name: string | number }
+  "files.settings.deleteTitle": { name: string | number }
+  "files.settings.held": { apps: string | number; count: number }
+  "files.settings.title": { name: string | number }
+  "files.shared.text": { disk: string | number }
+  "files.text.large": { size: string | number }
+  "files.text.lines": { count: number }
+  "files.text.part": { from: string | number; size: string | number; to: string | number }
+  "files.thing.app": { app: string | number }
+  "files.thing.storage": { name: string | number }
   "files.transfer.failed": { count: number }
   "files.transfer.moreItems": { count: number; names: string | number }
+  "files.tree.onServer": { server: string | number }
+  "files.trouble.closed": { name: string | number }
+  "files.trouble.disk": { name: string | number }
+  "files.trouble.diskText": { folders: string | number }
+  "files.trouble.full": { name: string | number }
+  "files.trouble.silent": { name: string | number }
+  "files.trouble.silentSince": { name: string | number; since: string | number }
   "files.upload.destination": { where: string | number }
+  "files.why.cold": { name: string | number }
   "help.about.article": { title: string | number }
   "help.about.check": { name: string | number; result: string | number }
   "help.about.version": { version: string | number }
