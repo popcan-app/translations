@@ -14,6 +14,7 @@
   "passes.action.extend": "Extends the parking session by one hour.",
   "passes.used": "Accessible label of a usage meter; {name} is the pass name.",
   "receipts.return.tag": "Short badge: days left to return an item; d is an abbreviation of days.",
+  "shop.offer.drawn": "The day a prize draw is held",
   "shop.offer.off": "A discount on a picture, such as -39%",
   "shop.offers.line": "What the list shows, such as: All products, best for you first",
   "shop.type.ticket": "A tab of a shop's offers: draws the owner has a ticket for. Never the word for travel tickets.",

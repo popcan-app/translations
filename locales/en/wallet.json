@@ -133,6 +133,7 @@
   "shop.kind.points": "For points",
   "shop.kind.ticket": "Prize draw",
   "shop.offer.category": "Category",
+  "shop.offer.drawn": "drawn on {date}",
   "shop.offer.ended": "Ended {date}",
   "shop.offer.forYou": "For you",
   "shop.offer.from": "from {date}",
