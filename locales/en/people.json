@@ -60,6 +60,7 @@
   "login.name": "Name or email in {app}",
   "login.none": "None",
   "login.password": "Password in {app}",
+  "login.taken": "Somebody else has this name in the app, so {name} does not get in. Rename or delete that account there, or type its login if it belongs to {name}.",
   "login.title": "Sign-ins inside the apps",
   "one.about": "About {name}",
   "one.apps": "What {name} may open",
