@@ -4,7 +4,7 @@
   "fix.title": "Item of the context menu of an element of the phone's screen that opens the owner's fix of its name",
   "gestures.where": "Where the gesture buttons touch the phone's screen",
   "key.ctrlBracket": "Keyboard shortcut; keep the key names as on the keyboard",
-  "mirror.error.secure": "The app set FLAG_SECURE, so screenshots are black",
+  "mirror.error.secure": "Only on phones with an older image: the app set FLAG_SECURE, so screenshots are black there",
   "mirror.excluded": "{app} is the name of an app on the phone, or none when it is not known. The owner turned reading off for this app",
   "mirror.password": "Read for a password field of the phone; the password itself is never shown",
   "mirror.readOnly": "{agent} is the name of an AI agent, or none when it has no name",

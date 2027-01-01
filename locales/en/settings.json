@@ -176,7 +176,7 @@
   "accessibility.reading.title": "Reading the screen",
   "accessibility.reading.visible.description": "Popcan is in that list all the time. Choose this if you use a screen reader, a switch or voice control. More apps may refuse to work.",
   "accessibility.reading.visible.label": "Visible",
-  "accessibility.recognize.description": "For games and some apps. Protected screens stay unread.",
+  "accessibility.recognize.description": "For games and some apps.",
   "accessibility.recognize.label": "Recognize screens without elements",
   "accessibility.reduceMotion.label": "Reduce motion",
   "accessibility.reduceMotion.off": "Off",
