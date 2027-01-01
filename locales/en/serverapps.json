@@ -1293,6 +1293,8 @@
   "shop.update": "Update {title}",
   "signin.always": "Sign me in every time without asking",
   "signin.as": "As {login}",
+  "similar.have": "{count, plural, one {You already have {names}, which does much the same.} other {You already have {names}, which do much the same.}}",
+  "similar.title": "Similar apps",
   "state.diskAway": "Its disk is not connected",
   "state.diskTrouble": "Its disk cannot be used right now",
   "state.draft": "Not installed",
