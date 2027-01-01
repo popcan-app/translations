@@ -147,7 +147,6 @@
   "runs.last": "{count, plural, one {Last # run} other {Last # runs}}",
   "runs.none": "No runs yet",
   "runs.title": "Runs",
-  "runs.tokens": "{count} tokens",
   "schedule.daily": "Every day at {time}",
   "schedule.hand": "By hand",
   "schedule.hours": "Every {count, plural, one {hour} other {# hours}}",
