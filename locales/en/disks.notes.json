@@ -1,0 +1,12 @@
+{
+  "backup.on": "{what} is one of the backup.* messages, {place} the name the owner gave the place, {when} a moment such as “today, 05:12”.",
+  "comes.label": "A switch about a disk, in the words of the owner.",
+  "contents.more": "Parts of a disk without a known kind of files, such as the small one Windows makes.",
+  "erase.do": "The button that erases. {name} is the maker and size of the disk.",
+  "form.recommended": "{what} is one of for.backups, for.large and for.none.",
+  "history.with": "{what} is one of the history.* messages, {name} the name of the disk.",
+  "out.anyway": "Stops what is on the disk, then takes the disk out.",
+  "reason.more": "{what} is one of the reason.* messages, as in “24 damaged places, 16 more than a week ago”.",
+  "said.away.title": "{name} is the name the owner gave the disk, or “Main disk”. The same holds for all said.* messages.",
+  "state.resting": "The owner plugs this disk in only now and then, so there is nothing to worry about."
+}
