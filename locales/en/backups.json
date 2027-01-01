@@ -333,7 +333,6 @@
   "places.failedChange": "The test failed. The place stays as it was.",
   "places.failedTest": "The test failed.",
   "places.folder": "Folder",
-  "places.folderDisk": "The name of the folder below {path}",
   "places.folderHint": "Popcan makes a folder of its own in it.",
   "places.google": "Google Drive",
   "places.googleText": "In your Google account. Google sees only encrypted files.",

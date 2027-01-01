@@ -19,7 +19,6 @@
   "part.sure": "{name} is an app, a skill or a page, {time} a moment such as yesterday at 18:00.",
   "part.text": "{time} is a moment such as yesterday at 18:00.",
   "places.count": "{size} is how much they take together.",
-  "places.folderDisk": "{path} is a folder on the server.",
   "plan.on": "{preset} is Light, Full or In detail, {time} a clock time.",
   "preset.keep": "Followed by numbers of days, weeks and months.",
   "sound.hint": "{size} is what all recordings take.",
