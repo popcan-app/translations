@@ -1,0 +1,8 @@
+{
+  "day.moreThen": "Under the last three messages of an app in the Inbox, for a day before today.",
+  "day.titleAt": "{day} is day.today, day.yesterday or a date such as “21 Dec”.",
+  "mine.opened": "{host} is the name of the owner of the server.",
+  "often": "How often the same message came within a few minutes.",
+  "onPhone": "After the name of an app, to tell an app on the phone from one on the server: “City Bank on the phone”.",
+  "setup.working": "{when} is one of the at.* messages."
+}
