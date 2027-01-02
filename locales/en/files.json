@@ -352,6 +352,7 @@
   "work.stayedMore": "Only the first {count, number} are shown.",
   "work.stayedTitle": "What was left out",
   "work.stop": "Stop",
+  "work.stoppedAgents": "You took this right away from agents.",
   "work.title": "Running work",
   "work.waits": "Waits for {name}. It goes on by itself.",
   "work.waitsPlace": "Waits until the place answers. It goes on by itself."

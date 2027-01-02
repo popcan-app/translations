@@ -4265,6 +4265,7 @@ export type MessageKey =
   | "files.work.stayedMore"
   | "files.work.stayedTitle"
   | "files.work.stop"
+  | "files.work.stoppedAgents"
   | "files.work.title"
   | "files.work.waits"
   | "files.work.waitsPlace"

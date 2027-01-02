@@ -4250,6 +4250,7 @@ const messages: Messages = {
   "files.work.stayedMore": "Only the first {count, number} are shown.",
   "files.work.stayedTitle": "What was left out",
   "files.work.stop": "Stop",
+  "files.work.stoppedAgents": "You took this right away from agents.",
   "files.work.title": "Running work",
   "files.work.waits": "Waits for {name}. It goes on by itself.",
   "files.work.waitsPlace": "Waits until the place answers. It goes on by itself.",
