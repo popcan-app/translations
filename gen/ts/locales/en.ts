@@ -3973,6 +3973,7 @@ const messages: Messages = {
   "files.kind.print": "Printed",
   "files.kind.saved": "Saved",
   "files.list.asleep.description": "Start the phone to browse its files.",
+  "files.list.asleep.from": "This is the list from {when}. It may be different now.",
   "files.list.asleep.noListing": "Start the phone to browse its files.",
   "files.list.asleep.title": "Phone is offline",
   "files.list.empty.description": "Drop files here to upload them.",

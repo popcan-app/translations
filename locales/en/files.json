@@ -75,6 +75,7 @@
   "kind.print": "Printed",
   "kind.saved": "Saved",
   "list.asleep.description": "Start the phone to browse its files.",
+  "list.asleep.from": "This is the list from {when}. It may be different now.",
   "list.asleep.noListing": "Start the phone to browse its files.",
   "list.asleep.title": "Phone is offline",
   "list.empty.description": "Drop files here to upload them.",

@@ -3988,6 +3988,7 @@ export type MessageKey =
   | "files.kind.print"
   | "files.kind.saved"
   | "files.list.asleep.description"
+  | "files.list.asleep.from"
   | "files.list.asleep.noListing"
   | "files.list.asleep.title"
   | "files.list.empty.description"
@@ -15435,6 +15436,7 @@ export interface MessageArgs {
   "files.drop.new": { name: string | number }
   "files.drop.text": { name: string | number }
   "files.gone.text": { name: string | number }
+  "files.list.asleep.from": { when: string | number }
   "files.newFolder.location": { where: string | number }
   "files.open.changed": { when: string | number }
   "files.open.position": { at: number }
