@@ -34,6 +34,8 @@
   "edit.agentNote": "{name} wrote what this task runs. Renaming it or changing when it runs keeps it theirs. If you change what it runs, the task becomes yours and runs with your rights.",
   "edit.badParams": "Parameters must be a JSON object.",
   "edit.fileNote": "Kept in {path} of your skills. A change in either place shows in the other.",
+  "edit.leaveOpen": "Leave the app open",
+  "edit.leaveOpenHint": "Normally Popcan closes the apps this task opened when it is done.",
   "edit.profile": "Profile",
   "edit.profileHint": "Leave on Main (0) unless targeting another Android profile.",
   "edit.skillNote": "The skill {slug} declares this, so you change it there. Here you can turn it off.",
