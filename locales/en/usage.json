@@ -133,6 +133,7 @@
   "tokens.none": "Nothing used in this period",
   "tokens.todayCaption": "{tokens} tokens today",
   "where.clientsNote": "MCP clients run on their own model and account. Popcan only counts their requests.",
+  "where.column.app": "App",
   "where.column.cache": "Cache",
   "where.column.chat": "Chat",
   "where.column.client": "Client",

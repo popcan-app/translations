@@ -270,6 +270,8 @@
   "role.model": "Model",
   "role.modelHint": "Leave empty to use {model}",
   "role.none": "None",
+  "role.ocr.label": "Reading text in pictures",
+  "role.ocr.sends": "Writes down the words in scans, letters and screens. Gets the whole picture.",
   "role.problem.consent": "Off: skills may not use outside models",
   "role.problem.external": "Runs on your plan, which skills cannot use",
   "role.problem.key": "Its key cannot be read. Connect the model again.",
