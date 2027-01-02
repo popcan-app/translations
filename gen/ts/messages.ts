@@ -3938,6 +3938,21 @@ export type MessageKey =
   | "files.changed.text"
   | "files.changed.textAt"
   | "files.changed.title"
+  | "files.delete.countFailed"
+  | "files.delete.counting"
+  | "files.delete.files"
+  | "files.delete.items"
+  | "files.delete.itemsMany"
+  | "files.delete.itemsWith"
+  | "files.delete.large"
+  | "files.delete.lastCopy"
+  | "files.delete.never"
+  | "files.delete.neverOne"
+  | "files.delete.ofApp"
+  | "files.delete.one"
+  | "files.delete.oneMany"
+  | "files.delete.oneWith"
+  | "files.delete.users"
   | "files.disk.also"
   | "files.disk.folders"
   | "files.disk.main"
@@ -4009,7 +4024,6 @@ export type MessageKey =
   | "files.page.back"
   | "files.page.byName"
   | "files.page.hidden"
-  | "files.page.later"
   | "files.page.more"
   | "files.page.places"
   | "files.page.showMore"
@@ -4028,6 +4042,11 @@ export type MessageKey =
   | "files.preview.empty.description"
   | "files.preview.empty.title"
   | "files.preview.label"
+  | "files.rename.confirm"
+  | "files.rename.text"
+  | "files.rename.textMore"
+  | "files.rename.title"
+  | "files.rename.to"
   | "files.send.again"
   | "files.send.failed"
   | "files.send.menu"
@@ -4054,6 +4073,16 @@ export type MessageKey =
   | "files.sort.changed"
   | "files.sort.name"
   | "files.sort.size"
+  | "files.stayed.changed"
+  | "files.stayed.cold"
+  | "files.stayed.different"
+  | "files.stayed.exists"
+  | "files.stayed.gone"
+  | "files.stayed.hidden"
+  | "files.stayed.link"
+  | "files.stayed.name"
+  | "files.stayed.other"
+  | "files.stayed.tooLarge"
   | "files.text.also"
   | "files.text.cancel"
   | "files.text.cold"
@@ -4084,6 +4113,46 @@ export type MessageKey =
   | "files.thing.popcanWhy"
   | "files.thing.storage"
   | "files.thing.storageWhy"
+  | "files.to.copy"
+  | "files.to.copySize"
+  | "files.to.copyText"
+  | "files.to.copyTitle"
+  | "files.to.failed"
+  | "files.to.from"
+  | "files.to.fromSize"
+  | "files.to.here"
+  | "files.to.inside"
+  | "files.to.keep"
+  | "files.to.keepText"
+  | "files.to.kind"
+  | "files.to.loading"
+  | "files.to.looking"
+  | "files.to.make"
+  | "files.to.most"
+  | "files.to.move"
+  | "files.to.moveSize"
+  | "files.to.moveText"
+  | "files.to.moveTitle"
+  | "files.to.newFolder"
+  | "files.to.newFolderIn"
+  | "files.to.noDates"
+  | "files.to.noFolders"
+  | "files.to.noRoom"
+  | "files.to.noRoomShort"
+  | "files.to.none"
+  | "files.to.outside"
+  | "files.to.readOnly"
+  | "files.to.replace"
+  | "files.to.replaceText"
+  | "files.to.skip"
+  | "files.to.skipText"
+  | "files.to.taken"
+  | "files.to.to"
+  | "files.to.unfit"
+  | "files.to.where"
+  | "files.toolbar.choose"
+  | "files.toolbar.chooseNone"
+  | "files.toolbar.copyOrMove"
   | "files.toolbar.newFolder"
   | "files.toolbar.search.label"
   | "files.toolbar.search.placeholder"
@@ -4115,10 +4184,30 @@ export type MessageKey =
   | "files.trouble.silentText"
   | "files.trouble.start"
   | "files.trouble.waitText"
+  | "files.upload.amount"
+  | "files.upload.away"
+  | "files.upload.cut"
   | "files.upload.destination"
+  | "files.upload.drop"
+  | "files.upload.exists"
+  | "files.upload.existsMore"
+  | "files.upload.existsText"
+  | "files.upload.failed"
+  | "files.upload.failedFirst"
+  | "files.upload.failedSome"
+  | "files.upload.folder"
+  | "files.upload.going"
+  | "files.upload.leave"
+  | "files.upload.more"
+  | "files.upload.replace"
+  | "files.upload.replaceAll"
+  | "files.upload.retry"
+  | "files.upload.skip"
+  | "files.upload.skipAll"
   | "files.volume.internal"
   | "files.volume.internalAsleep"
   | "files.waits.apps"
+  | "files.waits.job"
   | "files.waits.title"
   | "files.why.cold"
   | "files.why.damaged"
@@ -4126,6 +4215,56 @@ export type MessageKey =
   | "files.why.link"
   | "files.why.linkShort"
   | "files.why.title"
+  | "files.work.agent"
+  | "files.work.amount"
+  | "files.work.amountFiles"
+  | "files.work.asks"
+  | "files.work.busy"
+  | "files.work.checking"
+  | "files.work.close"
+  | "files.work.copied"
+  | "files.work.copyFailed"
+  | "files.work.copyKept"
+  | "files.work.copyStopped"
+  | "files.work.copying"
+  | "files.work.counting"
+  | "files.work.deleteFailed"
+  | "files.work.deleteKept"
+  | "files.work.deleteStopped"
+  | "files.work.deleted"
+  | "files.work.deleting"
+  | "files.work.failedAway"
+  | "files.work.failedBusy"
+  | "files.work.failedFull"
+  | "files.work.failedOther"
+  | "files.work.failedReadOnly"
+  | "files.work.failedRestored"
+  | "files.work.files"
+  | "files.work.full"
+  | "files.work.items"
+  | "files.work.moveFailed"
+  | "files.work.moveKept"
+  | "files.work.moveStopped"
+  | "files.work.moved"
+  | "files.work.moving"
+  | "files.work.now"
+  | "files.work.over"
+  | "files.work.queued"
+  | "files.work.readOnly"
+  | "files.work.renameFailed"
+  | "files.work.renameStopped"
+  | "files.work.renamed"
+  | "files.work.renaming"
+  | "files.work.running"
+  | "files.work.show"
+  | "files.work.showStayed"
+  | "files.work.stayed"
+  | "files.work.stayedMore"
+  | "files.work.stayedTitle"
+  | "files.work.stop"
+  | "files.work.title"
+  | "files.work.waits"
+  | "files.work.waitsPlace"
   | "help.about.article"
   | "help.about.check"
   | "help.about.id"
@@ -15283,6 +15422,16 @@ export interface MessageArgs {
   "files.app.label": { app: string | number }
   "files.changed.compareOf": { name: string | number }
   "files.changed.textAt": { time: string | number }
+  "files.delete.files": { count: number }
+  "files.delete.items": { count: number }
+  "files.delete.itemsMany": { count: number; items: number }
+  "files.delete.itemsWith": { count: number; items: number }
+  "files.delete.lastCopy": { when: string | number }
+  "files.delete.ofApp": { app: string | number }
+  "files.delete.one": { name: string | number }
+  "files.delete.oneMany": { count: number; name: string | number }
+  "files.delete.oneWith": { count: number; name: string | number }
+  "files.delete.users": { apps: string | number; count: number }
   "files.drop.new": { name: string | number }
   "files.drop.text": { name: string | number }
   "files.gone.text": { name: string | number }
@@ -15304,6 +15453,11 @@ export interface MessageArgs {
   "files.place.on": { name: string | number }
   "files.place.usedBy": { apps: string | number }
   "files.place.users": { apps: string | number; count: number }
+  "files.rename.confirm": { count: number }
+  "files.rename.text": { count: number; size: string | number }
+  "files.rename.textMore": { count: number }
+  "files.rename.title": { name: string | number }
+  "files.rename.to": { name: string | number }
   "files.send.failed": { app: string | number; name: string | number }
   "files.send.open": { app: string | number }
   "files.send.sending": { app: string | number; name: string | number }
@@ -15319,6 +15473,17 @@ export interface MessageArgs {
   "files.text.part": { from: string | number; size: string | number; to: string | number }
   "files.thing.app": { app: string | number }
   "files.thing.storage": { name: string | number }
+  "files.to.copySize": { size: string | number }
+  "files.to.copyTitle": { name: string | number }
+  "files.to.from": { where: string | number }
+  "files.to.fromSize": { size: string | number; where: string | number }
+  "files.to.moveSize": { size: string | number }
+  "files.to.moveTitle": { name: string | number }
+  "files.to.newFolderIn": { where: string | number }
+  "files.to.outside": { name: string | number }
+  "files.to.taken": { count: number }
+  "files.to.to": { where: string | number }
+  "files.to.unfit": { count: number }
   "files.transfer.failed": { count: number }
   "files.transfer.moreItems": { count: number; names: string | number }
   "files.tree.onServer": { server: string | number }
@@ -15328,8 +15493,49 @@ export interface MessageArgs {
   "files.trouble.full": { name: string | number }
   "files.trouble.silent": { name: string | number }
   "files.trouble.silentSince": { name: string | number; since: string | number }
+  "files.upload.amount": { done: string | number; total: string | number }
+  "files.upload.away": { name: string | number }
+  "files.upload.cut": { done: string | number; total: string | number }
   "files.upload.destination": { where: string | number }
+  "files.upload.drop": { where: string | number }
+  "files.upload.exists": { name: string | number; where: string | number }
+  "files.upload.existsMore": { count: number }
+  "files.upload.failed": { name: string | number }
+  "files.upload.failedFirst": { name: string | number; why: string | number }
+  "files.upload.failedSome": { count: number }
+  "files.upload.going": { name: string | number }
+  "files.upload.more": { count: number }
   "files.why.cold": { name: string | number }
+  "files.work.amount": { done: string | number; files: number; size: string | number; total: number }
+  "files.work.amountFiles": { files: number; total: number }
+  "files.work.asks": { count: number }
+  "files.work.copied": { from: string | number; name: string | number; to: string | number }
+  "files.work.copyFailed": { from: string | number; name: string | number; to: string | number }
+  "files.work.copyStopped": { from: string | number; name: string | number; to: string | number }
+  "files.work.copying": { from: string | number; name: string | number; to: string | number }
+  "files.work.deleteFailed": { from: string | number; name: string | number }
+  "files.work.deleteStopped": { from: string | number; name: string | number }
+  "files.work.deleted": { from: string | number; name: string | number }
+  "files.work.deleting": { from: string | number; name: string | number }
+  "files.work.files": { count: number }
+  "files.work.full": { name: string | number }
+  "files.work.items": { count: number }
+  "files.work.moveFailed": { from: string | number; name: string | number; to: string | number }
+  "files.work.moveStopped": { from: string | number; name: string | number; to: string | number }
+  "files.work.moved": { from: string | number; name: string | number; to: string | number }
+  "files.work.moving": { from: string | number; name: string | number; to: string | number }
+  "files.work.now": { name: string | number }
+  "files.work.over": { count: number }
+  "files.work.readOnly": { name: string | number }
+  "files.work.renameFailed": { from: string | number; name: string | number }
+  "files.work.renameStopped": { from: string | number; name: string | number }
+  "files.work.renamed": { from: string | number; name: string | number }
+  "files.work.renaming": { from: string | number; name: string | number }
+  "files.work.running": { count: number }
+  "files.work.showStayed": { count: number }
+  "files.work.stayed": { count: number }
+  "files.work.stayedMore": { count: number }
+  "files.work.waits": { name: string | number }
   "help.about.article": { title: string | number }
   "help.about.check": { name: string | number; result: string | number }
   "help.about.version": { version: string | number }

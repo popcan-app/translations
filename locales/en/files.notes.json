@@ -1,10 +1,15 @@
 {
   "by.print": "Label of a row whose value is the app that printed the file; the same for by.download and by.saved.",
+  "delete.lastCopy": "{when} is such as today at 03:10 or 28 December.",
   "list.asleep.title": "Shown when the phone container is stopped or offline.",
   "newFolder.location": "{where} is a storage location path.",
   "page.status": "Screen-reader status line; {used} and {total} are numbers in GB.",
   "send.failed": "{app} is an app on the owner's server; {name} is a file name.",
   "send.menu": "Button that opens a list of apps on the server.",
+  "stayed.changed": "Why one file was left out of a copy, a move or a delete.",
+  "to.fromSize": "{where} is a place with a folder, {size} is such as 1.8 GB.",
   "toolbar.view.label": "Accessible label of the list/grid switcher.",
-  "transfer.moreItems": "Lists the first item names, then how many more; {names} is a comma-separated list."
+  "transfer.moreItems": "Lists the first item names, then how many more; {names} is a comma-separated list.",
+  "work.copying": "{name} is the name of one file or folder, or a number of items such as 3 items; {from} and {to} are places with a folder. The same for the other messages that begin with work.",
+  "work.running": "Short parts of one line, such as: 2 running, 1 done."
 }
