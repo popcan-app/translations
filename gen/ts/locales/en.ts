@@ -3868,6 +3868,7 @@ const messages: Messages = {
   "disks.replace.stopped.title": "You stopped the move",
   "disks.replace.takes": "{to} takes the place of {name}",
   "disks.replace.title": "Replace {name}",
+  "disks.replace.trouble.text": "{done} of {total} done. Open what did not go over, and decide there.",
   "disks.replace.trouble.title": "Something on {name} needs you",
   "disks.replace.which": "Which disk takes its place?",
   "disks.replace.why.away": "One of the two disks is not connected",

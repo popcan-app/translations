@@ -279,6 +279,7 @@
   "replace.stopped.title": "You stopped the move",
   "replace.takes": "{to} takes the place of {name}",
   "replace.title": "Replace {name}",
+  "replace.trouble.text": "{done} of {total} done. Open what did not go over, and decide there.",
   "replace.trouble.title": "Something on {name} needs you",
   "replace.which": "Which disk takes its place?",
   "replace.why.away": "One of the two disks is not connected",

@@ -3883,6 +3883,7 @@ export type MessageKey =
   | "disks.replace.stopped.title"
   | "disks.replace.takes"
   | "disks.replace.title"
+  | "disks.replace.trouble.text"
   | "disks.replace.trouble.title"
   | "disks.replace.which"
   | "disks.replace.why.away"
@@ -15553,6 +15554,7 @@ export interface MessageArgs {
   "disks.replace.stopped.text": { name: string | number; to: string | number }
   "disks.replace.takes": { name: string | number; to: string | number }
   "disks.replace.title": { name: string | number }
+  "disks.replace.trouble.text": { done: string | number; total: string | number }
   "disks.replace.trouble.title": { name: string | number }
   "disks.room.free": { free: string | number; total: string | number }
   "disks.room.small": { size: string | number }
