@@ -707,6 +707,7 @@
   "job.failed.remove": "The app could not be removed",
   "job.failed.restart": "The app did not come back",
   "job.failed.restore": "The copy was not brought back",
+  "job.failed.shift": "The app did not move to the other disk",
   "job.failed.start": "The app did not start",
   "job.failed.stop": "The app could not be stopped",
   "job.failed.update": "The update did not work",
@@ -1458,6 +1459,7 @@
   "working.remove": "Removing",
   "working.restart": "Restarting",
   "working.restore": "Being brought back",
+  "working.shift": "Moving to another disk",
   "working.start": "Starting",
   "working.stop": "Stopping",
   "working.update": "Updating"
