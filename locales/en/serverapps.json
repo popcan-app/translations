@@ -189,6 +189,7 @@
   "away.unproved": "Not tried out",
   "away.until": "Kept until {date}",
   "away.where": "Where it lies",
+  "back.askDiskText": "It is closed for a short time. What you did since the move comes along. The old files are brought up to date for that, so keep both disks connected until it is done.",
   "back.askLost": "Start {title} as it was {when}?",
   "back.askLostText": "What was added since then is lost. If the other server still runs somewhere, turn it off first.",
   "back.askMove": "Move {title} back?",

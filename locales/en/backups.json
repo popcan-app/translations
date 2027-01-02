@@ -115,7 +115,7 @@
   "disk.move.rest": "Moved to {disk}",
   "disk.move.restText": "These old backups are deleted on {date}. Until then you can go back.",
   "disk.move.return": "Go back",
-  "disk.move.returnText": "New backups go to the old disk again. What is on the new one is deleted.",
+  "disk.move.returnText": "New backups go to the old disk again. Those made since the move are copied there first, then the new disk is cleared of them.",
   "disk.move.returnTitle": "Go back to the old disk?",
   "disk.move.safe": "The old backups stay whole all the time.",
   "disk.move.stop": "Stop the move",
