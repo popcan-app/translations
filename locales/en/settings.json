@@ -908,6 +908,8 @@
   "map.personOne.label": "Person",
   "map.popcan.about": "News, achievements, statistics and your ID",
   "map.popcan.label": "popcan.app",
+  "map.replace.about": "Move everything to a new one",
+  "map.replace.label": "Replace a disk",
   "map.rules.about": "Rare choices for all agents",
   "map.rules.label": "Rules and limits",
   "map.sent.about": "Every batch of statistics, in words and as it left",

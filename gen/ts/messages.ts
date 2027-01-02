@@ -2038,6 +2038,28 @@ export type MessageKey =
   | "backups.disk.fresh"
   | "backups.disk.freshText"
   | "backups.disk.house"
+  | "backups.disk.move.back"
+  | "backups.disk.move.check"
+  | "backups.disk.move.copy"
+  | "backups.disk.move.do"
+  | "backups.disk.move.into"
+  | "backups.disk.move.make"
+  | "backups.disk.move.now"
+  | "backups.disk.move.on"
+  | "backups.disk.move.remove"
+  | "backups.disk.move.rest"
+  | "backups.disk.move.restText"
+  | "backups.disk.move.return"
+  | "backups.disk.move.returnText"
+  | "backups.disk.move.returnTitle"
+  | "backups.disk.move.safe"
+  | "backups.disk.move.stop"
+  | "backups.disk.move.stopText"
+  | "backups.disk.move.stopTitle"
+  | "backups.disk.move.switch"
+  | "backups.disk.move.taken"
+  | "backups.disk.move.text"
+  | "backups.disk.move.title"
   | "backups.disk.none"
   | "backups.disk.noneText"
   | "backups.disk.notNow"
@@ -3629,9 +3651,11 @@ export type MessageKey =
   | "disks.doing.use.title"
   | "disks.done.backups"
   | "disks.done.open"
+  | "disks.done.replace"
   | "disks.done.text"
   | "disks.done.title"
   | "disks.done.toBackups"
+  | "disks.done.toReplace"
   | "disks.drive.bus.nvme"
   | "disks.drive.bus.other"
   | "disks.drive.bus.sata"
@@ -3752,6 +3776,7 @@ export type MessageKey =
   | "disks.looked.label"
   | "disks.looked.never"
   | "disks.looked.running"
+  | "disks.main.in"
   | "disks.main.name"
   | "disks.main.of"
   | "disks.name.hint"
@@ -3798,11 +3823,14 @@ export type MessageKey =
   | "disks.one.server"
   | "disks.one.title"
   | "disks.one.titleMac"
+  | "disks.other.in"
   | "disks.out.anyway"
   | "disks.out.do"
   | "disks.out.empty"
   | "disks.out.hint"
   | "disks.out.label"
+  | "disks.out.move"
+  | "disks.out.moveText"
   | "disks.out.title"
   | "disks.out.unclear"
   | "disks.out.used"
@@ -3814,6 +3842,55 @@ export type MessageKey =
   | "disks.reason.more"
   | "disks.reason.places"
   | "disks.reason.worn"
+  | "disks.relief.do"
+  | "disks.relief.frees"
+  | "disks.replace.again"
+  | "disks.replace.connect.text"
+  | "disks.replace.connect.title"
+  | "disks.replace.dead.text"
+  | "disks.replace.dead.title"
+  | "disks.replace.do"
+  | "disks.replace.done.left"
+  | "disks.replace.done.open"
+  | "disks.replace.done.plain"
+  | "disks.replace.done.text"
+  | "disks.replace.done.title"
+  | "disks.replace.finish.do"
+  | "disks.replace.finish.text"
+  | "disks.replace.finish.title"
+  | "disks.replace.fresh"
+  | "disks.replace.go"
+  | "disks.replace.goes"
+  | "disks.replace.moving.text"
+  | "disks.replace.moving.title"
+  | "disks.replace.plan.empty"
+  | "disks.replace.plan.nothing"
+  | "disks.replace.plan.text"
+  | "disks.replace.plan.title"
+  | "disks.replace.show"
+  | "disks.replace.socket.none"
+  | "disks.replace.socket.text"
+  | "disks.replace.socket.title"
+  | "disks.replace.state.failed"
+  | "disks.replace.state.moved"
+  | "disks.replace.state.moving"
+  | "disks.replace.state.waiting"
+  | "disks.replace.stays"
+  | "disks.replace.stop.do"
+  | "disks.replace.stop.text"
+  | "disks.replace.stop.title"
+  | "disks.replace.stopped.text"
+  | "disks.replace.stopped.title"
+  | "disks.replace.takes"
+  | "disks.replace.title"
+  | "disks.replace.trouble.title"
+  | "disks.replace.which"
+  | "disks.replace.why.away"
+  | "disks.replace.why.failed"
+  | "disks.replace.why.kept"
+  | "disks.replace.why.notBuilt"
+  | "disks.replace.why.room"
+  | "disks.replace.why.unread"
   | "disks.room.backups"
   | "disks.room.failing"
   | "disks.room.free"
@@ -3889,6 +3966,8 @@ export type MessageKey =
   | "disks.state.working"
   | "disks.thing.app"
   | "disks.thing.backups"
+  | "disks.thing.move"
+  | "disks.thing.moveOf"
   | "disks.thing.phone"
   | "disks.thing.popcan"
   | "disks.thing.shared"
@@ -7640,12 +7719,25 @@ export type MessageKey =
   | "serverapps.back.askUpdate"
   | "serverapps.back.askUpdateText"
   | "serverapps.back.do"
+  | "serverapps.back.drop.do"
+  | "serverapps.back.drop.text"
+  | "serverapps.back.drop.title"
+  | "serverapps.back.files"
+  | "serverapps.back.filesHint"
+  | "serverapps.back.losesHint"
+  | "serverapps.back.losesText"
   | "serverapps.back.lostHint"
   | "serverapps.back.move"
   | "serverapps.back.moveHint"
+  | "serverapps.back.reading"
+  | "serverapps.back.readingOf"
   | "serverapps.back.title"
   | "serverapps.back.update"
   | "serverapps.back.updateHint"
+  | "serverapps.back.waits.app"
+  | "serverapps.back.waits.away"
+  | "serverapps.back.waits.damaged"
+  | "serverapps.back.waits.failing"
   | "serverapps.card.address"
   | "serverapps.card.addressTitle"
   | "serverapps.card.addressWhy"
@@ -8136,6 +8228,7 @@ export type MessageKey =
   | "serverapps.job.back.other"
   | "serverapps.job.back.putaway"
   | "serverapps.job.back.restore"
+  | "serverapps.job.back.shift"
   | "serverapps.job.back.start"
   | "serverapps.job.back.update"
   | "serverapps.job.backHint"
@@ -8322,21 +8415,29 @@ export type MessageKey =
   | "serverapps.move.closed.title"
   | "serverapps.move.do"
   | "serverapps.move.facts"
+  | "serverapps.move.goesOn"
   | "serverapps.move.keep"
+  | "serverapps.move.keepFiles"
   | "serverapps.move.label"
+  | "serverapps.move.left"
   | "serverapps.move.none"
+  | "serverapps.move.on"
   | "serverapps.move.pause"
   | "serverapps.move.pauseUnknown"
+  | "serverapps.move.recommended"
+  | "serverapps.move.room"
   | "serverapps.move.row"
   | "serverapps.move.rowHint"
   | "serverapps.move.shared"
   | "serverapps.move.sharedAll"
+  | "serverapps.move.size"
   | "serverapps.move.slow.text"
   | "serverapps.move.slow.title"
   | "serverapps.move.stop.do"
   | "serverapps.move.stop.text"
   | "serverapps.move.stop.title"
   | "serverapps.move.text"
+  | "serverapps.move.textDisk"
   | "serverapps.move.time"
   | "serverapps.move.title"
   | "serverapps.move.tries"
@@ -8769,6 +8870,12 @@ export type MessageKey =
   | "serverapps.tabs.label"
   | "serverapps.tabs.phone"
   | "serverapps.tabs.server"
+  | "serverapps.unread.ask"
+  | "serverapps.unread.askText"
+  | "serverapps.unread.changed"
+  | "serverapps.unread.do"
+  | "serverapps.unread.text"
+  | "serverapps.unread.title"
   | "serverapps.update.more"
   | "serverapps.update.text"
   | "serverapps.update.title"
@@ -8862,12 +8969,17 @@ export type MessageKey =
   | "serverapps.why.registryLimit"
   | "serverapps.why.secure"
   | "serverapps.why.sharedTaken"
+  | "serverapps.why.shiftAway"
+  | "serverapps.why.shiftDiffers"
+  | "serverapps.why.shiftGone"
+  | "serverapps.why.shiftRoom"
   | "serverapps.why.starting"
   | "serverapps.why.stopped"
   | "serverapps.why.storage"
   | "serverapps.why.storageAway"
   | "serverapps.why.turn"
   | "serverapps.why.unhealthy"
+  | "serverapps.why.unreadData"
   | "serverapps.why.unreadable"
   | "serverapps.why.value"
   | "serverapps.why.waitsMove"
@@ -10140,6 +10252,8 @@ export type MessageKey =
   | "settings.map.personOne.label"
   | "settings.map.popcan.about"
   | "settings.map.popcan.label"
+  | "settings.map.replace.about"
+  | "settings.map.replace.label"
   | "settings.map.rules.about"
   | "settings.map.rules.label"
   | "settings.map.sent.about"
@@ -15116,6 +15230,13 @@ export interface MessageArgs {
   "backups.copied.shared": { server: string | number }
   "backups.copied.some": { copied: string | number; count: string | number; time: string | number }
   "backups.disk.free": { size: string | number }
+  "backups.disk.move.copy": { count: number }
+  "backups.disk.move.into": { place: string | number }
+  "backups.disk.move.on": { disk: string | number }
+  "backups.disk.move.rest": { disk: string | number }
+  "backups.disk.move.restText": { date: string | number }
+  "backups.disk.move.taken": { place: string | number }
+  "backups.disk.move.title": { place: string | number }
   "backups.hero.empty.other": { time: string | number }
   "backups.hero.empty.today": { time: string | number }
   "backups.hero.empty.tomorrow": { time: string | number }
@@ -15383,6 +15504,7 @@ export interface MessageArgs {
   "disks.contents.more": { count: number }
   "disks.contents.named": { label: string | number; what: string | number }
   "disks.contents.part": { size: string | number; what: string | number }
+  "disks.done.replace": { name: string | number }
   "disks.done.title": { name: string | number }
   "disks.drive.serial": { serial: string | number }
   "disks.erase.folders": { names: string | number }
@@ -15411,6 +15533,27 @@ export interface MessageArgs {
   "disks.reason.errors": { count: number }
   "disks.reason.more": { more: string | number; what: string | number }
   "disks.reason.places": { count: number }
+  "disks.relief.do": { title: string | number }
+  "disks.relief.frees": { disk: string | number; size: string | number; title: string | number }
+  "disks.replace.connect.text": { name: string | number }
+  "disks.replace.dead.title": { name: string | number }
+  "disks.replace.done.left": { names: string | number }
+  "disks.replace.done.text": { name: string | number }
+  "disks.replace.done.title": { serial: string | number }
+  "disks.replace.finish.text": { name: string | number; names: string | number }
+  "disks.replace.moving.text": { done: string | number; total: string | number }
+  "disks.replace.moving.title": { name: string | number; to: string | number }
+  "disks.replace.plan.empty": { name: string | number }
+  "disks.replace.plan.nothing": { to: string | number }
+  "disks.replace.plan.title": { name: string | number; to: string | number }
+  "disks.replace.socket.none": { names: string | number }
+  "disks.replace.socket.text": { name: string | number }
+  "disks.replace.stays": { name: string | number }
+  "disks.replace.stop.text": { to: string | number }
+  "disks.replace.stopped.text": { name: string | number; to: string | number }
+  "disks.replace.takes": { name: string | number; to: string | number }
+  "disks.replace.title": { name: string | number }
+  "disks.replace.trouble.title": { name: string | number }
   "disks.room.free": { free: string | number; total: string | number }
   "disks.room.small": { size: string | number }
   "disks.said.almost.text": { free: string | number; total: string | number }
@@ -15434,6 +15577,7 @@ export interface MessageArgs {
   "disks.server.away": { name: string | number }
   "disks.server.awayText": { when: string | number }
   "disks.server.unknownOf": { name: string | number }
+  "disks.thing.moveOf": { name: string | number }
   "disks.work.check": { name: string | number }
   "disks.work.percent": { percent: string | number }
   "files.app.empty": { app: string | number }
@@ -16181,10 +16325,14 @@ export interface MessageArgs {
   "serverapps.back.askLost": { title: string | number; when: string | number }
   "serverapps.back.askMove": { title: string | number }
   "serverapps.back.askUpdateText": { when: string | number }
+  "serverapps.back.filesHint": { date: string | number; name: string | number }
+  "serverapps.back.losesHint": { when: string | number }
   "serverapps.back.lostHint": { date: string | number; when: string | number }
   "serverapps.back.move": { name: string | number }
   "serverapps.back.moveHint": { date: string | number }
+  "serverapps.back.readingOf": { done: string | number; total: string | number }
   "serverapps.back.updateHint": { date: string | number; when: string | number }
+  "serverapps.back.waits.app": { title: string | number }
   "serverapps.card.title": { title: string | number }
   "serverapps.change.behaviour": { name: string | number }
   "serverapps.change.command": { name: string | number }
@@ -16343,13 +16491,19 @@ export interface MessageArgs {
   "serverapps.missing.copy": { when: string | number }
   "serverapps.missing.emptyTitle": { title: string | number }
   "serverapps.move.closed.text": { time: string | number }
+  "serverapps.move.goesOn": { title: string | number }
   "serverapps.move.keep": { name: string | number }
+  "serverapps.move.keepFiles": { name: string | number }
   "serverapps.move.none": { name: string | number }
+  "serverapps.move.on": { disk: string | number; server: string | number }
+  "serverapps.move.room": { size: string | number }
   "serverapps.move.shared": { folders: string | number; name: string | number }
   "serverapps.move.sharedAll": { name: string | number }
+  "serverapps.move.size": { size: string | number }
   "serverapps.move.slow.text": { time: string | number }
   "serverapps.move.stop.text": { name: string | number; title: string | number }
   "serverapps.move.text": { name: string | number }
+  "serverapps.move.textDisk": { name: string | number }
   "serverapps.move.title": { title: string | number }
   "serverapps.offer.folderIs": { name: string | number }
   "serverapps.offer.missingText.disk": { need: string | number }
@@ -16426,6 +16580,11 @@ export interface MessageArgs {
   "serverapps.shop.update": { title: string | number }
   "serverapps.signin.as": { login: string | number }
   "serverapps.similar.have": { count: number; names: string | number }
+  "serverapps.unread.ask": { count: number }
+  "serverapps.unread.askText": { count: number; title: string | number }
+  "serverapps.unread.do": { count: number }
+  "serverapps.unread.text": { count: number; title: string | number }
+  "serverapps.unread.title": { count: number }
   "serverapps.update.title": { version: string | number }
   "serverapps.use.title": { name: string | number }
   "serverapps.version.big": { after: string | number; before: string | number }
